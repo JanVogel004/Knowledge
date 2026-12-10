@@ -1,0 +1,222 @@
+{
+  "appTitle": "Knowledge",
+  "categories": [
+    {
+      "id": "all",
+      "label": "Alle Themen",
+      "icon": "✨"
+    },
+    {
+      "id": "geschichte",
+      "label": "Geschichte & Hochkulturen",
+      "icon": "🏛️"
+    },
+    {
+      "id": "sport",
+      "label": "Sport & Rekorde",
+      "icon": "🏆"
+    },
+    {
+      "id": "natur-technik",
+      "label": "Natur & Technik",
+      "icon": "🔬"
+    },
+    {
+      "id": "geografie",
+      "label": "Geografie & Welt",
+      "icon": "🌍"
+    },
+    {
+      "id": "kultur-denken",
+      "label": "Kunst, Literatur & Denken",
+      "icon": "🎨"
+    },
+    {
+      "id": "wirtschaft",
+      "label": "Wirtschaft & Gesellschaft",
+      "icon": "📈"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "weltkriege",
+      "title": "Die Weltkriege (1914–1945)",
+      "subtitle": "Ursachen, Wendepunkte, Alltag & die Weltordnung danach",
+      "category": "geschichte",
+      "accent": "#e11d48",
+      "image": "./assets/topics/weltkriege.svg",
+      "estimatedMinutes": 18,
+      "difficulty": "Basis bis Vertieft"
+    },
+    {
+      "slug": "inka",
+      "title": "Das Reich der Inka",
+      "subtitle": "Anden-Hochkultur, Machu Picchu, Quipu-Knoten & Untergang",
+      "category": "geschichte",
+      "accent": "#eab308",
+      "image": "./assets/topics/inka.webp",
+      "estimatedMinutes": 14,
+      "difficulty": "Einsteigerfreundlich"
+    },
+    {
+      "slug": "antike",
+      "title": "Antike: Griechenland & Rom",
+      "subtitle": "Demokratie, Philosophie, Legionen & Vermächtnis",
+      "category": "geschichte",
+      "accent": "#f97316",
+      "image": "./assets/topics/antike.webp",
+      "estimatedMinutes": 16,
+      "difficulty": "Basiswissen"
+    },
+    {
+      "slug": "mittelalter-renaissance",
+      "title": "Mittelalter & Renaissance",
+      "subtitle": "Ritter, Buchdruck, Weltentdecker & Aufbruch in die Neuzeit",
+      "category": "geschichte",
+      "accent": "#8b5cf6",
+      "image": "./assets/topics/mittelalter-renaissance.webp",
+      "estimatedMinutes": 15,
+      "difficulty": "Basiswissen"
+    },
+    {
+      "slug": "kalter-krieg",
+      "title": "Kalter Krieg & Zeitgeschichte",
+      "subtitle": "Berliner Mauer, Kubakrise, Wettlauf ins All & 1989",
+      "category": "geschichte",
+      "accent": "#06b6d4",
+      "image": "./assets/topics/kalter-krieg.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Basis bis Vertieft"
+    },
+    {
+      "slug": "fussball",
+      "title": "Fußball & Weltmeisterschaften",
+      "subtitle": "Regeln, Taktik-Evolution, legendäre Turniere & Rekorde",
+      "category": "sport",
+      "accent": "#22c55e",
+      "image": "./assets/topics/fussball.webp",
+      "estimatedMinutes": 14,
+      "difficulty": "Für alle"
+    },
+    {
+      "slug": "olympia",
+      "title": "Olympische Spiele",
+      "subtitle": "Vom antiken Olympia bis zu modernen Weltrekorden",
+      "category": "sport",
+      "accent": "#3b82f6",
+      "image": "./assets/topics/olympia.webp",
+      "estimatedMinutes": 14,
+      "difficulty": "Für alle"
+    },
+    {
+      "slug": "motorsport-tennis",
+      "title": "Formel 1, Tennis & Ausdauer",
+      "subtitle": "Königsklasse, Grand Slams, Tour de France & Marathon",
+      "category": "sport",
+      "accent": "#ef4444",
+      "image": "./assets/topics/motorsport-tennis.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Für alle"
+    },
+    {
+      "slug": "astronomie",
+      "title": "Astronomie & Weltall",
+      "subtitle": "Planeten, Schwarze Löcher, Raumfahrt & Kosmologie",
+      "category": "natur-technik",
+      "accent": "#6366f1",
+      "image": "./assets/topics/astronomie.svg",
+      "estimatedMinutes": 16,
+      "difficulty": "Basiswissen"
+    },
+    {
+      "slug": "koerper-biologie",
+      "title": "Menschlicher Körper & DNA",
+      "subtitle": "Gehirn, Herz, Immunsystem, Zellen & Evolution",
+      "category": "natur-technik",
+      "accent": "#14b8a6",
+      "image": "./assets/topics/koerper-biologie.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Basiswissen"
+    },
+    {
+      "slug": "physik-erfindungen",
+      "title": "Physik, Chemie & Erfindungen",
+      "subtitle": "Energie, Licht, Elemente & Meilensteine der Technik",
+      "category": "natur-technik",
+      "accent": "#f59e0b",
+      "image": "./assets/topics/physik-erfindungen.webp",
+      "estimatedMinutes": 16,
+      "difficulty": "Basis bis Vertieft"
+    },
+    {
+      "slug": "ki-digital",
+      "title": "Computer, Internet & KI",
+      "subtitle": "Von Alan Turing über TCP/IP bis zu modernen Sprachmodellen",
+      "category": "natur-technik",
+      "accent": "#0ea5e9",
+      "image": "./assets/topics/ki-digital.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Aktuell"
+    },
+    {
+      "slug": "geografie-welt",
+      "title": "Länder, Hauptstädte & Rekorde",
+      "subtitle": "Kontinente, Flüsse, Gebirge & überraschende Grenzen",
+      "category": "geografie",
+      "accent": "#10b981",
+      "image": "./assets/topics/geografie-welt.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Für alle"
+    },
+    {
+      "slug": "klima-naturwunder",
+      "title": "Erde, Klima & Naturwunder",
+      "subtitle": "Plattentektonik, Ozeane, Vulkane & Wetterphänomene",
+      "category": "geografie",
+      "accent": "#0284c7",
+      "image": "./assets/topics/klima-naturwunder.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Basiswissen"
+    },
+    {
+      "slug": "kunst-literatur",
+      "title": "Kunst, Musik & Weltliteratur",
+      "subtitle": "Meisterwerke, Epochen von Barock bis Moderne & Klassiker",
+      "category": "kultur-denken",
+      "accent": "#ec4899",
+      "image": "./assets/topics/kunst-literatur.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Kultur-Basis"
+    },
+    {
+      "slug": "philosophie-psychologie",
+      "title": "Philosophie & Denkfehler",
+      "subtitle": "Sokrates, Kant, Stoizismus & kognitive Verzerrungen im Alltag",
+      "category": "kultur-denken",
+      "accent": "#a855f7",
+      "image": "./assets/topics/philosophie-psychologie.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Alltagsnah"
+    },
+    {
+      "slug": "wirtschaft-finanzen",
+      "title": "Wirtschaft, Geld & Börse",
+      "subtitle": "Inflation, Zinseszins, Zentralbanken, Aktien & Welthandel",
+      "category": "wirtschaft",
+      "accent": "#84cc16",
+      "image": "./assets/topics/wirtschaft-finanzen.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Praxiswissen"
+    },
+    {
+      "slug": "weltpolitik-demokratie",
+      "title": "Politik, Recht & Weltordnung",
+      "subtitle": "Gewaltenteilung, EU, UNO, Wahlen & Menschenrechte",
+      "category": "wirtschaft",
+      "accent": "#64748b",
+      "image": "./assets/topics/weltpolitik-demokratie.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Basiswissen"
+    }
+  ]
+}

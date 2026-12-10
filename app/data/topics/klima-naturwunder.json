@@ -1,0 +1,173 @@
+{
+  "slug": "klima-naturwunder",
+  "title": "Erde, Klima & Naturwunder",
+  "subtitle": "Plattentektonik, Ozeane, Vulkane & Wetterphänomene",
+  "category": "geografie",
+  "accent": "#0284c7",
+  "image": "./assets/topics/klima-naturwunder.svg",
+  "intro": "Warum wandern Kontinente, wie entstehen Polarlichter und Tsunamis, und weshalb regulieren die Ozeane unser Weltklima? Ein kompakter Blick auf den lebendigen Planeten Erde.",
+  "lessons": [
+    {
+      "id": "kn-1",
+      "title": "1. Plattentektonik, Erdbeben & Vulkane",
+      "subtitle": "Pangäa, der Pazifische Feuerring und wie der Himalaya wächst",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Alfred Wegener erkannte 1912 die Kontinentaldrift – einst bildeten alle Kontinente den Superkontinent Pangäa.",
+        "Die Erdkruste besteht aus tektonischen Platten, die jährlich wenige Zentimeter wandern (so schnell wie Fingernägel wachsen).",
+        "Rund 75 % aller aktiven Vulkane liegen entlang des Pazifischen Feuerrings."
+      ],
+      "steps": [
+        {
+          "id": "kn-1-s1",
+          "type": "fact",
+          "eyebrow": "Bewegte Kruste",
+          "title": "Fingernägel und Kontinente",
+          "body": "Blickt man auf Südamerika und Afrika, passen ihre Küstenlinien wie Puzzleteile zusammen. Kein Zufall: Vor rund 250 Millionen Jahren bildeten sie zusammen den Superkontinent **Pangäa**. Heute driften tektonische Platten mit rund **2 bis 10 Zentimetern pro Jahr** – genau dort, wo sie zusammenstoßen, entstehen Gebirge wie der Himalaya oder schwere Beben.",
+          "callout": "Der Mount Everest wächst durch die Kollision der indischen mit der eurasischen Platte noch heute jedes Jahr um wenige Millimeter!"
+        },
+        {
+          "id": "kn-1-s2",
+          "type": "mc",
+          "question": "Wie hieß der Superkontinent, zu dem vor rund 250 Millionen Jahren fast alle heutigen Landmassen vereint waren?",
+          "options": [
+            "Atlantis",
+            "Pangäa",
+            "Lemuria",
+            "Eurasia"
+          ],
+          "answer": 1,
+          "explanation": "Aus dem Griechischen für ‚all-umfassende Erde‘ – vorgeschlagen von Alfred Wegener."
+        },
+        {
+          "id": "kn-1-s3",
+          "type": "tf",
+          "statement": "Die Erdbeben-Richterskala (bzw. Momenten-Magnituden-Skala) ist linear: Ein Beben der Stärke 6 ist also doppelt so stark wie eines der Stärke 3.",
+          "answer": false,
+          "explanation": "Falsch! Sie ist logarithmisch: Jeder Schritt um +1 bedeutet eine etwa 10-mal größere Bodenamplitude und rund 32-mal mehr freigesetzte Energie!"
+        },
+        {
+          "id": "kn-1-s4",
+          "type": "cloze",
+          "prompt": "Die hufeisenförmige Zone rund um den Pazifik, in der die meisten Erdbeben und Vulkanausbrüche stattfinden, heißt {{Pazifischer Feuerring}}.",
+          "answer": "Pazifischer Feuerring",
+          "choices": [
+            "Pazifischer Feuerring",
+            "Mittelozeanischer Rücken",
+            "Golfstrom",
+            "Jetstream"
+          ],
+          "explanation": "Von Chile über Kalifornien, Alaska und Japan bis Neuseeland tauchen hier ozeanische Platten unter kontinentale ab."
+        }
+      ]
+    },
+    {
+      "id": "kn-2",
+      "title": "2. Atmosphäre, Wetter & Klima",
+      "subtitle": "Warum der Himmel blau ist, wie Wind entsteht und was Treibhausgase tun",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Wetter ist der kurzfristige Zustand (Tage); Klima ist der statistische Durchschnitt über meist 30 Jahre.",
+        "Wind entsteht durch Druckunterschiede: Luft strömt vom Hochdruck- zum Tiefdruckgebiet.",
+        "Der natürliche Treibhauseffekt macht die Erde erst bewohnbar (+15 °C statt -18 °C); der menschengemachte verstärkt ihn."
+      ],
+      "steps": [
+        {
+          "id": "kn-2-s1",
+          "type": "fact",
+          "eyebrow": "Schutzschild Luft",
+          "title": "Ohne Treibhauseffekt wäre die Erde ein Eisball",
+          "body": "Ohne unsere Atmosphäre mit Wasserdampf und CO₂ läge die Durchschnittstemperatur auf der Erde bei eisigen **-18 °C**. Der **natürliche Treibhauseffekt** hält sie bei angenehmen **+15 °C**. Durch das Verbrennen von Kohle, Öl und Gas seit der Industrialisierung steigt der CO₂-Anteil rasant – die zusätzliche Wärme heizt Meere und Wetterextreme auf.",
+          "callout": "Und warum ist der Himmel blau? Luftmoleküle streuen kurzwelliges blaues Sonnenlicht viel stärker in alle Richtungen als langwelliges rotes Licht (Rayleigh-Streuung)."
+        },
+        {
+          "id": "kn-2-s2",
+          "type": "mc",
+          "question": "Was unterscheidet ‚Klima‘ von ‚Wetter‘?",
+          "options": [
+            "Wetter gibt es nur am Äquator, Klima überall",
+            "Wetter beschreibt kurzfristige Zustände, Klima den langfristigen Durchschnitt (meist über 30 Jahre)",
+            "Klima beschreibt nur Temperaturen, Wetter nur Regen",
+            "Es gibt keinen Unterschied"
+          ],
+          "answer": 1,
+          "explanation": "Ein kalter Apriltag widerspricht keinem Klimawandel – entscheidend sind jahrzehntelange globale Messreihen."
+        },
+        {
+          "id": "kn-2-s3",
+          "type": "tf",
+          "statement": "Die Ozonschicht in der Stratosphäre schützt das Leben auf der Erde vor gefährlicher ultravioletter (UV-)Strahlung der Sonne.",
+          "answer": true,
+          "explanation": "Richtig! Dank des weltweiten Verbots von FCKW im Montreal-Protokoll (1987) erholt sich das Ozonloch seitdem langsam wieder."
+        },
+        {
+          "id": "kn-2-s4",
+          "type": "cloze",
+          "prompt": "Die warme Meeresströmung im Nordatlantik, die Europa deutlich mildere Winter beschert als Kanada auf gleicher Breite, ist der {{Golfstrom}}.",
+          "answer": "Golfstrom",
+          "choices": [
+            "Golfstrom",
+            "Humboldtstrom",
+            "Jetstream",
+            "El Niño"
+          ],
+          "explanation": "New York liegt geografisch etwa auf Höhe von Madrid – ist im Winter wegen der Strömungen aber viel kälter."
+        }
+      ]
+    },
+    {
+      "id": "kn-3",
+      "title": "3. Polarlichter, Korallen & Naturwunder",
+      "subtitle": "Sonnenstürme, Tiefsee und die Lunge des Planeten",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Polarlichter (Aurora) entstehen, wenn geladene Teilchen des Sonnenwinds auf das Erdmagnetfeld und Luftgase treffen.",
+        "Über die Hälfte des Sauerstoffs, den wir einatmen, stammt von winzigem Phytoplankton in den Ozeanen.",
+        "Das Great Barrier Reef vor Australien ist die größte von Lebewesen geschaffene Struktur der Erde."
+      ],
+      "steps": [
+        {
+          "id": "kn-3-s1",
+          "type": "fact",
+          "eyebrow": "Leuchtender Nachthimmel",
+          "title": "Wie Sonnenwind den Himmel grün färbt",
+          "body": "Unsere Sonne schleudert ständig elektrisch geladene Teilchen ins All (**Sonnenwind**). Das **Magnetfeld der Erde** lenkt diesen Strom an den Polen in die obere Atmosphäre. Dort regen die Teilchen Sauerstoffatome (grünes und rotes Licht) sowie Stickstoff (violett-blau) zum Leuchten an – die **Aurora borealis** (Nordlichter).",
+          "callout": "Nicht nur Wälder liefern Sauerstoff: Winzige Meeresalgen (**Phytoplankton**) produzieren mindestens 50 % unseres weltweiten Sauerstoffs!"
+        },
+        {
+          "id": "kn-3-s2",
+          "type": "mc",
+          "question": "Was löst Polarlichter (Aurora borealis / australis) in der oberen Atmosphäre aus?",
+          "options": [
+            "Eiskristalle, die Mondlicht reflektieren",
+            "Geladene Teilchen des Sonnenwinds, die vom Erdmagnetfeld gelenkt auf Gasmoleküle treffen",
+            "Unterseeische Vulkanausbrüche",
+            "Reflektiertes Stadtlicht aus dem Norden"
+          ],
+          "answer": 1,
+          "explanation": "Bei besonders starken Sonnenstürmen sind Polarlichter manchmal sogar in Mitteleuropa sichtbar."
+        },
+        {
+          "id": "kn-3-s3",
+          "type": "tf",
+          "statement": "Bäume an Land produzieren fast 100 % des Sauerstoffs in der Erdatmosphäre; die Meere tragen kaum dazu bei.",
+          "answer": false,
+          "explanation": "Falsch! Ozeanisches Phytoplankton erzeugt rund die Hälfte oder sogar mehr des jährlichen Sauerstoffs."
+        },
+        {
+          "id": "kn-3-s4",
+          "type": "mc",
+          "question": "Vor der Küste welches Landes liegt das über 2.300 km lange Great Barrier Reef?",
+          "options": [
+            "Indonesien",
+            "Brasilien",
+            "Australien",
+            "Madagaskar"
+          ],
+          "answer": 2,
+          "explanation": "Vor der Nordostküste Australiens (Queensland) ist das Riff sogar aus dem Weltraum gut sichtbar."
+        }
+      ]
+    }
+  ]
+}

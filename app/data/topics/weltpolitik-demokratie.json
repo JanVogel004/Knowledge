@@ -1,0 +1,173 @@
+{
+  "slug": "weltpolitik-demokratie",
+  "title": "Politik, Recht & Weltordnung",
+  "subtitle": "Gewaltenteilung, EU, UNO, Wahlen & Menschenrechte",
+  "category": "wirtschaft",
+  "accent": "#64748b",
+  "image": "./assets/topics/weltpolitik-demokratie.svg",
+  "intro": "Wer kontrolliert eigentlich die Regierung? Wie unterscheiden sich EU-Rat und EU-Parlament, und was darf der UN-Sicherheitsrat? Verstehe die Spielregeln von Demokratie und Weltpolitik.",
+  "lessons": [
+    {
+      "id": "wp-1",
+      "title": "1. Demokratie & Gewaltenteilung",
+      "subtitle": "Legislative, Exekutive, Judikative und Grundrechte",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Gewaltenteilung verhindert Machtmissbrauch durch drei unabhängige Säulen.",
+        "Legislative (Parlament) beschließt Gesetze, Exekutive (Regierung/Verwaltung/Polizei) führt sie aus, Judikative (Gerichte) spricht Recht.",
+        "Freie Medien werden im Alltag oft als ‚vierte Gewalt‘ bezeichnet."
+      ],
+      "steps": [
+        {
+          "id": "wp-1-s1",
+          "type": "fact",
+          "eyebrow": "Checks and Balances",
+          "title": "Warum Macht in drei Teile geteilt wird",
+          "body": "Schon der französische Denker **Montesquieu** warnte 1748: Wer alle Macht in einer Hand vereint, wird sie irgendwann missbrauchen. Deshalb trennt ein demokratischer Rechtsstaat drei Gewalten: die **Legislative** (Gesetzgebung), die **Exekutive** (ausführende Gewalt samt Regierung und Polizei) und die unabhängige **Judikative** (Gerichte).",
+          "callout": "Selbst eine mit absoluter Mehrheit gewählte Regierung darf keine Grundrechte brechen – Verfassungsgerichte können Gesetze wieder kippen."
+        },
+        {
+          "id": "wp-1-s2",
+          "type": "mc",
+          "question": "Welche der drei Staatsgewalten verabschiedet neue Gesetze (z. B. Bundestag / Nationalrat)?",
+          "options": [
+            "Exekutive",
+            "Legislative",
+            "Judikative",
+            "Föderative"
+          ],
+          "answer": 1,
+          "explanation": "Vom lateinischen *lex/legis* (Gesetz): Parlamente bilden die gesetzgebende Gewalt (Legislative)."
+        },
+        {
+          "id": "wp-1-s3",
+          "type": "tf",
+          "statement": "Die Polizei und die Ministerien gehören zur Judikative.",
+          "answer": false,
+          "explanation": "Falsch! Regierung, Verwaltung und Polizei setzen Gesetze um und bilden daher die **Exekutive**. Gerichte und Richter sind die Judikative."
+        },
+        {
+          "id": "wp-1-s4",
+          "type": "cloze",
+          "prompt": "Im {{Föderalismus}} sind staatliche Aufgaben zwischen dem Gesamtstaat (Bund) und Gliedstaaten (z. B. Bundesländern) aufgeteilt.",
+          "answer": "Föderalismus",
+          "choices": [
+            "Föderalismus",
+            "Zentralismus",
+            "Absolutismus",
+            "Protektionismus"
+          ],
+          "explanation": "Deutschland, Österreich und die Schweiz sind allesamt föderale Bundesstaaten."
+        }
+      ]
+    },
+    {
+      "id": "wp-2",
+      "title": "2. Die Europäische Union verstehen",
+      "subtitle": "Von Montanunion & Binnenmarkt bis Schengen & Euro",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die EU entstand nach dem 2. Weltkrieg als Friedensprojekt durch wirtschaftliche Verflechtung (Montanunion 1951 / Römische Verträge 1957).",
+        "Wichtige Organe: Europäisches Parlament (direkt gewählt), EU-Kommission (schlägt Gesetze vor) und Rat der EU.",
+        "Nicht alle EU-Länder haben den Euro, und nicht alle Schengen-Staaten sind in der EU (z. B. Schweiz, Norwegen)."
+      ],
+      "steps": [
+        {
+          "id": "wp-2-s1",
+          "type": "fact",
+          "eyebrow": "Frieden durch Kohle und Stahl",
+          "title": "Wie aus Erbfeinden Partner wurden",
+          "body": "Nach zwei verheerenden Weltkriegen hatten Frankreich und Deutschland 1951 eine geniale Idee: Wenn man die damaligen Kriegsindustrien – **Kohle und Stahl** – unter eine gemeinsame Kontrolle stellte (**Montanunion** mit Benelux und Italien), wurde ein neuer Krieg zwischen ihnen praktisch unmöglich. Daraus wuchs bis heute ein Binnenmarkt mit **27 Mitgliedstaaten**.",
+          "callout": "Auf den vier Grundfreiheiten basiert der EU-Binnenmarkt: freier Verkehr von Waren, Personen, Dienstleistungen und Kapital."
+        },
+        {
+          "id": "wp-2-s2",
+          "type": "mc",
+          "question": "Wie viele Mitgliedstaaten zählt die Europäische Union aktuell nach dem Brexit (2020)?",
+          "options": [
+            "19 Staaten",
+            "27 Staaten",
+            "28 Staaten",
+            "35 Staaten"
+          ],
+          "answer": 1,
+          "explanation": "Vor dem Austritt Großbritanniens waren es 28, seit dem 1. Februar 2020 sind es 27 EU-Mitgliedstaaten."
+        },
+        {
+          "id": "wp-2-s3",
+          "type": "tf",
+          "statement": "Die Schweiz ist zwar kein Mitglied der EU, gehört aber trotzdem zum passkontrollfreien Schengen-Raum.",
+          "answer": true,
+          "explanation": "Richtig! Auch Norwegen und Island sind Teil des Schengen-Raums ohne EU-Mitglied zu sein."
+        },
+        {
+          "id": "wp-2-s4",
+          "type": "cloze",
+          "prompt": "Die {{Europäische Kommission}} in Brüssel fungiert quasi als Exekutive der EU und hat das Initiativrecht, neue EU-Gesetze vorzuschlagen.",
+          "answer": "Europäische Kommission",
+          "choices": [
+            "Europäische Kommission",
+            "Europäische Zentralbank",
+            "OSZE",
+            "Europarat"
+          ],
+          "explanation": "Jeder EU-Mitgliedstaat stellt eine Kommissarin bzw. einen Kommissar; beschlossen werden Gesetze dann gemeinsam von EU-Parlament und Ministerrat."
+        }
+      ]
+    },
+    {
+      "id": "wp-3",
+      "title": "3. Vereinte Nationen (UNO) & Menschenrechte",
+      "subtitle": "Generalversammlung, Sicherheitsrat mit Veto & 1948",
+      "durationMinutes": 4,
+      "takeaways": [
+        "1945 von 51 Staaten gegründet, zählt die UNO heute 193 Mitgliedstaaten.",
+        "Im UN-Sicherheitsrat besitzen fünf ständige Mitglieder ein Veto-Recht (USA, China, Russland, Frankreich, Großbritannien).",
+        "Am 10. Dezember 1948 verabschiedete die UN-Generalversammlung die Allgemeine Erklärung der Menschenrechte."
+      ],
+      "steps": [
+        {
+          "id": "wp-3-s1",
+          "type": "fact",
+          "eyebrow": "Macht & Veto im Sicherheitsrat",
+          "title": "Warum fünf Länder jede Resolution blockieren können",
+          "body": "Während in der **UN-Generalversammlung** alle 193 Staaten je eine Stimme haben (Resolutionen aber meist nur empfehlend sind), kann allein der **UN-Sicherheitsrat** völkerrechtlich bindende Sanktionen oder Blauhelm-Einsätze beschließen. Doch seine fünf ständigen Mitglieder – **USA, Russland, China, Großbritannien und Frankreich** – besitzen jeweils ein **Vetorecht**.",
+          "callout": "Dieses System spiegelte die Siegermächte von 1945 wider – und erklärt, warum der Sicherheitsrat bei Konflikten zwischen Großmächten oft blockiert ist."
+        },
+        {
+          "id": "wp-3-s2",
+          "type": "mc",
+          "question": "Welche fünf Staaten sind die ständigen Mitglieder mit Vetorecht im UN-Sicherheitsrat?",
+          "options": [
+            "USA, Deutschland, Japan, Frankreich, Indien",
+            "USA, China, Russland, Großbritannien, Frankreich",
+            "USA, Kanada, Brasilien, China, Russland",
+            "Großbritannien, Deutschland, Italien, USA, Japan"
+          ],
+          "answer": 1,
+          "explanation": "Alle fünf waren 1945 Hauptalliierten-Mächte (bzw. Nachfolgestaaten wie Russland für die UdSSR)."
+        },
+        {
+          "id": "wp-3-s3",
+          "type": "tf",
+          "statement": "Die ‚Allgemeine Erklärung der Menschenrechte‘ wurde bereits 1789 während der Französischen Revolution von der UNO verabschiedet.",
+          "answer": false,
+          "explanation": "Falsch! 1789 gab es die französische Erklärung der Menschen- und Bürgerrechte – die UNO entstand erst 1945 und verabschiedete ihre weltweite Erklärung am 10. Dezember 1948."
+        },
+        {
+          "id": "wp-3-s4",
+          "type": "mc",
+          "question": "Welcher Tag gilt weltweit als ‚Tag der Menschenrechte‘?",
+          "options": [
+            "1. Mai",
+            "10. Dezember",
+            "9. November",
+            "24. Oktober"
+          ],
+          "answer": 1,
+          "explanation": "Am 10. Dezember 1948 wurde die Allgemeine Erklärung der Menschenrechte in Paris verabschiedet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "wirtschaft-finanzen",
+  "title": "Wirtschaft, Geld & Börse",
+  "subtitle": "Inflation, Zinseszins, Zentralbanken, Aktien & Welthandel",
+  "category": "wirtschaft",
+  "accent": "#84cc16",
+  "image": "./assets/topics/wirtschaft-finanzen.svg",
+  "intro": "Warum verliert Bargeld über Jahre an Kaufkraft, wie funktioniert der Zinseszins wirklich, und was passiert an einer Börse? Alles Wichtige für finanzielle Allgemeinbildung – klar und ohne Fachchinesisch.",
+  "lessons": [
+    {
+      "id": "wf-1",
+      "title": "1. Geld, Inflation & Zentralbanken",
+      "subtitle": "Warum Dinge teurer werden und was die EZB steuert",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Inflation bedeutet einen anhaltenden Anstieg des allgemeinen Preisniveaus – jeder Euro kauft dann weniger.",
+        "Die Europäische Zentralbank (EZB) steuert über Leitzinsen die Geldmenge und peilt ~2 % Inflation pro Jahr an.",
+        "Deflation (fallende Preise auf breiter Front) ist gefährlich, weil Konsumenten Käufe aufschieben und die Wirtschaft stockt."
+      ],
+      "steps": [
+        {
+          "id": "wf-1-s1",
+          "type": "fact",
+          "eyebrow": "Kaufkraft im Alltag",
+          "title": "Warum 2 % Inflation als ‚gesund‘ gelten",
+          "body": "Steigen die Preise jährlich um rund **2 %**, kostet ein Einkauf für 100 € in zehn Jahren rund 122 €. Warum wollen Zentralbanken wie die **EZB** trotzdem keine 0 % oder fallende Preise? Weil eine leichte Inflation verhindert, dass Menschen bei sinkenden Preisen (**Deflation**) mit Käufen warten und Unternehmen keine Kredite mehr bedienen können.",
+          "callout": "Wie bekämpft die Zentralbank hohe Inflation? Indem sie den **Leitzins erhöht**: Kredite werden teurer, weniger Geld fließt in Konsum und Investitionen, der Preisdruck kühlt ab."
+        },
+        {
+          "id": "wf-1-s2",
+          "type": "mc",
+          "question": "Was bedeutet der Begriff ‚Inflation‘ in der Volkswirtschaft?",
+          "options": [
+            "Der Wert des Geldes steigt, weil alles billiger wird",
+            "Das allgemeine Preisniveau steigt dauerhaft, sodass die Kaufkraft des Geldes sinkt",
+            "Die Börsenkurse brechen an einem Tag um 20 % ein",
+            "Der Staat erlässt allen Bürgern die Steuern"
+          ],
+          "answer": 1,
+          "explanation": "Man bekommt für denselben Geldbetrag weniger Waren und Dienstleistungen als zuvor."
+        },
+        {
+          "id": "wf-1-s3",
+          "type": "tf",
+          "statement": "Wenn die Europäische Zentralbank (EZB) den Leitzins deutlich senkt, werden Kredite für Unternehmen und Hauskäufer tendenziell günstiger.",
+          "answer": true,
+          "explanation": "Richtig! Niedrigere Zinsen regen Investitionen und Konsum an, bergen aber langfristig das Risiko steigender Inflation."
+        },
+        {
+          "id": "wf-1-s4",
+          "type": "cloze",
+          "prompt": "Das {{Bruttoinlandsprodukt}} (BIP) misst den Gesamtwert aller Waren und Dienstleistungen, die innerhalb eines Jahres in einem Land produziert werden.",
+          "answer": "Bruttoinlandsprodukt",
+          "choices": [
+            "Bruttoinlandsprodukt",
+            "Staatsdefizit",
+            "Leitzinsniveau",
+            "Handelsbilanz"
+          ],
+          "explanation": "Wächst das BIP real über mehrere Quartale nicht oder schrumpft es in zwei Quartalen hintereinander, spricht man oft von einer Rezession."
+        }
+      ]
+    },
+    {
+      "id": "wf-2",
+      "title": "2. Zinseszins, Aktien & ETFs",
+      "subtitle": "Wie langfristiger Vermögensaufbau funktioniert",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Beim Zinseszins werden erwirtschaftete Erträge selbst wieder mitverzinst – das Wachstum verläuft exponentiell.",
+        "Mit einer Aktie erwirbt man einen echten Unternehmensanteil (inkl. Stimmrecht & ggf. Dividende).",
+        "ETFs (Exchange Traded Funds) bilden automatisch ganze Indizes wie den MSCI World oder DAX ab und streuen das Risiko breit."
+      ],
+      "steps": [
+        {
+          "id": "wf-2-s1",
+          "type": "fact",
+          "eyebrow": "Die 72er-Regel",
+          "title": "Wie schnell verdoppelt sich Geld?",
+          "body": "Mit der einfachen **72er-Regel** kannst du im Kopf rechnen, wann sich eine Geldanlage durch den **Zinseszins** verdoppelt: Teile **72 durch den jährlichen Zinssatz**. Bei 6 % Rendite pro Jahr dauert eine Verdopplung ungefähr 72 / 6 = **12 Jahre**. Zeit ist beim Zinseszins der mächtigste Hebel.",
+          "callout": "Auf Tagesgeld mit 1 % Zinsen dauert die Verdopplung dagegen rund 72 Jahre!"
+        },
+        {
+          "id": "wf-2-s2",
+          "type": "mc",
+          "question": "Was ist der Hauptvorteil eines breit gestreuten Aktien-ETFs gegenüber dem Kauf einer einzigen Einzelaktie?",
+          "options": [
+            "ETFs sind staatlich gegen jeden Verlust garantiert",
+            "Risikostreuung (Diversifikation) über Hunderte oder Tausende Unternehmen statt Abhängigkeit von einer Firma",
+            "Man zahlt niemals Steuern auf Gewinne",
+            "Ein ETF garantiert jeden Monat denselben festen Betrag"
+          ],
+          "answer": 1,
+          "explanation": "Geht ein einzelnes Unternehmen pleite, fällt das in einem Welt-ETF kaum ins Gewicht – dennoch schwanken Aktienkurse natürlich mit dem Gesamtmarkt."
+        },
+        {
+          "id": "wf-2-s3",
+          "type": "tf",
+          "statement": "Eine ‚Dividende‘ ist der Teil des Gewinns, den eine Aktiengesellschaft regelmäßig an ihre Aktionärinnen und Aktionäre ausschüttet.",
+          "answer": true,
+          "explanation": "Richtig! Manche Firmen schütten Dividenden aus, andere (wie viele Wachstumsfirmen) reinvestieren alle Gewinne direkt ins Unternehmen."
+        },
+        {
+          "id": "wf-2-s4",
+          "type": "cloze",
+          "prompt": "An der Börse steht ein ‚Bullenmarkt‘ für steigende Kurse, während ein {{Bärenmarkt}} für deutlich fallende Kurse steht.",
+          "answer": "Bärenmarkt",
+          "choices": [
+            "Bärenmarkt",
+            "Löwenmarkt",
+            "Adlermarkt",
+            "Stiermarkt"
+          ],
+          "explanation": "Eselsbrücke: Der Bulle stößt mit den Hörnern von unten nach oben; der Bär schlägt mit der Pranke von oben nach unten!"
+        }
+      ]
+    },
+    {
+      "id": "wf-3",
+      "title": "3. Angebot, Nachfrage & Welthandel",
+      "subtitle": "Warum Spezialisierung und Handel Wohlstand schaffen",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Treffen hohe Nachfrage und knappes Angebot aufeinander, steigen die Preise (und umgekehrt).",
+        "Durch Arbeitsteilung und komparative Kostenvorteile profitieren Länder vom Handel – sind aber auch voneinander abhängig.",
+        "Externe Kosten (z. B. Umweltverschmutzung) preist ein reiner Markt ohne Regeln oft nicht automatisch ein."
+      ],
+      "steps": [
+        {
+          "id": "wf-3-s1",
+          "type": "fact",
+          "eyebrow": "Die unsichtbare Hand?",
+          "title": "Wo Märkte glänzen – und wo Regeln nötig sind",
+          "body": "Über den **Preis** koordinieren Märkte Milliarden Entscheidungen täglich ohne zentrale Planungsbehörde: Wird ein Gut knapp, steigt sein Preis, Verbraucher sparen und neue Anbieter steigen ein. Doch **Marktversagen** entsteht bei Monopolen oder **externen Effekten** (etwa CO₂-Ausstoß oder verschmutzte Flüsse, die der Verursacher nicht bezahlt).",
+          "callout": "Deshalb verbinden moderne Staaten wie Deutschland oder Österreich Marktwirtschaft mit sozialen Sicherungsnetzen, Kartellrecht und Umweltregeln (**Soziale Marktwirtschaft**)."
+        },
+        {
+          "id": "wf-3-s2",
+          "type": "mc",
+          "question": "Was passiert typischerweise mit dem Preis eines begehrten Gutes, wenn das Angebot plötzlich stark sinkt, die Nachfrage aber gleich hoch bleibt?",
+          "options": [
+            "Der Preis sinkt",
+            "Der Preis steigt",
+            "Der Preis bleibt gesetzlich unverändert",
+            "Die Nachfrage verschwindet sofort"
+          ],
+          "answer": 1,
+          "explanation": "Knappes Angebot bei hoher Nachfrage treibt den Marktpreis nach oben."
+        },
+        {
+          "id": "wf-3-s3",
+          "type": "tf",
+          "statement": "Ein Monopol liegt vor, wenn es auf einem Markt nur einen einzigen Anbieter für ein bestimmtes Gut oder eine Dienstleistung gibt.",
+          "answer": true,
+          "explanation": "Richtig! Ein Monopolist kann ohne Konkurrenz oft höhere Preise verlangen – deshalb wachen Kartellämter über fairen Wettbewerb."
+        }
+      ]
+    }
+  ]
+}

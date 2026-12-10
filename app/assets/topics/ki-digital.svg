@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="ki-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082f49"/>
+      <stop offset="55%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    </defs>
+  
+    <rect width="800" height="450" fill="url(#ki-bg)"/>
+    <!-- Neural network connections -->
+    <g stroke="#38bdf8" stroke-width="2.5" opacity="0.45">
+      <line x1="160" y1="115" x2="335" y2="165"/>
+      <line x1="160" y1="225" x2="335" y2="165"/>
+      <line x1="160" y1="225" x2="335" y2="285"/>
+      <line x1="160" y1="335" x2="335" y2="285"/>
+      <line x1="335" y1="165" x2="520" y2="225"/>
+      <line x1="335" y1="285" x2="520" y2="225"/>
+      <line x1="520" y1="225" x2="660" y2="145"/>
+      <line x1="520" y1="225" x2="660" y2="305"/>
+    </g>
+    <!-- Glowing AI Core Chip -->
+    <g transform="translate(520 225)">
+      <rect x="-76" y="-76" width="152" height="152" rx="28" fill="#0ea5e9" opacity="0.22"/>
+      <rect x="-56" y="-56" width="112" height="112" rx="20" fill="#0f172a" stroke="#38bdf8" stroke-width="4"/>
+      <polygon points="0,-32 10,-10 32,0 10,10 0,32 -10,10 -32,0 -10,-10" fill="#fde047"/>
+    </g>
+    <!-- Nodes -->
+    <g fill="#7dd3fc">
+      <circle cx="160" cy="115" r="18"/>
+      <circle cx="160" cy="225" r="22" fill="#38bdf8"/>
+      <circle cx="160" cy="335" r="18"/>
+      <circle cx="335" cy="165" r="20" fill="#a5b4fc"/>
+      <circle cx="335" cy="285" r="20" fill="#a5b4fc"/>
+      <circle cx="660" cy="145" r="18" fill="#fde047"/>
+      <circle cx="660" cy="305" r="18" fill="#34d399"/>
+    </g>
+    
+</svg>

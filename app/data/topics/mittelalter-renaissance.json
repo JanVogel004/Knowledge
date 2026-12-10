@@ -1,0 +1,259 @@
+{
+  "slug": "mittelalter-renaissance",
+  "title": "Mittelalter & Renaissance",
+  "subtitle": "Ritter, Buchdruck, Weltentdecker & Aufbruch in die Neuzeit",
+  "category": "geschichte",
+  "accent": "#8b5cf6",
+  "image": "./assets/topics/mittelalter-renaissance.webp",
+  "intro": "War das Mittelalter wirklich so ‚finster‘ wie oft behauptet? Entdecke Lehnswesen, Kathedralen, den alles verändernden Buchdruck, die Wiedergeburt von Kunst und Wissenschaft in der Renaissance sowie die großen Entdeckungsfahrten.",
+  "lessons": [
+    {
+      "id": "mr-1",
+      "title": "1. Das Mittelalter: Mythen vs. Realität",
+      "subtitle": "Lehnswesen, Klöster, Städte und Hanse",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Das Mittelalter erstreckte sich grob über 1.000 Jahre (ca. 500–1500 n. Chr.).",
+        "Klöster bewahrten antike Schriften; ab dem 11. Jahrhundert entstanden die ersten Universitäten.",
+        "Das ‚Lehnswesen‘ regelte Rechte und Pflichten zwischen König, Adel und Bauern."
+      ],
+      "steps": [
+        {
+          "id": "mr-1-s1",
+          "type": "fact",
+          "eyebrow": "Kein ‚finsteres‘ Zeitalter",
+          "title": "Universitäten, Brillen und Mechanik",
+          "body": "Das Bild vom rein rückständigen Mittelalter stammt oft aus der späteren Renaissance, die sich abgrenzen wollte. Tatsächlich wurden im Hoch- und Spätmittelalter die **ersten europäischen Universitäten** (Bologna, Paris, Oxford), die **Lesebrille**, **mechanische Räderuhren**, der **Kompass in Europa** und gotische Kathedralen hervorgebracht.",
+          "callout": "Auf dem Land lebten rund 85–90 % der Menschen als Bauern – meist in strenger Abhängigkeit von einem Grundherrn."
+        },
+        {
+          "id": "mr-1-s2",
+          "type": "tf",
+          "statement": "Die Menschen im Mittelalter glaubten fast alle, die Erde sei eine flache Scheibe.",
+          "answer": false,
+          "explanation": "Falsch! Ein populärer Mythos des 19. Jahrhunderts. Gebildete Europäer, Gelehrte und Seefahrer wussten seit der Antike, dass die Erde eine Kugel ist."
+        },
+        {
+          "id": "mr-1-s3",
+          "type": "mc",
+          "question": "Was war die mittelalterliche ‚Hanse‘?",
+          "options": [
+            "Ein Kreuzritterorden in Jerusalem",
+            "Ein mächtiger Zusammenschluss von Kaufleuten und Handelsstädten rund um Nord- und Ostsee",
+            "Die Steuerabgabe an den Papst",
+            "Ein Turniergesetz für Ritter"
+          ],
+          "answer": 1,
+          "explanation": "Städte wie Lübeck, Hamburg oder Danzig organisierten über die Hanse den Fernhandel mit Pelzen, Salz, Hering, Tuchen und Getreide."
+        },
+        {
+          "id": "mr-1-s4",
+          "type": "cloze",
+          "prompt": "Im mittelalterlichen {{Lehnswesen}} vergab ein König oder Fürst Land und Ämter an Vasallen im Austausch gegen Treue und Kriegsdienst.",
+          "answer": "Lehnswesen",
+          "choices": [
+            "Lehnswesen",
+            "Merkantilismus",
+            "Absolutismus",
+            "Zunftwesen"
+          ],
+          "explanation": "Da es kaum funktionierende Geldsteuern gab, bezahlte man Loyalität und Militärdienst mit Grundbesitz (Lehen)."
+        },
+        {
+          "id": "mr-1-s5",
+          "type": "mc",
+          "question": "Welche verheerende Seuche raffte zwischen 1347 und 1353 rund ein Drittel der europäischen Bevölkerung dahin?",
+          "options": [
+            "Die Cholera",
+            "Die Pest (der ‚Schwarze Tod‘)",
+            "Die Spanische Grippe",
+            "Die Tuberkulose"
+          ],
+          "answer": 1,
+          "explanation": "Ausgelöst durch das Bakterium *Yersinia pestis* führte die Pest zu enormem Arbeitskräftemangel – was paradoxerweise oft die Löhne der Überlebenden steigen ließ."
+        }
+      ]
+    },
+    {
+      "id": "mr-2",
+      "title": "2. Renaissance & Revolution des Buchdrucks",
+      "subtitle": "Gutenberg, Humanismus, Leonardo da Vinci & Kopernikus",
+      "durationMinutes": 4,
+      "takeaways": [
+        "‚Renaissance‘ bedeutet ‚Wiedergeburt‘ der antiken Ideale von Kunst, Vernunft und Individualität.",
+        "Gutenbergs bewegliche Metall-Lettern (um 1450) machten Wissen erstmals massenhaft verbreitbar.",
+        "Nikolaus Kopernikus stellte die Sonne statt der Erde ins Zentrum (heliozentrisches Weltbild)."
+      ],
+      "steps": [
+        {
+          "id": "mr-2-s1",
+          "type": "fact",
+          "eyebrow": "Die Medienrevolution um 1450",
+          "title": "Gutenberg verändert die Welt",
+          "body": "Vor **Johannes Gutenberg** mussten Bücher mühsam per Hand abgeschrieben werden – ein einziges Buch konnte ein Vermögen kosten. Mit **beweglichen gegossenen Metall-Lettern** und der Druckerpresse in Mainz sanken die Preise rasant. Binnen 50 Jahren wurden in Europa Millionen Bücher gedruckt – der Turbo für Wissenschaft und Reformation.",
+          "callout": "Schon um 1040 gab es in China bewegliche Lettern aus Ton durch Bi Sheng; Gutenbergs System mit Metalllegierung, Ölfarbe und Spindelpresse machte in Europa das mechanische Drucken massentauglich."
+        },
+        {
+          "id": "mr-2-s2",
+          "type": "mc",
+          "question": "Was bedeutet der französische Begriff ‚Renaissance‘ wörtlich?",
+          "options": [
+            "Wiedergeburt",
+            "Erleuchtung",
+            "Ritterlichkeit",
+            "Entdeckung"
+          ],
+          "answer": 0,
+          "explanation": "Gemeint war die Wiedergeburt der Kunst, Architektur und Philosophie der griechisch-römischen Antike, beginnend in Norditalien (Florenz)."
+        },
+        {
+          "id": "mr-2-s3",
+          "type": "fact",
+          "eyebrow": "Universalgenies",
+          "title": "Leonardo, Michelangelo und Kopernikus",
+          "body": "Künstler wie **Leonardo da Vinci** und **Michelangelo** studierten Anatomie und Zentralperspektive, um den Menschen realistisch abzubilden. Gleichzeitig stellte der Astronom **Nikolaus Kopernikus** 1543 das gewohnte Weltbild auf den Kopf: Nicht die Erde steht im Zentrum des Universums, sondern die **Sonne**.",
+          "callout": "Leonardo da Vinci entwarf in seinen Notizbüchern bereits Prinzipien von Fallschirmen, Hubschraubern und Tauchgeräten – oft in Spiegelschrift."
+        },
+        {
+          "id": "mr-2-s4",
+          "type": "cloze",
+          "prompt": "Das Weltbild, bei dem die Sonne im Mittelpunkt unseres Planetensystems steht, nennt man {{heliozentrisch}}.",
+          "answer": "heliozentrisch",
+          "choices": [
+            "heliozentrisch",
+            "geozentrisch",
+            "theozentrisch",
+            "konzentrisch"
+          ],
+          "explanation": "Vom griechischen *Helios* (Sonne); zuvor galt das geozentrische Weltbild (*Ge* = Erde)."
+        },
+        {
+          "id": "mr-2-s5",
+          "type": "tf",
+          "statement": "Johannes Gutenberg druckte als erstes großes Werk in Mainz die berühmte 42-zeilige Bibel.",
+          "answer": true,
+          "explanation": "Richtig! Die um 1452–1454 entstandene Gutenberg-Bibel gilt als Meisterwerk der frühen Druckkunst."
+        }
+      ]
+    },
+    {
+      "id": "mr-3",
+      "title": "3. Reformation & Religionskonflikte",
+      "subtitle": "Martin Luther, 95 Thesen und Augsburger Religionsfrieden",
+      "durationMinutes": 4,
+      "takeaways": [
+        "1517 kritisierte Martin Luther den Ablasshandel der katholischen Kirche.",
+        "Durch den Buchdruck verbreiteten sich seine Thesen binnen Wochen in ganz Europa.",
+        "Die Spaltung in Katholiken und Protestanten prägte Europa bis zum Dreißigjährigen Krieg."
+      ],
+      "steps": [
+        {
+          "id": "mr-3-s1",
+          "type": "fact",
+          "eyebrow": "1517 in Wittenberg",
+          "title": "Vom Thesenpapier zur Kirchenspaltung",
+          "body": "Der Mönch und Theologieprofessor **Martin Luther** prangerte 1517 in **95 Thesen** den **Ablasshandel** an – die Praxis, gegen Geld Sündenstrafen zu erlassen. Er forderte eine Rückbesinnung auf die Bibel und übersetzte das Neue Testament auf der Wartburg ins allgemein verständliche Deutsch.",
+          "callout": "Auf dem Reichstag zu Worms 1521 weigerte sich Luther zu widerrufen – damit wurde die Spaltung der westlichen Christenheit unumkehrbar."
+        },
+        {
+          "id": "mr-3-s2",
+          "type": "mc",
+          "question": "Wogegen richtete sich Martin Luthers Kritik in den 95 Thesen von 1517 in erster Linie?",
+          "options": [
+            "Gegen die Einführung des Buchdrucks",
+            "Gegen den Handel mit Ablassbriefen",
+            "Gegen den Bau der Wartburg",
+            "Gegen die Übersetzung der Bibel ins Lateinische"
+          ],
+          "answer": 1,
+          "explanation": "Luther vertrat die Ansicht, dass Vergebung nicht erkauft werden könne, sondern allein durch Glauben und Gnade erfolge."
+        },
+        {
+          "id": "mr-3-s3",
+          "type": "tf",
+          "statement": "Der Dreißigjährige Krieg (1618–1648) begann mit dem Prager Fenstersturz und verwüstete weite Teile Mitteleuropas.",
+          "answer": true,
+          "explanation": "Richtig! Was als Religionskonflikt zwischen Protestanten und Katholiken im Heiligen Römischen Reich begann, wurde zu einem europäischen Machtkrieg."
+        },
+        {
+          "id": "mr-3-s4",
+          "type": "cloze",
+          "prompt": "Der {{Westfälische Frieden}} von 1648 in Münster und Osnabrück beendete den Dreißigjährigen Krieg.",
+          "answer": "Westfälische Frieden",
+          "choices": [
+            "Westfälische Frieden",
+            "Augsburger Frieden",
+            "Vertrag von Verdun",
+            "Edikt von Nantes"
+          ],
+          "explanation": "Dieser Friedensschluss gilt als Meilenstein des modernen Völkerrechts souveräner Staaten."
+        }
+      ]
+    },
+    {
+      "id": "mr-4",
+      "title": "4. Zeitalter der Entdeckungen",
+      "subtitle": "Seeweg nach Indien, Kolumbus 1492 & Magellans Weltumsegelung",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Portugal und Spanien suchten neue Seewege zu den asiatischen Gewürzmärkten.",
+        "1492 erreichte Christoph Kolumbus auf der Suche nach West-Indien die Karibik.",
+        "Die Expedition von Ferdinand Magellan (1519–1522) vollendete die erste Weltumsegelung."
+      ],
+      "steps": [
+        {
+          "id": "mr-4-s1",
+          "type": "fact",
+          "eyebrow": "Pfeffer, Gold und Karavellen",
+          "title": "Warum Europa auf die Ozeane hinausfuhr",
+          "body": "Gewürze wie Pfeffer, Muskat und Nelken waren im Europa des 15. Jahrhunderts so wertvoll wie Gold – doch der Landweg über das Osmanische Reich war teuer. Dank neuer Schiffstypen (**Karavelle**), Kompass und Astrolabium wagten portugiesische und spanische Seefahrer den Weg über offene Ozeane.",
+          "callout": "1498 erreichte Vasco da Gama für Portugal den echten Seeweg um Afrika herum nach Indien."
+        },
+        {
+          "id": "mr-4-s2",
+          "type": "mc",
+          "question": "Was glaubte Christoph Kolumbus im Oktober 1492 erreicht zu haben, als er auf den Bahamas landete?",
+          "options": [
+            "Die Südspitze Afrikas",
+            "Die Küste Ostasiens bzw. Inseln vor Indien",
+            "Australien",
+            "Die Antarktis"
+          ],
+          "answer": 1,
+          "explanation": "Kolumbus hatte den Erdumfang deutlich zu klein geschätzt – deshalb nannte er die Einheimischen ‚Indios‘ (Indianer)."
+        },
+        {
+          "id": "mr-4-s3",
+          "type": "order",
+          "question": "Ordne diese Entdeckungsfahrten chronologisch:",
+          "items": [
+            "Kolumbus landet in der Karibik (1492)",
+            "Vasco da Gama erreicht Indien um Afrika (1498)",
+            "Beginn der Weltumsegelung unter Magellan (1519)"
+          ],
+          "explanation": "Binnen nur dreißig Jahren wurden erstmals alle bewohnten Kontinente durch Seewege miteinander verbunden."
+        },
+        {
+          "id": "mr-4-s4",
+          "type": "tf",
+          "statement": "Ferdinand Magellan kehrte 1522 persönlich als Kapitän nach Spanien zurück und beendete die erste Weltumsegelung.",
+          "answer": false,
+          "explanation": "Falsch! Magellan fiel 1521 auf den Philippinen im Kampf. Sein Navigator Juan Sebastián Elcano führte das letzte verbliebene Schiff ‚Victoria‘ mit 18 Überlebenden zurück nach Spanien."
+        },
+        {
+          "id": "mr-4-s5",
+          "type": "mc",
+          "question": "Was bezeichnet man in der Geschichte als ‚Columbian Exchange‘ (Kolumbianischen Austausch)?",
+          "options": [
+            "Einen Handelsvertrag zwischen Spanien und Genua",
+            "Den weltweiten Austausch von Pflanzen, Tieren, Menschen und Krankheiten zwischen Alter und Neuer Welt",
+            "Die erste Silbermünze Südamerikas",
+            "Den Namen für Kolumbus’ Schiff ‚Santa Maria‘"
+          ],
+          "answer": 1,
+          "explanation": "Kartoffeln, Tomaten, Mais und Kakao kamen nach Europa; Pferde, Weizen, Kaffee – aber auch tödliche Seuchen wie Pocken – gelangten nach Amerika."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "olympia",
+  "title": "Olympische Spiele",
+  "subtitle": "Vom antiken Olympia bis zu modernen Weltrekorden",
+  "category": "sport",
+  "accent": "#3b82f6",
+  "image": "./assets/topics/olympia.webp",
+  "intro": "Fast 3.000 Jahre Geschichte stecken in den fünf Ringen: Wie liefen Wettkämpfe im antiken Griechenland ab, warum gründete Pierre de Coubertin 1896 Olympia neu, und welche Athleten sprengten alle Grenzen?",
+  "lessons": [
+    {
+      "id": "oly-1",
+      "title": "1. Antike Wurzeln & Wiedergeburt 1896",
+      "subtitle": "Gottesfrieden in Olympia und die Idee der fünf Ringe",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Ab 776 v. Chr. fanden alle vier Jahre Spiele zu Ehren von Zeus in Olympia statt.",
+        "Während der ‚Ekecheiria‘ galt im antiken Griechenland ein heiliger Waffenstillstand.",
+        "1896 organisierten Pierre de Coubertin und Athen die ersten Olympischen Spiele der Neuzeit."
+      ],
+      "steps": [
+        {
+          "id": "oly-1-s1",
+          "type": "fact",
+          "eyebrow": "776 v. Chr.",
+          "title": "Nackt laufen für einen Olivenzweig",
+          "body": "Im antiken Olympia ging es nicht um Goldmedaillen: Sieger erhielten einen einfachen **Ölzweigkranz** – aber unsterblichen Ruhm in ihrer Heimatstadt. Anfangs gab es nur einen einzigen Wettkampf: den Stadionlauf über rund **192 Meter**. Später kamen Ringen, Fünfkampf (Pentathlon) und Wagenrennen hinzu.",
+          "callout": "Unverheiratete Frauen hatten im antiken Griechenland eigene Laufwettkämpfe zu Ehren der Göttin Hera – die ‚Heraia‘."
+        },
+        {
+          "id": "oly-1-s2",
+          "type": "mc",
+          "question": "In welcher Stadt fanden 1896 die ersten Olympischen Spiele der Neuzeit statt?",
+          "options": [
+            "Paris",
+            "London",
+            "Athen",
+            "Rom"
+          ],
+          "answer": 2,
+          "explanation": "Aus Respekt vor dem antiken Ursprung wurden die ersten modernen Spiele 1896 im Panathinaiko-Stadion in Athen ausgetragen."
+        },
+        {
+          "id": "oly-1-s3",
+          "type": "tf",
+          "statement": "Die fünf olympischen Ringe stehen für die fünf Kontinente (Europa, Asien, Afrika, Amerika und Australien/Ozeanien).",
+          "answer": true,
+          "explanation": "Richtig! Pierre de Coubertin entwarf das Symbol 1913 so, dass mindestens eine der sechs Farben (inkl. weißem Grund) in jeder Nationalflagge der Welt vorkam."
+        },
+        {
+          "id": "oly-1-s4",
+          "type": "cloze",
+          "prompt": "Die Zeitspanne von vier Jahren zwischen zwei Olympischen Spielen nennt man seit der Antike eine {{Olympiade}}.",
+          "answer": "Olympiade",
+          "choices": [
+            "Olympiade",
+            "Dekade",
+            "Ära",
+            "Saison"
+          ],
+          "explanation": "Im antiken Griechenland wurden sogar ganze Geschichtskalender nach Olympiaden gezählt!"
+        },
+        {
+          "id": "oly-1-s5",
+          "type": "mc",
+          "question": "Wie lautet das klassische olympische Motto ‚Citius, Altius, Fortius‘ auf Deutsch?",
+          "options": [
+            "Frieden, Freude, Fairness",
+            "Schneller, höher, stärker",
+            "Dabei sein ist alles",
+            "Einer für alle, alle für einen"
+          ],
+          "answer": 1,
+          "explanation": "2021 ergänzte das IOC das Motto um ‚Communiter‘ (‚Gemeinsam‘): Schneller, höher, stärker – gemeinsam."
+        }
+      ]
+    },
+    {
+      "id": "oly-2",
+      "title": "2. Sommer, Winter & Paralympics",
+      "subtitle": "Wie die Spiele wuchsen und inklusiver wurden",
+      "durationMinutes": 4,
+      "takeaways": [
+        "1924 fanden in Chamonix die ersten Olympischen Winterspiele statt.",
+        "Seit 1994 wechseln sich Sommer- und Winterspiele alle zwei Jahre ab.",
+        "Die ersten offiziellen Paralympischen Spiele fanden 1960 in Rom statt."
+      ],
+      "steps": [
+        {
+          "id": "oly-2-s1",
+          "type": "fact",
+          "eyebrow": "Zwei Jahreszeiten",
+          "title": "Warum Sommer und Winter heute getrennt laufen",
+          "body": "Früher fanden Sommer- und Winterspiele im **selben Jahr** statt – bis 1992 (Barcelona und Albertville). Danach beschloss das IOC, sie im **Zwei-Jahres-Rhythmus** versetzt auszutragen (z. B. 2024 Paris, 2026 Mailand/Cortina), damit die Winterspiele ihre eigene große Bühne bekommen.",
+          "callout": "Schon 1908 und 1920 waren Eiskunstlauf bzw. Eishockey kurioserweise noch Teil der Sommerspiele!"
+        },
+        {
+          "id": "oly-2-s2",
+          "type": "mc",
+          "question": "Wer prägte die Grundlagen der Paralympischen Bewegung ab 1948 in England (Stoke Mandeville Games)?",
+          "options": [
+            "Pierre de Coubertin",
+            "Sir Ludwig Guttmann",
+            "Jesse Owens",
+            "Avery Brundage"
+          ],
+          "answer": 1,
+          "explanation": "Der deutsch-britische Neurologe Ludwig Guttmann nutzte Sport gezielt zur Rehabilitation von Kriegsverletzten im Rollstuhl – daraus entstanden 1960 in Rom die ersten Paralympics."
+        },
+        {
+          "id": "oly-2-s3",
+          "type": "order",
+          "question": "Bringe diese olympischen Meilensteine in die richtige Reihenfolge:",
+          "items": [
+            "Erste Spiele der Neuzeit in Athen (1896)",
+            "Erste Olympische Winterspiele in Chamonix (1924)",
+            "Erste Paralympische Spiele in Rom (1960)",
+            "Umstellung auf versetzten 2-Jahres-Rhythmus Sommer/Winter (1994)"
+          ],
+          "explanation": "Innerhalb eines Jahrhunderts wuchs aus einem kleinen Herren-Event ein globales Multisport-Festival."
+        },
+        {
+          "id": "oly-2-s4",
+          "type": "tf",
+          "statement": "Der olympische Fackellauf vom griechischen Olympia bis in die Austragungsstadt ist eine uralte Tradition aus dem Jahr 776 v. Chr.",
+          "answer": false,
+          "explanation": "Falsch! Das olympische Feuer im Stadion gab es zwar seit 1928 (Amsterdam), der berühmte Fackelstaffellauf von Griechenland aus wurde aber erst 1936 eingeführt."
+        }
+      ]
+    },
+    {
+      "id": "oly-3",
+      "title": "3. Ikonen, Rekorde & unvergessliche Momente",
+      "subtitle": "Jesse Owens, Dick Fosbury, Usain Bolt und Michael Phelps",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Jesse Owens gewann 1936 in Berlin viermal Gold und widerlegte vor Ort die NS-Rassenideologie.",
+        "Dick Fosbury revolutionierte 1968 den Hochsprung mit dem Rückwärtssprung (Fosbury-Flop).",
+        "Michael Phelps ist mit 28 Medaillen (davon 23-mal Gold) der erfolgreichste Olympionike aller Zeiten."
+      ],
+      "steps": [
+        {
+          "id": "oly-3-s1",
+          "type": "fact",
+          "eyebrow": "Technik-Revolution 1968",
+          "title": "Wie man ‚falsch herum‘ Weltgeschichte schreibt",
+          "body": "Bis zu den Spielen 1968 in Mexiko-Stadt sprangen Hochspringer vorwärts oder im Schersprung über die Latte. Der US-Amerikaner **Dick Fosbury** drehte sich im Absprung und segelte mit dem **Rücken zuerst** über die Latte. Zuschauer lachten anfangs – bis er Gold gewann und heute jeder Profi den *Fosbury-Flop* springt.",
+          "callout": "Ebenfalls 1968 stellte Bob Beamon im Weitsprung mit 8,90 m einen ‚Jahrhundertsprung‘ auf, der 23 Jahre lang Weltrekord blieb!"
+        },
+        {
+          "id": "oly-3-s2",
+          "type": "mc",
+          "question": "Welcher US-Schwimmer hält mit 23 Goldmedaillen (insgesamt 28 Medaillen) den ewigen Olympia-Rekord?",
+          "options": [
+            "Mark Spitz",
+            "Michael Phelps",
+            "Ian Thorpe",
+            "Ryan Lochte"
+          ],
+          "answer": 1,
+          "explanation": "Allein bei den Spielen 2008 in Peking gewann Michael Phelps acht Goldmedaillen in einem einzigen Sommer."
+        },
+        {
+          "id": "oly-3-s3",
+          "type": "cloze",
+          "prompt": "Der Jamaikaner {{Usain Bolt}} gewann 2008, 2012 und 2016 jeweils Gold über 100 m und 200 m und hält den 100-m-Weltrekord von 9,58 Sekunden.",
+          "answer": "Usain Bolt",
+          "choices": [
+            "Usain Bolt",
+            "Carl Lewis",
+            "Jesse Owens",
+            "Yohan Blake"
+          ],
+          "explanation": "Seine 9,58 Sekunden stellte Bolt 2009 bei der Leichtathletik-WM in Berlin auf."
+        },
+        {
+          "id": "oly-3-s4",
+          "type": "tf",
+          "statement": "Bei den Olympischen Spielen 2024 in Paris war das Geschlechterverhältnis unter allen Teilnehmenden erstmals genau 50:50 ausgeglichen.",
+          "answer": true,
+          "explanation": "Richtig! 1900 nahmen Frauen erstmals in Paris teil (damals nur rund 2 %); 124 Jahre später schloss sich der Kreis genau dort mit voller Parität."
+        }
+      ]
+    }
+  ]
+}

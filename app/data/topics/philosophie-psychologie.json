@@ -1,0 +1,173 @@
+{
+  "slug": "philosophie-psychologie",
+  "title": "Philosophie & Denkfehler",
+  "subtitle": "Sokrates, Kant, Stoizismus & kognitive Verzerrungen im Alltag",
+  "category": "kultur-denken",
+  "accent": "#a855f7",
+  "image": "./assets/topics/philosophie-psychologie.svg",
+  "intro": "Was heißt es, klug zu denken? Entdecke zeitlose Ideen großer Philosophinnen und Philosophen – und lerne die berühmtesten Denkfallen (Cognitive Biases) kennen, in die unser Gehirn täglich tappt.",
+  "lessons": [
+    {
+      "id": "pp-1",
+      "title": "1. Antike Philosophie & Stoizismus",
+      "subtitle": "Sokrates’ Fragen, Platons Höhle und Marcus Aurelius’ Gelassenheit",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Sokrates lehrte durch gezieltes Nachfragen (Mäeutik) statt fertige Antworten vorzugeben.",
+        "Platon fragte im Höhlengleichnis, ob wir nur Schatten oder die wahre Wirklichkeit sehen.",
+        "Der Stoizismus unterscheidet strikt zwischen dem, was wir kontrollieren können, und dem, was nicht."
+      ],
+      "steps": [
+        {
+          "id": "pp-1-s1",
+          "type": "fact",
+          "eyebrow": "Philosophie fürs echte Leben",
+          "title": "Das Geheimnis der Stoiker",
+          "body": "Der **Stoizismus** – vertreten vom Sklaven **Epiktet**, vom Staatsmann **Seneca** und vom römischen Kaiser **Marcus Aurelius** – fragt ganz praktisch: Wie bleiben wir ruhig, wenn alles schiefläuft? Ihre Antwort: ‚Teile Dinge in zwei Gruppen: was in unserer Macht liegt (unsere Haltung und Taten) und was nicht (Wetter, Vergangenheit, Meinungen anderer).‘",
+          "callout": "Marcus Aurelius’ berühmte ‚Selbstbetrachtungen‘ waren nie zur Veröffentlichung gedacht – es war sein privates Tagebuch im Feldlager!"
+        },
+        {
+          "id": "pp-1-s2",
+          "type": "mc",
+          "question": "Was wollte Platon mit seinem berühmten ‚Höhlengleichnis‘ veranschaulichen?",
+          "options": [
+            "Wie man in der Antike sicher Bergbau betreibt",
+            "Dass Menschen oft oberflächliche Sinneseindrücke (‚Schatten‘) für die ganze Wahrheit halten",
+            "Warum Sport wichtiger ist als Lesen",
+            "Wie man demokratische Wahlen auswertet"
+          ],
+          "answer": 1,
+          "explanation": "Erst der Weg ans Licht der Erkenntnis zeigt, dass die Schatten an der Höhlenwand nur Abbilder waren."
+        },
+        {
+          "id": "pp-1-s3",
+          "type": "cloze",
+          "prompt": "Der Philosoph {{Sokrates}} stellte in Athen unermüdlich kluge Fragen, schrieb selbst aber kein einziges Buch.",
+          "answer": "Sokrates",
+          "choices": [
+            "Sokrates",
+            "Aristoteles",
+            "Epikur",
+            "Pythagoras"
+          ],
+          "explanation": "Fast alles über Sokrates wissen wir durch die Dialoge seines Schülers Platon."
+        },
+        {
+          "id": "pp-1-s4",
+          "type": "tf",
+          "statement": "Ein ‚stoisch‘ reagierender Mensch lässt sich von jeder Kleinigkeit sofort in Panik versetzen.",
+          "answer": false,
+          "explanation": "Falsch! ‚Stoisch‘ bedeutet genau das Gegenteil: unerschütterlich, ruhig und besonnen zu bleiben."
+        }
+      ]
+    },
+    {
+      "id": "pp-2",
+      "title": "2. Aufklärung & Ethik: Kant & Co.",
+      "subtitle": "‚Habe Mut, dich deines eigenen Verstandes zu bedienen!‘",
+      "durationMinutes": 4,
+      "takeaways": [
+        "René Descartes suchte mit ‚Cogito, ergo sum‘ (Ich denke, also bin ich) ein unbezweifelbares Fundament.",
+        "Immanuel Kant definierte Aufklärung als Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.",
+        "Der Kategorische Imperativ prüft Moral: Könnte meine Handlungsregel ein allgemeines Gesetz für alle sein?"
+      ],
+      "steps": [
+        {
+          "id": "pp-2-s1",
+          "type": "fact",
+          "eyebrow": "Moral im Test",
+          "title": "Der Kategorische Imperativ in einem Satz",
+          "body": "Wie erkenne ich, ob eine Handlung moralisch richtig ist? **Immanuel Kant** lieferte 1785 einen genialen Gedanken-Check: *‚Handle nur nach derjenigen Maxime, durch die du zugleich wollen kannst, dass sie ein allgemeines Gesetz werde.‘* Beispiel: Darfst du lügen, wenn es dir nutzt? Nein – denn wenn *alle* immer lögen, würde niemand mehr irgendwem glauben.",
+          "callout": "Ebenso berühmt ist Kants Leitspruch der Aufklärung: ‚Sapere aude! Habe Mut, dich deines eigenen Verstandes zu bedienen!‘"
+        },
+        {
+          "id": "pp-2-s2",
+          "type": "mc",
+          "question": "Welcher Philosoph prägte den berühmten Satz ‚Cogito, ergo sum‘ (‚Ich denke, also bin ich‘)?",
+          "options": [
+            "Immanuel Kant",
+            "René Descartes",
+            "Friedrich Nietzsche",
+            "Jean-Jacques Rousseau"
+          ],
+          "answer": 1,
+          "explanation": "Selbst wenn man an allem zweifelt, beweist allein der Akt des Zweifelns/Denkens, dass ein denkendes Ich existiert."
+        },
+        {
+          "id": "pp-2-s3",
+          "type": "tf",
+          "statement": "Utilitarismus (z. B. Jeremy Bentham, John Stuart Mill) bewertet eine Handlung nach ihren Folgen: Sie soll das größtmögliche Wohl für möglichst viele schaffen.",
+          "answer": true,
+          "explanation": "Richtig! Während Kant auf die Pflicht und Prinzipien achtet, schaut der Utilitarismus auf den Gesamtnutzen der Konsequenzen."
+        },
+        {
+          "id": "pp-2-s4",
+          "type": "cloze",
+          "prompt": "Das Gedankenexperiment des {{Trolley-Problems}} fragt, ob man eine Weiche umlegen darf, um fünf Menschen zu retten und dafür einen anderen zu opfern.",
+          "answer": "Trolley-Problems",
+          "choices": [
+            "Trolley-Problems",
+            "Gefangenendilemmas",
+            "Schiff des Theseus",
+            "Occams Rasiermesser"
+          ],
+          "explanation": "Dieses Dilemma zeigt eindrucksvoll die Spannung zwischen Pflichtethik und Folgenethik – und spielt heute sogar bei selbstfahrenden Autos eine Rolle."
+        }
+      ]
+    },
+    {
+      "id": "pp-3",
+      "title": "3. Kognitive Verzerrungen (Cognitive Biases)",
+      "subtitle": "Bestätigungsfehler, Survivorship Bias & Dunning-Kruger",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Confirmation Bias: Wir suchen und merken uns lieber Infos, die unsere bestehende Meinung stützen.",
+        "Survivorship Bias: Wir schauen nur auf Erfolgreiche/Überlebende und übersehen die gescheiterte Mehrheit.",
+        "Sunk-Cost-Effekt: Wir halten an schlechten Entscheidungen fest, nur weil wir schon Zeit oder Geld investiert haben."
+      ],
+      "steps": [
+        {
+          "id": "pp-3-s1",
+          "type": "fact",
+          "eyebrow": "Die unsichtbaren Löcher",
+          "title": "Warum man im 2. Weltkrieg Flugzeuge dort panzerte, wo KEINE Treffer waren",
+          "body": "Im Zweiten Weltkrieg untersuchte der Statistiker Abraham Wald zurückgekehrte Bomber: Die Flügel und der Rumpf hatten viele Einschusslöcher, Cockpits und Motoren kaum. Die Generäle wollten die Flügel verstärken – Wald sagte: **Genau falsch!** Die zurückgekehrten Maschinen haben Treffer an den Flügeln überlebt. Die an Motor oder Cockpit getroffenen Maschinen **stürzten ab und fehlen in der Statistik** (**Survivorship Bias**).",
+          "callout": "Derselbe Denkfehler passiert heute oft bei Gründer-Stories: Man sieht erfolgreiche Schulabbrecher – und vergisst die tausenden, die scheiterten."
+        },
+        {
+          "id": "pp-3-s2",
+          "type": "mc",
+          "question": "Was beschreibt der ‚Confirmation Bias‘ (Bestätigungsfehler)?",
+          "options": [
+            "Die Angst, in Gruppen die eigene Meinung zu sagen",
+            "Die Tendenz, Informationen so auszuwählen und zu deuten, dass sie eigene Vorannahmen bestätigen",
+            "Dass man teure Dinge automatisch für besser hält",
+            "Dass Erinnerungen mit der Zeit verblassen"
+          ],
+          "answer": 1,
+          "explanation": "Gegenmittel: Aktiv nach Argumenten suchen, die der eigenen Lieblingshypothese widersprechen."
+        },
+        {
+          "id": "pp-3-s3",
+          "type": "tf",
+          "statement": "Der ‚Sunk-Cost-Effekt‘ verleitet uns dazu, einen langweiligen Film bis zum Ende zu schauen, bloß weil wir schon für das Kinoticket bezahlt haben.",
+          "answer": true,
+          "explanation": "Richtig! Das Geld ist ohnehin weg – rational sollte nur zählen, ob die nächsten 60 Minuten einen Mehrwert bieten."
+        },
+        {
+          "id": "pp-3-s4",
+          "type": "cloze",
+          "prompt": "Nach dem {{Dunning-Kruger-Effekt}} überschätzen Menschen mit wenig Wissen auf einem Gebiet ihre eigene Kompetenz besonders stark.",
+          "answer": "Dunning-Kruger-Effekt",
+          "choices": [
+            "Dunning-Kruger-Effekt",
+            "Halo-Effekt",
+            "Placebo-Effekt",
+            "Barnum-Effekt"
+          ],
+          "explanation": "Je tiefer man dagegen in ein Thema einsteigt, desto deutlicher sieht man, was man alles noch nicht weiß."
+        }
+      ]
+    }
+  ]
+}

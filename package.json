@@ -1,0 +1,10 @@
+{
+  "name": "knowledge-app",
+  "version": "1.0.0",
+  "description": "Umfangreiche Allgemeinwissens-Web-App & PWA im Nibble-Stil für GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/content.test.mjs test/player.test.mjs test/storage.test.mjs",
+    "serve": "python -m http.server 8766 --directory app"
+  }
+}

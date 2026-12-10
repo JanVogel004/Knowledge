@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d111a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Knowledge — Allgemeinwissen im Nibble-Stil</title>
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css?v=1" />
+</head>
+<body>
+  <header id="app-topbar" class="topbar">
+    <div class="topbar-inner">
+      <button id="brand-home" class="brand-btn" aria-label="Zur Startseite">
+        <span class="brand-mark">💡</span>
+        <span class="brand-wordmark">
+          <strong>Knowledge</strong>
+          <small>Bite-Sized Wissen</small>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <button class="nav-pill active" data-view="discover">✨ Entdecken</button>
+        <button class="nav-pill" data-view="stats">📊 Fortschritt</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="metric-chip streak" title="Aktueller Tages-Streak">
+          <span>🔥</span><strong id="hdr-streak">0</strong>
+        </div>
+        <div class="metric-chip xp" title="Gesammelte Wissens-XP">
+          <span>⚡</span><strong id="hdr-xp">0 XP</strong>
+        </div>
+        <button id="btn-theme" class="icon-btn" title="Hell/Dunkel umschalten" aria-label="Design umschalten">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- VIEW 1: ENTDECKEN / THEMEN-FEED -->
+    <section id="view-discover" class="view active">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">DEIN TÄGLICHER WISSENS-SNACK</div>
+          <h1 id="hero-title">Allgemeinwissen, das hängen bleibt.</h1>
+          <p id="hero-subtitle" class="muted">
+            Wähle ein Thema mit Bild, klicke dich durch kompakte Wissens-Häppchen und teste dich direkt mit interaktiven Fragen.
+          </p>
+          <div class="hero-actions">
+            <button id="btn-hero-primary" class="btn btn-primary btn-lg">⚡ Täglicher 8-Fragen-Mix</button>
+            <button id="btn-hero-continue" class="btn btn-secondary hidden">▶ Weiterlernen</button>
+            <button id="btn-hero-wrong" class="btn btn-ghost hidden">🎯 Fehler üben (<span id="hero-wrong-count">0</span>)</button>
+            <button id="btn-hero-fav" class="btn btn-ghost hidden">⭐ Favoriten (<span id="hero-fav-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="hero-summary">
+          <div class="mini-stat">
+            <span class="muted small">Themenbereiche</span>
+            <strong id="hero-topic-count">18</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="muted small">Lektionen erledigt</span>
+            <strong id="hero-lessons-done">0 / 0</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="muted small">Fragen gemeistert</span>
+            <strong id="hero-questions-done">0 / 0</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="muted small">Heute aktiv</span>
+            <strong id="hero-today-count">0 Schritte</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div id="category-pills" class="category-pills" role="tablist" aria-label="Themenkategorien"></div>
+        <div class="filter-controls">
+          <input id="search-input" class="input search-input" type="search" placeholder="Thema, Epoche oder Stichwort suchen..." aria-label="Themen durchsuchen" />
+          <select id="status-filter" class="input select-sm" aria-label="Nach Fortschritt filtern">
+            <option value="all">Alle Status</option>
+            <option value="new">Neu</option>
+            <option value="in_progress">In Arbeit</option>
+            <option value="mastered">Gemeistert</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="topics-grid" class="topics-grid">
+        <div class="loading-box muted">Lade Wissens-Katalog...</div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: THEMEN-DETAIL / LEKTIONSPFAD -->
+    <section id="view-topic" class="view">
+      <div class="topic-nav-row">
+        <button id="btn-back-discover" class="btn btn-ghost btn-sm">← Alle Themen</button>
+        <button id="btn-topic-reset" class="btn btn-ghost btn-sm">↺ Thema zurücksetzen</button>
+      </div>
+
+      <div id="topic-hero" class="topic-hero panel">
+        <div class="topic-hero-media">
+          <img id="topic-hero-img" src="" alt="" />
+        </div>
+        <div class="topic-hero-body">
+          <div id="topic-hero-cat" class="badge">KATEGORIE</div>
+          <h1 id="topic-hero-title">Thema</h1>
+          <p id="topic-hero-intro" class="muted"></p>
+
+          <div class="topic-progress-wrap">
+            <div class="topic-progress-labels">
+              <strong id="topic-progress-pct">0 %</strong>
+              <span id="topic-progress-detail" class="muted small">0 / 0 Lektionen · 0 / 0 Fragen</span>
+            </div>
+            <div class="progress-track">
+              <div id="topic-progress-fill" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="topic-hero-actions">
+            <button id="btn-topic-start" class="btn btn-primary btn-lg">▶ Lektion starten</button>
+            <button id="btn-topic-quiz" class="btn btn-secondary btn-lg">⚡ Themen-Quiz (Alle Fragen)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h2>Lektionen in diesem Thema</h2>
+        <span id="topic-lessons-meta" class="muted small"></span>
+      </div>
+      <div id="lessons-list" class="lessons-list"></div>
+    </section>
+
+    <!-- VIEW 3: INTERAKTIVER NIBBLE-PLAYER -->
+    <section id="view-player" class="view">
+      <div class="player-shell">
+        <div class="player-topbar">
+          <button id="btn-player-close" class="icon-btn" title="Lektion verlassen" aria-label="Schließen">✕</button>
+          <div class="player-progress-meta">
+            <div class="player-context">
+              <span id="player-title" class="player-title-text">Lektion</span>
+              <span id="player-step-counter" class="muted small">1 / 6</span>
+            </div>
+            <div class="progress-track slim">
+              <div id="player-progress-fill" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+          <button id="btn-player-fav" class="icon-btn fav-btn" title="Frage merken / Favorit" aria-label="Favorit umschalten">☆</button>
+        </div>
+
+        <div id="player-stage" class="player-stage"></div>
+
+        <div id="player-summary" class="player-summary panel hidden"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: FORTSCHRITT & BACKUP -->
+    <section id="view-stats" class="view">
+      <div class="stats-grid">
+        <div class="stat-card accent">
+          <div class="stat-label">Wissens-XP</div>
+          <div id="st-xp" class="stat-value">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Lern-Streak</div>
+          <div id="st-streak" class="stat-value">0 Tage</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Lektionen abgeschlossen</div>
+          <div id="st-lessons" class="stat-value">0 / 0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Fragen richtig gelöst</div>
+          <div id="st-questions" class="stat-value">0 / 0</div>
+        </div>
+      </div>
+
+      <div class="panel-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>7-Tage-Aktivität</h2>
+            <span id="st-today" class="muted small">Heute: 0 Schritte</span>
+          </div>
+          <div id="activity-chart" class="activity-chart"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Gezielt trainieren</h2>
+          </div>
+          <div class="quick-actions-grid">
+            <button id="st-btn-daily" class="quick-card">
+              <strong>⚡ Gemischter Wissenstest</strong>
+              <span>10 zufällige Fragen quer durch alle Themen</span>
+            </button>
+            <button id="st-btn-wrong" class="quick-card">
+              <strong>🎯 Fehler wiederholen</strong>
+              <span id="st-wrong-sub">0 offene Fragen gezielt festigen</span>
+            </button>
+            <button id="st-btn-fav" class="quick-card">
+              <strong>⭐ Favoriten-Quiz</strong>
+              <span id="st-fav-sub">0 gemerkte Fragen üben</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Lernstand sichern &amp; verwalten</h2>
+        </div>
+        <p class="muted small">
+          Dein Fortschritt wird automatisch lokal auf diesem Gerät gespeichert. Hier kannst du ihn jederzeit als JSON-Datei sichern oder auf ein anderes Gerät übertragen.
+        </p>
+        <div class="backup-actions">
+          <button id="btn-export-progress" class="btn btn-secondary">⬇ Lernstand exportieren</button>
+          <label class="btn btn-secondary file-btn">
+            ⬆ Lernstand importieren
+            <input id="input-import-progress" type="file" accept="application/json,.json" hidden />
+          </label>
+          <button id="btn-reset-all" class="btn btn-danger">🗑️ Gesamten Lernstand löschen</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dialog Modal -->
+  <div id="ui-dialog" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="ui-dialog-title">
+    <div class="modal-card panel">
+      <h3 id="ui-dialog-title">Bestätigung</h3>
+      <p id="ui-dialog-message" class="muted"></p>
+      <div class="modal-actions">
+        <button id="ui-dialog-cancel" class="btn btn-ghost">Abbrechen</button>
+        <button id="ui-dialog-ok" class="btn btn-primary">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/main.js?v=1"></script>
+</body>
+</html>

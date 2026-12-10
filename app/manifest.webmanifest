@@ -1,0 +1,28 @@
+{
+  "name": "Knowledge — Allgemeinwissen",
+  "short_name": "Knowledge",
+  "description": "Umfangreiche Allgemeinwissens-App im Nibble-Stil mit Themen-Bildern, Wissens-Häppchen und interaktiven Quiz-Lektionen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d111a",
+  "theme_color": "#0d111a",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

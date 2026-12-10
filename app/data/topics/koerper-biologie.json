@@ -1,0 +1,173 @@
+{
+  "slug": "koerper-biologie",
+  "title": "Menschlicher Körper & DNA",
+  "subtitle": "Gehirn, Herz, Immunsystem, Zellen & Evolution",
+  "category": "natur-technik",
+  "accent": "#14b8a6",
+  "image": "./assets/topics/koerper-biologie.svg",
+  "intro": "In dir arbeiten rund 30 Billionen Zellen als perfekt eingespieltes Orchester. Wie schlägt das Herz ein Leben lang ohne Pause, wie merkt sich das Immunsystem Viren, und was steht eigentlich in unserer DNA?",
+  "lessons": [
+    {
+      "id": "kb-1",
+      "title": "1. Das Gehirn & unser Nervensystem",
+      "subtitle": "86 Milliarden Neuronen, Synapsen & Neuroplastizität",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Das Gehirn macht nur ~2 % des Körpergewichts aus, verbraucht aber rund 20 % unserer Energie.",
+        "Informationen reisen als elektrische Impulse (Aktionspotenziale) und chemische Botenstoffe.",
+        "Das Gehirn passt seine Verbindungen ein Leben lang durch Lernen an (Neuroplastizität)."
+      ],
+      "steps": [
+        {
+          "id": "kb-1-s1",
+          "type": "fact",
+          "eyebrow": "Die Kommandozentrale",
+          "title": "Billionen Verbindungen im Kopf",
+          "body": "Unser Gehirn enthält rund **86 Milliarden Nervenzellen (Neuronen)**, von denen jede über Tausende Kontaktstellen (**Synapsen**) mit anderen vernetzt ist. Ob beim Fahrradfahren, Vokabellernen oder Musikmachen: Jedes Mal, wenn ein Pfad wiederholt genutzt wird, verstärken sich diese Synapsen – genau so funktioniert Lernen biologisch.",
+          "callout": "Schlaf ist keine ‚Pause‘ fürs Gehirn: Im Tiefschlaf spült das glymphatische System Stoffwechselabfall aus und festigt neue Erinnerungen im Langzeitgedächtnis."
+        },
+        {
+          "id": "kb-1-s2",
+          "type": "tf",
+          "statement": "Der Mensch nutzt im Alltag nur rund 10 % seines Gehirns; die anderen 90 % liegen brach.",
+          "answer": false,
+          "explanation": "Falsch! Einer der hartnäckigsten Mythen überhaupt. Moderne Hirnscans zeigen, dass über den Tag verteilt nahezu alle Regionen unseres Gehirns aktiv sind."
+        },
+        {
+          "id": "kb-1-s3",
+          "type": "mc",
+          "question": "Wie viel Prozent der gesamten Körperenergie verbraucht unser Gehirn ungefähr im Ruhezustand?",
+          "options": [
+            "Etwa 2 %",
+            "Etwa 20 %",
+            "Etwa 55 %",
+            "Weniger als 1 %"
+          ],
+          "answer": 1,
+          "explanation": "Bei nur rund 1,4 kg Gewicht verschlingt das Gehirn rund ein Fünftel unseres Sauerstoffs und unserer Glukose."
+        },
+        {
+          "id": "kb-1-s4",
+          "type": "cloze",
+          "prompt": "Die Fähigkeit des Gehirns, sich durch Training, Erfahrung oder nach Verletzungen neu zu vernetzen, nennt man {{Neuroplastizität}}.",
+          "answer": "Neuroplastizität",
+          "choices": [
+            "Neuroplastizität",
+            "Homöostase",
+            "Osmose",
+            "Photosynthese"
+          ],
+          "explanation": "Auch im hohen Alter entstehen bei geistiger Aktivität neue synaptische Verschaltungen."
+        }
+      ]
+    },
+    {
+      "id": "kb-2",
+      "title": "2. Herz, Blutkreislauf & Immunsystem",
+      "subtitle": "Lebenslange Pumpe und Abwehrarmee",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Das Herz schlägt rund 100.000-mal pro Tag und pumpt über 7.000 Liter Blut durch den Körper.",
+        "Rote Blutkörperchen transportieren Sauerstoff über Hämoglobin; weiße Blutkörperchen bekämpfen Erreger.",
+        "Impfungen trainieren das adaptive Immunsystem mit Gedächtniszellen, ohne die echte Krankheit durchzumachen."
+      ],
+      "steps": [
+        {
+          "id": "kb-2-s1",
+          "type": "fact",
+          "eyebrow": "Die innere Autobahn",
+          "title": "Ein Gefäßnetz von 100.000 Kilometern",
+          "body": "Legte man alle Arterien, Venen und winzigen Kapillaren eines Erwachsenen aneinander, ergäbe das rund **100.000 Kilometer** – zweimal um die Erde! Während **rote Blutkörperchen** (mit eisenhaltigem Hämoglobin) frischen Sauerstoff von der Lunge zu jeder Zelle bringen, patrouillieren **weiße Blutkörperchen** als Immunpolizei.",
+          "callout": "William Harvey entdeckte erst 1628, dass Blut in einem geschlossenen Kreislauf zirkuliert – vorher glaubte man, die Leber produziere ständig neues Blut, das verbraucht wird."
+        },
+        {
+          "id": "kb-2-s2",
+          "type": "mc",
+          "question": "Welche Funktion haben Blutplättchen (Thrombozyten) im menschlichen Körper?",
+          "options": [
+            "Sauerstofftransport von der Lunge ins Gehirn",
+            "Blutgerinnung zum Verschließen von Wunden",
+            "Bildung von Antikörpern gegen Viren",
+            "Verdauung von Fetten im Dünndarm"
+          ],
+          "answer": 1,
+          "explanation": "Verletzt man ein Gefäß, verklumpen Thrombozyten blitzschnell mit Fibrinfäden und bilden einen schützenden Schorf."
+        },
+        {
+          "id": "kb-2-s3",
+          "type": "tf",
+          "statement": "Antibiotika wirken zuverlässig sowohl gegen Bakterien als auch gegen Grippe- und Erkältungsviren.",
+          "answer": false,
+          "explanation": "Falsch! Antibiotika greifen ausschließlich Bakterien an (z. B. deren Zellwand) – gegen Viren sind sie wirkungslos."
+        },
+        {
+          "id": "kb-2-s4",
+          "type": "cloze",
+          "prompt": "Das eisenhaltige Protein in den roten Blutkörperchen, das Sauerstoff bindet und das Blut rot färbt, heißt {{Hämoglobin}}.",
+          "answer": "Hämoglobin",
+          "choices": [
+            "Hämoglobin",
+            "Insulin",
+            "Keratin",
+            "Kollagen"
+          ],
+          "explanation": "Darum führt starker Eisenmangel oft zu Müdigkeit (Anämie)."
+        }
+      ]
+    },
+    {
+      "id": "kb-3",
+      "title": "3. DNA, Gene & Evolution",
+      "subtitle": "Der Bauplan des Lebens in vier Buchstaben",
+      "durationMinutes": 4,
+      "takeaways": [
+        "DNA besteht aus einer Doppelhelix mit vier Basen: Adenin (A), Thymin (T), Cytosin (C) und Guanin (G).",
+        "Charles Darwin erklärte Artenvielfalt durch Variation und natürliche Selektion.",
+        "99,9 % unserer DNA sind bei allen Menschen identisch; auch mit Schimpansen teilen wir ~98,8 %."
+      ],
+      "steps": [
+        {
+          "id": "kb-3-s1",
+          "type": "fact",
+          "eyebrow": "Der genetische Code",
+          "title": "Eine verdrillte Strickleiter aus vier Buchstaben",
+          "body": "1953 entschlüsselten **Rosalind Franklin**, **James Watson** und **Francis Crick** die Struktur der **DNA**: eine **Doppelhelix**. Auf ihr stehen rund 3 Milliarden Basenpaare – geschrieben mit nur vier chemischen ‚Buchstaben‘ (**A, T, C, G**). Bestimmte Abschnitte heißen **Gene** und liefern die Bauanleitung für Proteine.",
+          "callout": "Würde man die DNA einer einzigen menschlichen Zelle entwirren, wäre sie rund 2 Meter lang – passt aber eingerollt in einen Zellkern von 0,006 Millimetern!"
+        },
+        {
+          "id": "kb-3-s2",
+          "type": "mc",
+          "question": "Welche vier Basen bilden das Alphabet der DNA?",
+          "options": [
+            "A, B, C, D",
+            "Adenin (A), Thymin (T), Cytosin (C) und Guanin (G)",
+            "Sauerstoff, Stickstoff, Kohlenstoff und Eisen",
+            "Glukose, Fruktose, Laktose und Maltose"
+          ],
+          "answer": 1,
+          "explanation": "Dabei paart sich immer A mit T und C mit G – wie zwei perfekt passende Puzzleteile."
+        },
+        {
+          "id": "kb-3-s3",
+          "type": "tf",
+          "statement": "Mitochondrien sind die ‚Kraftwerke‘ unserer Zellen und besitzen sogar eine eigene kleine DNA.",
+          "answer": true,
+          "explanation": "Richtig! Sie produzieren den Zelltreibstoff ATP und wurden vor Milliarden Jahren vermutlich als eigene Bakterien von Ur-Zellen aufgenommen."
+        },
+        {
+          "id": "kb-3-s4",
+          "type": "cloze",
+          "prompt": "Der britische Naturforscher {{Charles Darwin}} veröffentlichte 1859 sein bahnbrechendes Werk über die Entstehung der Arten durch natürliche Selektion.",
+          "answer": "Charles Darwin",
+          "choices": [
+            "Charles Darwin",
+            "Gregor Mendel",
+            "Louis Pasteur",
+            "Alexander Fleming"
+          ],
+          "explanation": "Auf seiner Weltreise mit der HMS Beagle (u. a. zu den Galápagos-Inseln) beobachtete Darwin die Anpassung von Finkenschnäbeln."
+        }
+      ]
+    }
+  ]
+}

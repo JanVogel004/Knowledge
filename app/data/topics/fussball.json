@@ -1,0 +1,198 @@
+{
+  "slug": "fussball",
+  "title": "Fußball & Weltmeisterschaften",
+  "subtitle": "Regeln, Taktik-Evolution, legendäre Turniere & Rekorde",
+  "category": "sport",
+  "accent": "#22c55e",
+  "image": "./assets/topics/fussball.webp",
+  "intro": "Warum gilt beim Abstoß kein Abseits? Wie wurde aus einem englischen Schulhofspiel der größte Sport der Welt – und welche WM-Finals gingen für immer in die Geschichte ein?",
+  "lessons": [
+    {
+      "id": "fb-1",
+      "title": "1. Ursprung & Die kniffligsten Regeln",
+      "subtitle": "Von Cambridge 1863 bis zu Abseits und VAR",
+      "durationMinutes": 4,
+      "takeaways": [
+        "1863 trennten sich Fußball (Association Football) und Rugby in London endgültig.",
+        "Beim Einwurf, Abstoß und Eckball ist die Abseitsregel komplett aufgehoben.",
+        "Rote und Gelbe Karten wurden erst zur WM 1970 nach dem Vorbild von Verkehrsampeln eingeführt."
+      ],
+      "steps": [
+        {
+          "id": "fb-1-s1",
+          "type": "fact",
+          "eyebrow": "1863 in London",
+          "title": "Die Geburtsstunde der modernen Regeln",
+          "body": "Bis Mitte des 19. Jahrhunderts spielte jede englische Schule nach eigenen Regeln – mal durfte man den Ball tragen, mal treten. 1863 gründeten elf Clubs in einer Londoner Taverne die **Football Association (FA)** und verboten das Laufen mit dem Ball in der Hand. Die Anhänger des Balltragens gründeten kurz darauf den **Rugby**-Verband.",
+          "callout": "Wusstest du? Der englische Begriff ‚Soccer‘ stammt nicht aus den USA, sondern war Ende des 19. Jahrhunderts britischer Studenten-Slang für ‚As**soc**iation Football‘!"
+        },
+        {
+          "id": "fb-1-s2",
+          "type": "mc",
+          "question": "Bei welcher der folgenden Spielsituationen gibt es KEIN Abseits?",
+          "options": [
+            "Bei einem Freistoß",
+            "Bei einem direkten Einwurf, Abstoß oder Eckball",
+            "Bei einem Steilpass aus der eigenen Hälfte",
+            "Bei einem Rückpass des eigenen Stürmers nach vorn"
+          ],
+          "answer": 1,
+          "explanation": "Bei Einwurf, Abstoß und Eckball kann ein Spieler direkt aus dem Zuspiel heraus niemals im Abseits stehen."
+        },
+        {
+          "id": "fb-1-s3",
+          "type": "tf",
+          "statement": "Gelbe und Rote Karten wurden schon seit der ersten Fußball-Weltmeisterschaft 1930 verwendet.",
+          "answer": false,
+          "explanation": "Falsch! Erfunden wurden sie vom englischen Schiedsrichter Ken Aston erst nach Sprachbarrieren-Chaos bei der WM 1966 – erstmals eingesetzt wurden sie bei der WM 1970."
+        },
+        {
+          "id": "fb-1-s4",
+          "type": "cloze",
+          "prompt": "Nach einem absichtlichen {{Rückpass}} eines Mitspielers mit dem Fuß darf der eigene Torwart den Ball nicht in die Hand nehmen.",
+          "answer": "Rückpass",
+          "choices": [
+            "Rückpass",
+            "Kopfball",
+            "Abpraller",
+            "Einwurf"
+          ],
+          "explanation": "Die 1992 eingeführte Rückpassregel beschleunigte das Spiel enorm, weil Zeitschinden im eigenen Strafraum unterbunden wurde."
+        },
+        {
+          "id": "fb-1-s5",
+          "type": "mc",
+          "question": "Wie lang dauert eine reguläre Fußballpartie inklusive beider Halbzeiten ohne Nachspielzeit?",
+          "options": [
+            "80 Minuten",
+            "90 Minuten",
+            "100 Minuten",
+            "60 Minuten Nettospielzeit"
+          ],
+          "answer": 1,
+          "explanation": "Zwei Halbzeiten à 45 Minuten ergeben 90 Minuten; Unterbrechungen werden durch den Schiedsrichter nachgespielt."
+        }
+      ]
+    },
+    {
+      "id": "fb-2",
+      "title": "2. Legendäre Weltmeisterschaften (1930–2022)",
+      "subtitle": "Uruguay 1930, das Wunder von Bern & Katar 2022",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Uruguay gewann 1930 das erste WM-Turnier im eigenen Land – und 1950 erneut gegen Brasilien im Maracanã.",
+        "Brasilien ist mit 5 Titeln (1958, 1962, 1970, 1994, 2002) alleiniger Rekordweltmeister.",
+        "Deutschland und Italien folgen mit jeweils 4 Weltmeistertiteln."
+      ],
+      "steps": [
+        {
+          "id": "fb-2-s1",
+          "type": "fact",
+          "eyebrow": "WM-Geschichte",
+          "title": "Von Montevideo bis Lusail",
+          "body": "Bei der ersten WM **1930 in Uruguay** reisten wegen der langen Schiffsreise nur vier europäische Teams an. Seither schrieb das Turnier unvergessliche Geschichten: **Pelés** Durchbruch 1958 mit nur 17 Jahren, das **‚Wunder von Bern‘ 1954**, **Maradonas** ‚Hand Gottes‘ 1986 und das dramatische Elfmeter-Finale 2022 zwischen **Argentinien und Frankreich**.",
+          "callout": "Miroslav Klose (Deutschland) hält mit 16 Treffern bis heute den Rekord für die meisten WM-Tore aller Zeiten bei den Männern; bei den Frauen führt Marta mit 17 Toren."
+        },
+        {
+          "id": "fb-2-s2",
+          "type": "mc",
+          "question": "Welche Nation ist mit 5 Titeln Rekordweltmeister im Männerfußball?",
+          "options": [
+            "Deutschland",
+            "Italien",
+            "Brasilien",
+            "Argentinien"
+          ],
+          "answer": 2,
+          "explanation": "Brasilien holte 1958, 1962, 1970, 1994 und 2002 den Titel – gefolgt von Deutschland und Italien (je 4) sowie Argentinien (3)."
+        },
+        {
+          "id": "fb-2-s3",
+          "type": "order",
+          "question": "Ordne diese vier deutschen WM-Titel chronologisch:",
+          "items": [
+            "Wunder von Bern in der Schweiz (1954)",
+            "Heim-WM gegen die Niederlande in München (1974)",
+            "Triumph unter Teamchef Franz Beckenbauer in Rom (1990)",
+            "7:1-Halbfinale & Finalsieg gegen Argentinien in Rio (2014)"
+          ],
+          "explanation": "1954, 1974, 1990 und 2014 – jeweils im Abstand von 16 bis 24 Jahren."
+        },
+        {
+          "id": "fb-2-s4",
+          "type": "tf",
+          "statement": "Bei der ersten Frauen-WM 1991 in China gewann Norwegen im Finale den Titel.",
+          "answer": false,
+          "explanation": "Falsch! Die USA gewannen das erste offizielle FIFA-Frauen-WM-Finale 1991 mit 2:1 gegen Norwegen."
+        },
+        {
+          "id": "fb-2-s5",
+          "type": "cloze",
+          "prompt": "Der berühmteste WM-Pokal von 1930 bis 1970 hieß {{Jules-Rimet-Pokal}} und ging 1970 dauerhaft an Brasilien.",
+          "answer": "Jules-Rimet-Pokal",
+          "choices": [
+            "Jules-Rimet-Pokal",
+            "Henri-Delaunay-Pokal",
+            "Ballon d'Or",
+            "Fair-Play-Cup"
+          ],
+          "explanation": "Benannt nach dem langjährigen FIFA-Präsidenten Jules Rimet; seit 1974 wird der heutige goldene FIFA-WM-Pokal vergeben."
+        }
+      ]
+    },
+    {
+      "id": "fb-3",
+      "title": "3. Taktik, Systeme & Modernes Spiel",
+      "subtitle": "Vom 2-3-5-‚WM-System‘ über Tiki-Taka bis Gegenpressing",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Früher stürmten fünf Angreifer gleichzeitig; heute verteidigen alle elf Spieler gemeinsam.",
+        "Rinus Michels und Johan Cruyff prägten in den 1970ern den ‚Totaalvoetbal‘.",
+        "Pep Guardiola (Positionsspiel/Tiki-Taka) und Jürgen Klopp (Gegenpressing) definierten das 21. Jahrhundert."
+      ],
+      "steps": [
+        {
+          "id": "fb-3-s1",
+          "type": "fact",
+          "eyebrow": "Taktik-Evolution",
+          "title": "Warum heute Torhüter wie Feldspieler passen",
+          "body": "In den 1920er-Jahren standen oft nur zwei Verteidiger vor dem Tor und fünf Stürmer vorn (**2-3-5**). Erst schrittweise verschob sich die Balance hin zu Raumdeckung, Viererkette und kompaktem **Pressing**. Im modernen Fußball beginnt der Spielaufbau schon beim Torwart – und Stürmer starten oft die erste Abwehrreihe.",
+          "callout": "Beim ‚Gegenpressing‘ versucht ein Team direkt nach Ballverlust binnen 5 Sekunden, den Ball zurückzuerobern, bevor sich der Gegner ordnen kann."
+        },
+        {
+          "id": "fb-3-s2",
+          "type": "mc",
+          "question": "Was versteht man im Fußball unter ‚Totaalvoetbal‘ (Totalem Fußball) der Niederlande in den 1970ern?",
+          "options": [
+            "Dass nur der Torwart im Strafraum bleiben darf",
+            "Dass jeder Feldspieler flexibel Positionen anderer Spieler übernehmen kann",
+            "Dass ein Spiel immer mit Elfmeterschießen endet",
+            "Dass ausschließlich lange hohe Bälle gespielt werden"
+          ],
+          "answer": 1,
+          "explanation": "Unter Trainer Rinus Michels und Spielmacher Johan Cruyff wechselten Verteidiger, Mittelfeld und Sturm nahtlos ihre Räume."
+        },
+        {
+          "id": "fb-3-s3",
+          "type": "cloze",
+          "prompt": "Das präzise Kurzpass- und Positionsspiel, das den FC Barcelona und die spanische Nationalelf um 2008–2012 prägte, wurde populär als {{Tiki-Taka}} bekannt.",
+          "answer": "Tiki-Taka",
+          "choices": [
+            "Tiki-Taka",
+            "Catenaccio",
+            "Kick and Rush",
+            "Libero"
+          ],
+          "explanation": "Ziel war es, durch Ballbesitz in Dreiecken den Gegner müde laufen zu lassen und Räume zu öffnen."
+        },
+        {
+          "id": "fb-3-s4",
+          "type": "tf",
+          "statement": "Der klassische ‚Catenaccio‘ aus Italien war vor allem für extrem disziplinierte Defensive mit einem freien Abwehrspieler (Libero) bekannt.",
+          "answer": true,
+          "explanation": "Richtig! ‚Catenaccio‘ bedeutet wörtlich ‚Türriegel‘ – perfektioniert in den 1960ern u. a. von Helenio Herrera bei Inter Mailand."
+        }
+      ]
+    }
+  ]
+}

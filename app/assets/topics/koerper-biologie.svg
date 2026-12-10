@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="kb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#042f2e"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    </defs>
+  
+    <rect width="800" height="450" fill="url(#kb-bg)"/>
+    <circle cx="560" cy="225" r="185" fill="#2dd4bf" opacity="0.14"/>
+    <!-- Stylized Brain silhouette -->
+    <g transform="translate(260 225)" fill="#fda4af">
+      <path d="M-95 10 C-110 -55 -45 -105 15 -92 C60 -110 120 -65 110 -5 C128 35 90 88 35 80 C10 105 -55 95 -78 58 C-102 45 -105 25 -95 10 Z"/>
+      <path d="M-45 -38 C-10 -52 25 -32 18 -4 M-28 22 C8 12 45 30 62 8 M-58 8 C-30 -8 -5 15 12 45" fill="none" stroke="#be123c" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <!-- DNA double helix -->
+    <g transform="translate(555 55)" stroke-width="10" stroke-linecap="round" fill="none">
+      <line x1="25" y1="55" x2="115" y2="55" stroke="#fef08a" stroke-width="6"/>
+      <line x1="25" y1="125" x2="115" y2="125" stroke="#fde047" stroke-width="6"/>
+      <line x1="25" y1="195" x2="115" y2="195" stroke="#fef08a" stroke-width="6"/>
+      <line x1="25" y1="265" x2="115" y2="265" stroke="#fde047" stroke-width="6"/>
+      <path d="M20 10 C130 65 130 115 20 170 C-40 205 130 250 20 335" stroke="#5eead4"/>
+      <path d="M120 10 C10 65 10 115 120 170 C180 205 10 250 120 335" stroke="#38bdf8"/>
+    </g>
+    <!-- Floating cells -->
+    <circle cx="115" cy="100" r="24" fill="#99f6e4" opacity="0.25"/>
+    <circle cx="115" cy="100" r="9" fill="#5eead4" opacity="0.7"/>
+    <circle cx="715" cy="365" r="32" fill="#fda4af" opacity="0.22"/>
+    <circle cx="715" cy="365" r="12" fill="#fb7185" opacity="0.7"/>
+    
+</svg>

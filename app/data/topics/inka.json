@@ -1,0 +1,302 @@
+{
+  "slug": "inka",
+  "title": "Das Reich der Inka",
+  "subtitle": "Anden-Hochkultur, Machu Picchu, Quipu-Knoten & Untergang",
+  "category": "geschichte",
+  "accent": "#eab308",
+  "image": "./assets/topics/inka.webp",
+  "intro": "Hoch über den Wolken der Anden errichteten die Inka das größte Reich des vorkolumbischen Südamerikas – ohne Rad, ohne Eisenwerkzeuge und ohne klassische Schrift. Entdecke ihre Ingenieurskunst, ihre Gesellschaft und das tragische Zusammentreffen mit den Spaniern.",
+  "lessons": [
+    {
+      "id": "inka-1",
+      "title": "1. Tawantinsuyu: Das Reich der vier Weltgegenden",
+      "subtitle": "Aufstieg in den Anden und die Hauptstadt Cusco",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die Inka nannten ihr Reich ‚Tawantinsuyu‘ (Reich der vier vereinigten Provinzen).",
+        "Zwischen 1438 und 1532 dehnte es sich über rund 4.000 km entlang der Anden aus.",
+        "Cusco galt als ‚Nabel der Welt‘ und religiös-politisches Zentrum."
+      ],
+      "steps": [
+        {
+          "id": "inka-1-s1",
+          "type": "fact",
+          "eyebrow": "Das Anden-Imperium",
+          "title": "Ein Reich in schwindelerregender Höhe",
+          "body": "Das Inkareich entstand um 1200 als kleiner Stadtstaat im Hochtal von **Cusco** (heutiges Peru). Ab 1438 eroberte Herrscher **Pachacútec** enorme Gebiete: Auf dem Höhepunkt erstreckte sich das Reich vom heutigen Kolumbien bis nach Chile – über Küstenwüsten, Regenwälder und über 4.000 Meter hohe Andenpässe.",
+          "callout": "‚Inka‘ war ursprünglich gar nicht der Name des Volkes, sondern der Titel des Herrschers (Sapa Inka = ‚der einzige Inka‘). Das Reich selbst hieß Tawantinsuyu."
+        },
+        {
+          "id": "inka-1-s2",
+          "type": "mc",
+          "question": "Wie hieß die historische Hauptstadt und das religiöse Zentrum des Inkareichs?",
+          "options": [
+            "Tenochtitlán",
+            "Cusco",
+            "Chichén Itzá",
+            "Lima"
+          ],
+          "answer": 1,
+          "explanation": "Cusco bedeutete in der Sprache Quechua ‚Nabel‘ (der Welt). Lima wurde erst 1535 von den Spaniern gegründet."
+        },
+        {
+          "id": "inka-1-s3",
+          "type": "fact",
+          "eyebrow": "Wirtschaft & Zusammenhalt",
+          "title": "Keine Steuern in Geld, sondern Arbeit",
+          "body": "Die Inka kannten kein Geld. Stattdessen galt das System der **Mita**: Jede Dorfgemeinschaft (Ayllu) leistete regelmäßig Arbeitsdienst für den Staat – etwa beim Bau von Straßen, Tempeln oder auf den Feldern. Im Gegenzug füllte der Staat riesige Vorratsspeicher (*Qullqa*), die bei Missernten die Bevölkerung versorgten.",
+          "callout": "Die Sprache der Inka, das Quechua, wird noch heute von rund 8 bis 10 Millionen Menschen in den Anden gesprochen."
+        },
+        {
+          "id": "inka-1-s4",
+          "type": "tf",
+          "statement": "Die Inka besaßen Pferde und nutzten eiserne Pflüge für ihren Ackerbau in den Anden.",
+          "answer": false,
+          "explanation": "Falsch! Pferde wurden erst durch die Spanier nach Südamerika gebracht. Die Inka nutzten Lamas und Alpakas als Last- und Wolltiere und arbeiteten mit Werkzeugen aus Bronze, Holz und Stein."
+        },
+        {
+          "id": "inka-1-s5",
+          "type": "cloze",
+          "prompt": "Die bis heute in Peru und Bolivien gesprochene Hauptsprache des Inkareichs heißt {{Quechua}}.",
+          "answer": "Quechua",
+          "choices": [
+            "Quechua",
+            "Nahuatl",
+            "Maya",
+            "Guarani"
+          ],
+          "explanation": "Wörter wie ‚Kondor‘, ‚Puma‘, ‚Lama‘ und ‚Quinoa‘ stammen direkt aus dem Quechua."
+        },
+        {
+          "id": "inka-1-s6",
+          "type": "mc",
+          "question": "Welcher Sonnengott stand im Mittelpunkt der Religion der Inka?",
+          "options": [
+            "Inti",
+            "Quetzalcoatl",
+            "Ra",
+            "Apollon"
+          ],
+          "answer": 0,
+          "explanation": "Der Sonnengott Inti war der oberste Schutzpatron des Reiches; der Sapa Inka galt als sein direkter Nachfahre auf Erden."
+        }
+      ]
+    },
+    {
+      "id": "inka-2",
+      "title": "2. Meister der Ingenieurskunst",
+      "subtitle": "Machu Picchu, Terrassenbau & das Qhapaq Ñan",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Inka-Mauern wurden ohne Mörtel so präzise gefügt, dass sie Erdbeben standhalten.",
+        "Berg-Terrassen (Andenes) schufen Mikroklimata für Kartoffeln, Mais und Quinoa.",
+        "Das Straßennetz Qhapaq Ñan maß rund 30.000 bis 40.000 Kilometer."
+      ],
+      "steps": [
+        {
+          "id": "inka-2-s1",
+          "type": "fact",
+          "eyebrow": "Baukunst ohne Mörtel",
+          "title": "Steine, durch die kein Blatt Papier passt",
+          "body": "In erdbebengefährdeten Gebieten wie den Anden war starrer Mörtel gefährlich. Deshalb schliffen Inka-Steinmetze riesige polygonale Granit- und Andesitblöcke so exakt zu, dass sie perfekt ineinandergriffen. Bei einem Beben ‚tanzen‘ die Steine leicht mit und rasten wieder ein.",
+          "callout": "Der berühmte ‚zwölfeckige Stein‘ in Cusco zeigt diese Präzision noch heute – seit über 500 Jahren trotzt die Mauer schweren Erdbeben."
+        },
+        {
+          "id": "inka-2-s2",
+          "type": "mc",
+          "question": "Wozu legten die Inka unzählige steile Stufen-Terrassen an den Berghängen an?",
+          "options": [
+            "Als Tribünen für rituelle Ballspiele",
+            "Zur landwirtschaftlichen Nutzung, Wasserverteilung und zum Schutz vor Erosion",
+            "Als Verteidigungsgräben gegen Reiterei",
+            "Zur Gewinnung von Gold aus dem Fels"
+          ],
+          "answer": 1,
+          "explanation": "Die Terrassen (*Andenes*) verhinderten Erdrutsche, speicherten tagsüber Sonnenwärme gegen Nachtfrost und leiteten Schmelzwasser gezielt über Kanäle ab."
+        },
+        {
+          "id": "inka-2-s3",
+          "type": "fact",
+          "eyebrow": "Das verlorene Juwel",
+          "title": "Machu Picchu über dem Urubamba-Tal",
+          "body": "Um **1450** ließ Herrscher Pachacútec auf einem schmalen Berggrat in 2.430 Metern Höhe die Anlage **Machu Picchu** errichten – vermutlich ein königlicher Rückzugsort und astronomisches Heiligtum. Den Spaniern blieb die Stadt verborgen; erst 1911 machte der US-Forscher Hiram Bingham sie weltweit bekannt.",
+          "callout": "Auf dem berühmten ‚Intihuatana‘-Stein (‚Ort, an dem die Sonne angebunden ist‘) konnten Priester exakt die Sonnenwenden ablesen."
+        },
+        {
+          "id": "inka-2-s4",
+          "type": "tf",
+          "statement": "Obwohl die Inka keine Transporträder verwendeten, unterhielten sie ein über 30.000 km langes Straßennetz mit Hängebrücken aus Grasfasern.",
+          "answer": true,
+          "explanation": "Richtig! Im steilen Andengebirge waren Stufenpfade für Läufer und Lamakarawanen viel praktischer als Karrenräder."
+        },
+        {
+          "id": "inka-2-s5",
+          "type": "cloze",
+          "prompt": "Schnelle Staffelläufer, die sogenannte {{Chaski}}, überbrachten Nachrichten über das Straßennetz bis zu 240 km am Tag.",
+          "answer": "Chaski",
+          "choices": [
+            "Chaski",
+            "Mita",
+            "Quipu",
+            "Conquistadores"
+          ],
+          "explanation": "Jeder Chaski rannte ein kurzes Stück bis zur nächsten Station (Tambo) und gab die Botschaft – oder sogar frischen Fisch für den Herrscher – weiter."
+        },
+        {
+          "id": "inka-2-s6",
+          "type": "mc",
+          "question": "Welche heute weltweit verbreitete Nutzpflanze wurde schon vor Jahrtausenden in den Anden domestiziert und war Hauptnahrungsmittel der Inka?",
+          "options": [
+            "Reis",
+            "Kartoffel",
+            "Weizen",
+            "Zuckerrohr"
+          ],
+          "answer": 1,
+          "explanation": "Die Inka kannten über 3.000 Kartoffelsorten und stellten durch Gefriertrocknung in der eisigen Andennacht sogar jahrelang haltbare ‚Chuño‘-Kartoffeln her."
+        }
+      ]
+    },
+    {
+      "id": "inka-3",
+      "title": "3. Quipu: Rechnen und Erinnern mit Knoten",
+      "subtitle": "Verwaltung ohne Alphabet",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Das Quipu war ein System aus bunten Schnüren und verschiedenen Knotenarten.",
+        "Es arbeitete im Dezimalsystem (Basis 10) und erfasste Vorräte, Steuern und Volkszählungen.",
+        "Spezialisierte Beamte – die Quipucamayocs – fungierten als Gedächtnis des Reiches."
+      ],
+      "steps": [
+        {
+          "id": "inka-3-s1",
+          "type": "fact",
+          "eyebrow": "Datenbank aus Wolle",
+          "title": "Wie funktioniert ein Quipu?",
+          "body": "Wie verwaltet man Millionen Untertanen ohne geschriebene Bücher? Die Inka nutzten das **Quipu** (Quechua für ‚Knoten‘): An einer Hauptschnur hingen Dutzende Nebenschnüre aus Baumwolle oder Alpakawolle in unterschiedlichen Farben. Position, Abstand und Art des Knotens codierten Zahlen im **Zehnersystem**.",
+          "callout": "Ein einfacher Überhandknoten stand für Zehner, Hunderter oder Tausender; ein Achterknoten bedeutete ‚1‘ – und kein Knoten an einer Stelle bedeutete ‚0‘!"
+        },
+        {
+          "id": "inka-3-s2",
+          "type": "mc",
+          "question": "Auf welchem Zahlensystem basierten die Knotenschnüre (Quipus) der Inka?",
+          "options": [
+            "Dem Zwanzigersystem (wie bei den Maya)",
+            "Dem Dezimalsystem (Zehnersystem)",
+            "Dem Zwölfersystem",
+            "Dem Binärsystem"
+          ],
+          "answer": 1,
+          "explanation": "Die Inka nutzten sauber das Dezimalsystem – sogar ihre Verwaltungseinheiten waren in Gruppen von 10, 100, 1.000 und 10.000 Haushalten gegliedert."
+        },
+        {
+          "id": "inka-3-s3",
+          "type": "tf",
+          "statement": "Forschende wissen heute sicher, dass Quipus nicht nur reine Zahlen, sondern wahrscheinlich auch erzählerische Codes durch Farben und Spinnrichtungen enthielten.",
+          "answer": true,
+          "explanation": "Richtig! Die Entschlüsselung komplexer narrativer Quipus gehört bis heute zu den spannendsten Rätseln der Archäologie."
+        },
+        {
+          "id": "inka-3-s4",
+          "type": "cloze",
+          "prompt": "Das Wort ‚Quipu‘ stammt aus dem Quechua und bedeutet wörtlich {{Knoten}}.",
+          "answer": "Knoten",
+          "choices": [
+            "Knoten",
+            "Sonne",
+            "Berg",
+            "Gold"
+          ],
+          "explanation": "Die zuständigen Gelehrten hießen ‚Quipucamayocs‘ (Hüter der Knoten)."
+        },
+        {
+          "id": "inka-3-s5",
+          "type": "mc",
+          "question": "Wofür setzten die Inka Quipus im Alltag vor allem ein?",
+          "options": [
+            "Als Segelanleitung für Hochseeschiffe",
+            "Zur Erfassung von Volkszählungen, Lagerbeständen, Arbeitsdiensten und Kalendern",
+            "Als Schmuck für Kinder",
+            "Zur Messung der Windgeschwindigkeit"
+          ],
+          "answer": 1,
+          "explanation": "Mit den tragbaren Schnüren wusste der Staat exakt, wie viel Mais, Wolle oder Soldaten in jeder Provinz vorhanden waren."
+        }
+      ]
+    },
+    {
+      "id": "inka-4",
+      "title": "4. Bürgerkrieg & Ankunft der Spanier",
+      "subtitle": "Atahualpa, Francisco Pizarro und das Ende von 1532",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Vor der Ankunft der Spanier schwächten eingeschleppte Pocken und ein Bürgerkrieg das Reich.",
+        "1532 nahm Francisco Pizarro mit rund 168 Männern den Inka-Herrscher Atahualpa in Cajamarca gefangen.",
+        "Obwohl Atahualpa einen ganzen Raum mit Gold füllen ließ, wurde er 1533 hingerichtet."
+      ],
+      "steps": [
+        {
+          "id": "inka-4-s1",
+          "type": "fact",
+          "eyebrow": "Ein geschwächtes Reich",
+          "title": "Krankheit und Bruderkrieg vor Pizarro",
+          "body": "Noch bevor ein Spanier Cusco sah, breiteten sich aus Mittelamerika eingeschleppte **Pocken** über Handelswege aus – auch Herrscher Huayna Cápac starb um 1527 daran. Es entbrannte ein blutiger **Bürgerkrieg** zwischen seinen Söhnen **Huáscar** und **Atahualpa**, den Atahualpa gerade erst gewonnen hatte, als 1532 die Spanier landeten.",
+          "callout": "Ohne den verheerenden Bürgerkrieg und unzufriedene unterworfene Völker hätten weniger als 200 Spanier niemals ein Millionenreich stürzen können."
+        },
+        {
+          "id": "inka-4-s2",
+          "type": "mc",
+          "question": "Welcher spanische Conquistador führte die Eroberung des Inkareichs ab 1532 an?",
+          "options": [
+            "Hernán Cortés",
+            "Francisco Pizarro",
+            "Ferdinand Magellan",
+            "Vasco da Gama"
+          ],
+          "answer": 1,
+          "explanation": "Francisco Pizarro eroberte das Inkareich (Peru), während Hernán Cortés rund zwölf Jahre zuvor das Aztekenreich in Mexiko unterworfen hatte."
+        },
+        {
+          "id": "inka-4-s3",
+          "type": "fact",
+          "eyebrow": "Der Hinterhalt von Cajamarca",
+          "title": "Das berühmteste Lösegeld der Geschichte",
+          "body": "Im November 1532 lockte Pizarro den unbewaffnet zum Treffen erschienenen **Atahualpa** in Cajamarca in einen Hinterhalt – Pferde, Stahlrüstungen und Schusswaffen lösten Panik aus. Um freizukommen, bot Atahualpa an, einen Raum so hoch er reichte mit **Gold** und zwei Räume mit **Silber** zu füllen. Das Gold kam, doch 1533 ließen die Spanier ihn dennoch hinrichten.",
+          "callout": "Erst 1572 fiel mit Vilcabamba der letzte Rückzugsort eines unabhängigen Inka-Staates – nach fast 40 Jahren Guerilla-Widerstand."
+        },
+        {
+          "id": "inka-4-s4",
+          "type": "order",
+          "question": "Bringe die Ereignisse beim Untergang des Inkareichs in die richtige Reihenfolge:",
+          "items": [
+            "Ausbruch einer Pocken-Epidemie und Bürgerkrieg zwischen Huáscar & Atahualpa",
+            "Gefangennahme Atahualpas durch Pizarro in Cajamarca (1532)",
+            "Zahlung des Gold-Lösegelds und Hinrichtung Atahualpas (1533)",
+            "Fall der letzten Zuflucht Vilcabamba (1572)"
+          ],
+          "explanation": "Der Untergang erfolgte nicht an einem Tag, sondern zog sich über Jahrzehnte des Widerstands."
+        },
+        {
+          "id": "inka-4-s5",
+          "type": "tf",
+          "statement": "Hernán Cortés war der Eroberer, der 1532 den Inka-Herrscher Atahualpa gefangen nahm.",
+          "answer": false,
+          "explanation": "Falsch! Hernán Cortés eroberte das Aztekenreich in Mexiko. Gegen die Inka zog Francisco Pizarro."
+        },
+        {
+          "id": "inka-4-s6",
+          "type": "cloze",
+          "prompt": "Das letzte unabhängige Rückzugsgebiet der Inka im Regenwald hieß {{Vilcabamba}} und hielt bis 1572 stand.",
+          "answer": "Vilcabamba",
+          "choices": [
+            "Vilcabamba",
+            "Machu Picchu",
+            "Cajamarca",
+            "Titicaca"
+          ],
+          "explanation": "Mit der Hinrichtung des letzten Herrschers Túpac Amaru endete 1572 die Inka-Dynastie."
+        }
+      ]
+    }
+  ]
+}

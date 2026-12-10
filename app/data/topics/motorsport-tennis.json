@@ -1,0 +1,173 @@
+{
+  "slug": "motorsport-tennis",
+  "title": "Formel 1, Tennis & Ausdauer",
+  "subtitle": "Königsklasse, Grand Slams, Tour de France & Marathon",
+  "category": "sport",
+  "accent": "#ef4444",
+  "image": "./assets/topics/motorsport-tennis.svg",
+  "intro": "Von über 300 km/h in Monaco bis zum fünfstündigen Wimbledon-Tiebreak und Alpenpässen auf zwei Rädern: Entdecke Zahlen, Regeln und Legenden abseits des Fußballplatzes.",
+  "lessons": [
+    {
+      "id": "mt-1",
+      "title": "1. Formel 1: Aerodynamik, Boxenstopps & Legenden",
+      "subtitle": "Warum moderne F1-Autos kopfüber an der Decke fahren könnten",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Seit 1950 wird die Formel-1-Weltmeisterschaft ausgetragen (erster Lauf in Silverstone).",
+        "Durch Abtrieb (Downforce) drücken sich F1-Wagen mit mehr als ihrem Eigengewicht auf den Asphalt.",
+        "Michael Schumacher und Lewis Hamilton teilen sich mit je 7 WM-Titeln den Rekord."
+      ],
+      "steps": [
+        {
+          "id": "mt-1-s1",
+          "type": "fact",
+          "eyebrow": "Physik bei 330 km/h",
+          "title": "Flügel, die nicht fliegen sollen",
+          "body": "Ein Flugzeugflügel erzeugt Auftrieb nach oben – ein Formel-1-Wagen kehrt das Prinzip um. Frontflügel, Heckflügel und vor allem der **Unterboden (Ground Effect)** saugen das Auto an die Strecke. Bei hohem Tempo ist der **Abtrieb** stärker als die Schwerkraft: Theoretisch könnte ein F1-Bolide ab ~180–200 km/h **kopfüber an einer Tunneldecke fahren**.",
+          "callout": "Ein moderner F1-Boxenstopp mit Wechsel aller vier Räder dauert heute unter 2 Sekunden – schneller als ein Wimpernschlag + Einatmen!"
+        },
+        {
+          "id": "mt-1-s2",
+          "type": "mc",
+          "question": "Welche beiden Fahrer halten gemeinsam den Rekord von jeweils 7 Formel-1-Weltmeistertiteln?",
+          "options": [
+            "Ayrton Senna und Alain Prost",
+            "Michael Schumacher und Lewis Hamilton",
+            "Sebastian Vettel und Max Verstappen",
+            "Niki Lauda und Juan Manuel Fangio"
+          ],
+          "answer": 1,
+          "explanation": "Michael Schumacher holte 7 Titel (1994, 1995, 2000–2004), Lewis Hamilton zog 2020 gleich (2008, 2014–2015, 2017–2020)."
+        },
+        {
+          "id": "mt-1-s3",
+          "type": "cloze",
+          "prompt": "Das Sicherheitsbügel-System über dem Cockpit eines Formel-1-Autos heißt {{Halo}} und hat seit 2018 mehrfach Leben gerettet.",
+          "answer": "Halo",
+          "choices": [
+            "Halo",
+            "DRS",
+            "HANS",
+            "KERS"
+          ],
+          "explanation": "Aus Titan gefertigt hält der Halo-Bügel einer Belastung von rund zwölf Tonnen stand."
+        },
+        {
+          "id": "mt-1-s4",
+          "type": "tf",
+          "statement": "‚DRS‘ (Drag Reduction System) öffnet auf Geraden eine Klappe am Heckflügel, um den Luftwiderstand beim Überholen zu verringern.",
+          "answer": true,
+          "explanation": "Richtig! Liegt ein Verfolger am Messpunkt unter 1 Sekunde hinter dem Vordermann, darf er in DRS-Zonen den Flügel flachstellen."
+        }
+      ]
+    },
+    {
+      "id": "mt-2",
+      "title": "2. Tennis: Grand Slams & die seltsame Zählweise",
+      "subtitle": "Warum 15, 30, 40 – und was die 4 Beläge bedeuten",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die vier Grand Slams sind Australian Open, French Open, Wimbledon und US Open.",
+        "Sie werden auf drei unterschiedlichen Belägen gespielt: Hartplatz, Sand (Clay) und Rasen.",
+        "‚Love‘ (Null) stammt wahrscheinlich vom französischen ‚l’œuf‘ (das Ei = Form einer 0)."
+      ],
+      "steps": [
+        {
+          "id": "mt-2-s1",
+          "type": "fact",
+          "eyebrow": "Die vier Kronjuwelen",
+          "title": "Rasen, rote Asche und schneller Hartplatz",
+          "body": "Wer im selben Kalenderjahr alle vier **Grand-Slam-Turniere** gewinnt, schafft den echten Grand Slam (im Einzel gelang das z. B. Rod Laver 1962/69 und Steffi Graf 1988, die dazu Olympia-Gold zum ‚Golden Slam‘ holte). Jedes Turnier testet ein anderes Spiel: In **Paris** bremst Sand den Ball extrem ab, in **Wimbledon** springt er auf Rasen flach und schnell.",
+          "callout": "Auf Rasen in Wimbledon gilt seit 1877 eine strenge Kleiderordnung: Spielerinnen und Spieler müssen fast komplett in Weiß antreten."
+        },
+        {
+          "id": "mt-2-s2",
+          "type": "mc",
+          "question": "Welches der vier Grand-Slam-Turniere wird traditionell auf Sandplatz (roter Asche) ausgetragen?",
+          "options": [
+            "Wimbledon",
+            "Australian Open",
+            "French Open (Roland Garros)",
+            "US Open"
+          ],
+          "answer": 2,
+          "explanation": "Australian Open und US Open laufen auf Hartplatz, Wimbledon auf Rasen, Roland Garros in Paris auf Sand – dort triumphierte Rafael Nadal rekordverdächtige 14-mal."
+        },
+        {
+          "id": "mt-2-s3",
+          "type": "tf",
+          "statement": "Steffi Graf ist bis heute der einzige Mensch im Einzel, der innerhalb eines Kalenderjahres alle vier Grand Slams UND Olympisches Gold gewonnen hat (Golden Slam 1988).",
+          "answer": true,
+          "explanation": "Richtig! 1988 gewann sie Melbourne, Paris, Wimbledon, New York und Olympisches Gold in Seoul."
+        },
+        {
+          "id": "mt-2-s4",
+          "type": "cloze",
+          "prompt": "Im Tennis steht der englische Begriff {{Love}} für den Punktestand Null.",
+          "answer": "Love",
+          "choices": [
+            "Love",
+            "Break",
+            "Deuce",
+            "Ace"
+          ],
+          "explanation": "‚Deuce‘ bedeutet Einstand (40:40) und kommt vom französischen ‚à deux‘ (beide gleich)."
+        }
+      ]
+    },
+    {
+      "id": "mt-3",
+      "title": "3. Tour de France & Marathon-Wunder",
+      "subtitle": "Gelbes Trikot, Windschatten und die magischen 42,195 km",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die Tour de France (seit 1903) führt über rund 3.500 km durch Frankreich und Nachbarländer.",
+        "Windschattenfahren im Peloton spart bis zu 30–40 % Energie.",
+        "Die Marathondistanz von 42,195 km geht auf die Olympischen Spiele 1908 in London zurück."
+      ],
+      "steps": [
+        {
+          "id": "mt-3-s1",
+          "type": "fact",
+          "eyebrow": "Warum genau 42,195 km?",
+          "title": "Ein königlicher Wunsch aus London",
+          "body": "Warum sind es beim Marathon ausgerechnet **42,195 Kilometer** und keine glatten 40? Bei Olympia 1908 in London sollte der Lauf direkt vor **Schloss Windsor** starten (damit die königlichen Kinder zusehen konnten) und exakt vor der königlichen Loge im White-City-Stadion enden. Diese Strecke maß exakt 26 Meilen und 385 Yards – **42,195 km**.",
+          "callout": "1921 wurde genau diese ungerade Londoner Distanz als weltweiter Standard festgelegt!"
+        },
+        {
+          "id": "mt-3-s2",
+          "type": "mc",
+          "question": "Welche Farbe trägt der Gesamtführende bei der Tour de France?",
+          "options": [
+            "Grün",
+            "Gelb (Maillot Jaune)",
+            "Gepunktet",
+            "Rosa"
+          ],
+          "answer": 1,
+          "explanation": "Gelb war die Papierfarbe der gründenden Sportzeitung *L’Auto*! Rosa (*Maglia Rosa*) gehört zum Giro d’Italia, Grün bei der Tour dem Punktbesten (Sprinter)."
+        },
+        {
+          "id": "mt-3-s3",
+          "type": "tf",
+          "statement": "Im Hauptfeld (Peloton) eines Radrennens können Fahrer im Windschatten bis zu rund ein Drittel ihrer Kraft einsparen.",
+          "answer": true,
+          "explanation": "Richtig! Bei 45 km/h geht über 80 % der Tretleistung gegen den Luftwiderstand – darum arbeitet ein Team im Windschatten zusammen."
+        },
+        {
+          "id": "mt-3-s4",
+          "type": "mc",
+          "question": "Welcher Sportart verdankt das ‚Maillot à pois‘ (gepunktetes Trikot) bei der Tour de France seine Bedeutung?",
+          "options": [
+            "Dem besten Zeitfahrer",
+            "Dem besten Bergfahrer (Bergwertung)",
+            "Dem jüngsten Fahrer unter 25 Jahren",
+            "Dem Gesamtsieger der Vorwoche"
+          ],
+          "answer": 1,
+          "explanation": "Wer als Erster über legendäre Alpen- und Pyrenäenpässe wie den Col du Tourmalet fährt, sammelt Punkte für das Bergtrikot."
+        }
+      ]
+    }
+  ]
+}

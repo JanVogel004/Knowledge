@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="kk-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#164e63"/>
+    </linearGradient>
+    </defs>
+  
+    <rect width="800" height="450" fill="url(#kk-sky)"/>
+    <!-- Radar / Sputnik rings -->
+    <g transform="translate(560 140)" stroke="#22d3ee" fill="none" opacity="0.28">
+      <circle r="48" stroke-width="2"/>
+      <circle r="86" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <circle r="126" stroke-width="1.5"/>
+      <circle r="168" stroke-width="1" stroke-dasharray="4 8"/>
+    </g>
+    <!-- Crescent Moon -->
+    <circle cx="675" cy="90" r="34" fill="#fef08a"/>
+    <circle cx="690" cy="82" r="30" fill="#0b1528"/>
+    <!-- Rocket launching -->
+    <g transform="translate(560 155) rotate(22)">
+      <path d="M0 -72 C20 -36 22 18 16 54 L-16 54 C-22 18 -20 -36 0 -72 Z" fill="#f8fafc"/>
+      <path d="M-16 26 L-34 62 L-14 54 Z" fill="#f43f5e"/>
+      <path d="M16 26 L34 62 L14 54 Z" fill="#f43f5e"/>
+      <circle cx="0" cy="-12" r="10" fill="#06b6d4"/>
+      <polygon points="-10,54 10,54 0,115" fill="#fb923c"/>
+    </g>
+    <!-- City skyline & Brandenburg Gate inspired arch -->
+    <g fill="#1e293b">
+      <rect x="40" y="210" width="46" height="170"/>
+      <rect x="96" y="170" width="54" height="210"/>
+      <rect x="164" y="235" width="42" height="145"/>
+      <rect x="220" y="190" width="60" height="190"/>
+      <rect x="295" y="245" width="50" height="135"/>
+    </g>
+    <!-- Split Wall foreground -->
+    <path d="M0 335 L335 335 L318 380 L355 450 L0 450 Z" fill="#334155"/>
+    <path d="M395 335 L800 335 L800 450 L375 450 L412 380 Z" fill="#475569"/>
+    <rect x="0" y="325" width="338" height="16" rx="8" fill="#f43f5e"/>
+    <rect x="392" y="325" width="408" height="16" rx="8" fill="#22d3ee"/>
+    
+</svg>

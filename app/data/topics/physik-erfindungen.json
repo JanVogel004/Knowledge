@@ -1,0 +1,172 @@
+{
+  "slug": "physik-erfindungen",
+  "title": "Physik, Chemie & Erfindungen",
+  "subtitle": "Energie, Licht, Elemente & Meilensteine der Technik",
+  "category": "natur-technik",
+  "accent": "#f59e0b",
+  "image": "./assets/topics/physik-erfindungen.webp",
+  "intro": "Warum fliegt ein Flugzeug, wie ordnet das Periodensystem alle Bausteine des Universums, und welche Erfindungen haben unseren Alltag am stärksten verändert?",
+  "lessons": [
+    {
+      "id": "pe-1",
+      "title": "1. Energie, Kräfte & Einsteins Weltbild",
+      "subtitle": "Von Newtons Apfel bis zur Relativitätstheorie",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Energie geht niemals verloren, sondern wandelt sich nur von einer Form in eine andere um.",
+        "Isaac Newton formulierte die drei Bewegungsgesetze und das Gravitationsgesetz.",
+        "Albert Einstein zeigte mit E = mc², dass Masse und Energie zwei Seiten derselben Medaille sind."
+      ],
+      "steps": [
+        {
+          "id": "pe-1-s1",
+          "type": "fact",
+          "eyebrow": "Grundgesetz der Natur",
+          "title": "Nichts geht verloren: Energieerhaltung",
+          "body": "Egal ob ein Auto bremst, ein Wasserfall stürzt oder eine Solarzelle Strom liefert: Energie wird **niemals erschaffen oder vernichtet**, sie wechselt nur ihre Form – etwa von Lageenergie zu Bewegung und Reibungswärme. Auch im Universum gilt diese strenge Buchhaltung.",
+          "callout": "Auf dem Mond wiegt man nur ein Sechstel so viel wie auf der Erde, weil die Schwerkraft geringer ist – die eigene Masse (in Kilogramm) bleibt aber exakt gleich!"
+        },
+        {
+          "id": "pe-1-s2",
+          "type": "mc",
+          "question": "Wofür steht das ‚c‘ in Albert Einsteins berühmter Formel E = m · c²?",
+          "options": [
+            "Celsius-Temperatur",
+            "Lichtgeschwindigkeit im Vakuum",
+            "Elektrische Ladung (Coulomb)",
+            "Schallgeschwindigkeit"
+          ],
+          "answer": 1,
+          "explanation": "Da die Lichtgeschwindigkeit c (~300.000 km/s) im Quadrat extrem groß ist, steckt schon in winzigen Massen gewaltige Energie."
+        },
+        {
+          "id": "pe-1-s3",
+          "type": "tf",
+          "statement": "Im luftleeren Vakuum fallen eine schwere Eisenkugel und eine leichte Vogelfeder exakt gleich schnell zu Boden.",
+          "answer": true,
+          "explanation": "Richtig! Auf der Erde bremst nur der Luftwiderstand die Feder. Astronaut David Scott führte genau dieses Experiment 1971 auf dem Mond mit Hammer und Falkenfeder vor!"
+        },
+        {
+          "id": "pe-1-s4",
+          "type": "cloze",
+          "prompt": "Das Phänomen, dass weißes Sonnenlicht durch ein Glasprisma in alle Spektralfarben aufgespalten wird, nennt man {{Brechung}} (Dispersion).",
+          "answer": "Brechung",
+          "choices": [
+            "Brechung",
+            "Induktion",
+            "Sublimation",
+            "Osmose"
+          ],
+          "explanation": "Verschiedene Farben (Wellenlängen) werden im Glas unterschiedlich stark abgelenkt – genau so entstehen am Himmel auch Regenbögen."
+        }
+      ]
+    },
+    {
+      "id": "pe-2",
+      "title": "2. Chemie im Alltag & das Periodensystem",
+      "subtitle": "Atome, Elemente und warum Eis auf Wasser schwimmt",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Jedes Atom besteht aus Protonen und Neutronen im Kern sowie Elektronen in der Hülle.",
+        "Dmitri Mendelejew ordnete 1869 die Elemente nach ähnlichen Eigenschaften im Periodensystem.",
+        "Wasser hat bei +4 °C seine höchste Dichte – darum gefrieren Seen von oben nach unten."
+      ],
+      "steps": [
+        {
+          "id": "pe-2-s1",
+          "type": "fact",
+          "eyebrow": "Dichteanomalie",
+          "title": "Warum Fische im Winter überleben",
+          "body": "Fast alle Stoffe ziehen sich beim Abkühlen zusammen und werden schwerer. **Wasser** ist eine geniale Ausnahme: Unter **+4 °C** dehnt es sich wieder aus! Deshalb ist **Eis leichter als flüssiges Wasser** und schwimmt oben als isolierende Decke – sonst würden Flüsse und Seen von unten komplett durchfrieren.",
+          "callout": "Die Luft, die wir einatmen, besteht gar nicht hauptsächlich aus Sauerstoff: rund 78 % sind Stickstoff, nur 21 % Sauerstoff und ~1 % Edelgase & CO₂."
+        },
+        {
+          "id": "pe-2-s2",
+          "type": "mc",
+          "question": "Welches ist das häufigste chemische Element im gesamten Universum?",
+          "options": [
+            "Sauerstoff",
+            "Kohlenstoff",
+            "Wasserstoff",
+            "Eisen"
+          ],
+          "answer": 2,
+          "explanation": "Wasserstoff (Ordnungszahl 1, Symbol H) macht rund drei Viertel der sichtbaren Materie im Kosmos aus."
+        },
+        {
+          "id": "pe-2-s3",
+          "type": "cloze",
+          "prompt": "Auf dem {{Periodensystem}} ordnete Dmitri Mendelejew 1869 die chemischen Elemente nach Atommasse und Eigenschaften an.",
+          "answer": "Periodensystem",
+          "choices": [
+            "Periodensystem",
+            "Spektrometer",
+            "Katalysator",
+            "Elektrolyseur"
+          ],
+          "explanation": "Genial: Mendelejew ließ sogar Lücken für noch unentdeckte Elemente und sagte deren Eigenschaften voraus!"
+        },
+        {
+          "id": "pe-2-s4",
+          "type": "tf",
+          "statement": "Ein Diamant und die weiche Graphit-Mine eines Bleistifts bestehen chemisch gesehen aus demselben Element: reinem Kohlenstoff.",
+          "answer": true,
+          "explanation": "Richtig! Nur die räumliche Kristallstruktur der Kohlenstoffatome unterscheidet sich – unter extremem Druck und Hitze entsteht Diamant."
+        }
+      ]
+    },
+    {
+      "id": "pe-3",
+      "title": "3. Erfindungen, die unsere Welt veränderten",
+      "subtitle": "Dampfmaschine, Elektrizität, Penicillin und Transistor",
+      "durationMinutes": 4,
+      "takeaways": [
+        "James Watts verbesserte Dampfmaschine trieb ab ~1776 die Industrielle Revolution an.",
+        "Alexander Fleming entdeckte 1928 zufällig das erste Antibiotikum Penicillin.",
+        "Der Transistor (1947) ersetzte klobige Elektronenröhren und machte Computer erst möglich."
+      ],
+      "steps": [
+        {
+          "id": "pe-3-s1",
+          "type": "fact",
+          "eyebrow": "Zufall & Genialität",
+          "title": "Eine schimmelige Petrischale rettet Millionen Leben",
+          "body": "1928 kehrte der schottische Arzt **Alexander Fleming** aus dem Urlaub ins Labor zurück und bemerkte auf einer vergessenen Bakterienplatte einen Schimmelpilz (*Penicillium*), um den herum alle Bakterien abgestorben waren. Dieses **Penicillin** läutete die Ära der Antibiotika ein – zuvor konnte schon ein kleiner Kratzer tödlich enden.",
+          "callout": "Ebenso revolutionär war 1947 der **Transistor** aus den Bell Labs: Heute sitzen Milliarden winziger Transistoren auf einem einzigen Smartphone-Chip!"
+        },
+        {
+          "id": "pe-3-s2",
+          "type": "order",
+          "question": "Bringe diese bahnbrechenden Erfindungen in die richtige zeitliche Reihenfolge:",
+          "items": [
+            "Verbesserte Dampfmaschine durch James Watt (~1776)",
+            "Erste brauchbare Glühlampe / Stromnetze (~1879)",
+            "Entdeckung des Penicillins (1928)",
+            "Erfindung des Transistors (1947)"
+          ],
+          "explanation": "Mechanische Energie, Elektrifizierung, moderne Medizin und Mikroelektronik bauten in knapp 170 Jahren aufeinander auf."
+        },
+        {
+          "id": "pe-3-s3",
+          "type": "mc",
+          "question": "Welche beiden Physikerinnen bzw. Forscher prägten um 1900 die Erforschung der Radioaktivität und entdeckten Polonium und Radium?",
+          "options": [
+            "Marie und Pierre Curie",
+            "Rosalind Franklin und Niels Bohr",
+            "Ada Lovelace und Michael Faraday",
+            "Max Planck und Werner Heisenberg"
+          ],
+          "answer": 0,
+          "explanation": "Marie Curie war die erste Frau mit Nobelpreis – und bis heute die einzige Person mit Nobelpreisen in zwei verschiedenen Naturwissenschaften (Physik und Chemie)."
+        },
+        {
+          "id": "pe-3-s4",
+          "type": "tf",
+          "statement": "Thomas Edison war zwar Pionier der elektrischen Beleuchtung, doch Nikola Tesla und George Westinghouse setzten sich mit dem Wechselstromsystem für lange Leitungen durch.",
+          "answer": true,
+          "explanation": "Richtig! Wechselstrom ließ sich über Transformatoren verlustärmer über große Entfernungen übertragen als Edisons Gleichstrom."
+        }
+      ]
+    }
+  ]
+}

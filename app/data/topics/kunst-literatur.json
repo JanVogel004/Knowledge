@@ -1,0 +1,171 @@
+{
+  "slug": "kunst-literatur",
+  "title": "Kunst, Musik & Weltliteratur",
+  "subtitle": "Meisterwerke, Epochen von Barock bis Moderne & Klassiker",
+  "category": "kultur-denken",
+  "accent": "#ec4899",
+  "image": "./assets/topics/kunst-literatur.svg",
+  "intro": "Warum ist die Mona Lisa weltberühmt, was unterscheidet Barock von Impressionismus, und welche Bücher prägen unser Denken seit Jahrhunderten? Kompakt und anschaulich erklärt.",
+  "lessons": [
+    {
+      "id": "kl-1",
+      "title": "1. Berühmte Gemälde & wie man Kunst liest",
+      "subtitle": "Von da Vinci und Rembrandt bis Van Gogh und Picasso",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Leonardo da Vincis ‚Mona Lisa‘ wurde 1911 aus dem Louvre gestohlen – erst das machte sie zur Pop-Ikone.",
+        "Impressionisten wie Claude Monet malten erstmals draußen unter freiem Himmel (Licht & Momentaufnahme).",
+        "Vincent van Gogh verkaufte zu Lebzeiten kaum Bilder – heute zählt ‚Sternennacht‘ zu den ikonischsten Werken."
+      ],
+      "steps": [
+        {
+          "id": "kl-1-s1",
+          "type": "fact",
+          "eyebrow": "Geheimnis eines Lächelns",
+          "title": "Warum ausgerechnet die Mona Lisa so berühmt ist",
+          "body": "Jahrhundertelang war die **Mona Lisa** ein geschätztes, aber nicht das bekannteste Werk im Pariser Louvre. Doch **1911** schmuggelte ein italienischer Handwerker das nur 77 × 53 cm große Gemälde unter seinem Mantel aus dem Museum. Zwei Jahre lang berichteten Zeitungen weltweit über die Jagd – als es wieder auftauchte, strömten Millionen Besucher herbei.",
+          "callout": "Technisch brillant war Leonardo da Vincis ‚Sfumato‘-Technik: extrem weiche, rauchige Übergänge ohne harte Konturen."
+        },
+        {
+          "id": "kl-1-s2",
+          "type": "mc",
+          "question": "Welche Stilrichtung des späten 19. Jahrhunderts (z. B. Claude Monet) versuchte vor allem, flüchtiges Licht, Atmosphäre und den Augenblick einzufangen?",
+          "options": [
+            "Der Kubismus",
+            "Der Impressionismus",
+            "Der Expressionismus",
+            "Die Gotik"
+          ],
+          "answer": 1,
+          "explanation": "Benannt nach Monets Gemälde ‚Impression, soleil levant‘ (1872) – Kritiker meinten den Namen anfangs spöttisch!"
+        },
+        {
+          "id": "kl-1-s3",
+          "type": "tf",
+          "statement": "Pablo Picassos monumentales Schwarz-Weiß-Gemälde ‚Guernica‘ (1937) klagt die Zerstörung einer baskischen Stadt im Spanischen Bürgerkrieg an.",
+          "answer": true,
+          "explanation": "Richtig! Es gilt bis heute als eines der eindringlichsten Antikriegsbilder der Kunstgeschichte."
+        },
+        {
+          "id": "kl-1-s4",
+          "type": "cloze",
+          "prompt": "Der niederländische Maler {{Vincent van Gogh}} schuf in wirbelnden Pinselstrichen Meisterwerke wie ‚Die Sternennacht‘ und ‚Sonnenblumen‘.",
+          "answer": "Vincent van Gogh",
+          "choices": [
+            "Vincent van Gogh",
+            "Rembrandt",
+            "Johannes Vermeer",
+            "Salvador Dalí"
+          ],
+          "explanation": "Seinen berühmtesten Durchbruch erlebte sein Werk erst nach seinem Tod 1890, auch dank des Einsatzes seiner Schwägerin Johanna van Gogh-Bonger."
+        }
+      ]
+    },
+    {
+      "id": "kl-2",
+      "title": "2. Klassische Musik & ihre Epochen",
+      "subtitle": "Barock (Bach), Klassik (Mozart/Beethoven) und Romantik",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Im Barock (ca. 1600–1750) prägten kunstvolle Polyphonie und Cembalo/Orgel Werke von Bach und Vivaldi.",
+        "Die Wiener Klassik (Haydn, Mozart, Beethoven) schuf klare Sonaten- und Sinfonieformen.",
+        "Ludwig van Beethoven führte die Musik in die Romantik – obwohl er seine 9. Sinfonie völlig ertaubt komponierte."
+      ],
+      "steps": [
+        {
+          "id": "kl-2-s1",
+          "type": "fact",
+          "eyebrow": "Ohne Gehör zum Meisterwerk",
+          "title": "Beethoven hörte die 9. Sinfonie nur im Kopf",
+          "body": "Ab Ende zwanzig verlor **Ludwig van Beethoven** schrittweise sein Gehör. Bei der Uraufführung seiner legendären **9. Sinfonie** (mit der ‚Ode an die Freude‘, heute Europahymne) im Jahr 1824 war er praktisch taub – eine Solistin musste ihn nach dem Schlussakkord sanft zum Publikum drehen, damit er den tobenden Applaus sah.",
+          "callout": "Wie konnte er komponieren? Durch jahrzehntelang geschultes ‚inneres Hören‘ – er hörte jede Note präzise im Kopf!"
+        },
+        {
+          "id": "kl-2-s2",
+          "type": "order",
+          "question": "Ordne diese Komponisten grob ihren Epochen nach in der richtigen zeitlichen Reihenfolge:",
+          "items": [
+            "Johann Sebastian Bach (Barock)",
+            "Wolfgang Amadeus Mozart (Wiener Klassik)",
+            "Frédéric Chopin (Romantik)"
+          ],
+          "explanation": "Bach starb 1750, Mozart lebte 1756–1791, Chopin prägte ab den 1830ern die Klavier-Romantik."
+        },
+        {
+          "id": "kl-2-s3",
+          "type": "mc",
+          "question": "Welcher Barock-Komponist schuf die berühmten Violinkonzerte ‚Die vier Jahreszeiten‘?",
+          "options": [
+            "Antonio Vivaldi",
+            "Georg Friedrich Händel",
+            "Franz Schubert",
+            "Richard Wagner"
+          ],
+          "answer": 0,
+          "explanation": "Der Venezianer Antonio Vivaldi veröffentlichte ‚Le quattro stagioni‘ im Jahr 1725."
+        },
+        {
+          "id": "kl-2-s4",
+          "type": "tf",
+          "statement": "Die Melodie der offiziellen Europahymne stammt aus dem letzten Satz von Beethovens 9. Sinfonie.",
+          "answer": true,
+          "explanation": "Richtig! Mit Friedrich Schillers Text ‚Freude, schöner Götterfunken‘."
+        }
+      ]
+    },
+    {
+      "id": "kl-3",
+      "title": "3. Meilensteine der Weltliteratur",
+      "subtitle": "Von Homer und Shakespeare bis Goethe und George Orwell",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Homers ‚Ilias‘ und ‚Odyssee‘ zählen zu den ältesten erhaltenen Epen Europas.",
+        "William Shakespeare prägte das englische Theater (Hamlet, Romeo und Julia, Macbeth).",
+        "George Orwells ‚1984‘ schuf Begriffe wie ‚Big Brother‘ und ‚Doppeldenk‘ für totalitäre Überwachung."
+      ],
+      "steps": [
+        {
+          "id": "kl-3-s1",
+          "type": "fact",
+          "eyebrow": "Bücher, die Sprache formten",
+          "title": "Warum wir heute noch ‚Faust‘ und ‚1984‘ zitieren",
+          "body": "Große Literatur überlebt Jahrhunderte, weil sie Grundfragen des Menschseins berührt: **Goethes ‚Faust‘** fragt nach Wissensdurst und Versuchung, **Mary Shelleys ‚Frankenstein‘** (1818 von einer 19-Jährigen geschrieben!) warnt vor unbedachter Wissenschaft, und **George Orwells ‚1984‘** seziert Macht über Sprache und Wahrheit.",
+          "callout": "William Shakespeare bereicherte die englische Sprache laut Sprachforschern um über 1.500 erstmals dokumentierte Wörter und Redewendungen!"
+        },
+        {
+          "id": "kl-3-s2",
+          "type": "mc",
+          "question": "Wer schrieb die berühmte Tragödie ‚Faust‘ über den Gelehrten, der einen Pakt mit Mephisto schließt?",
+          "options": [
+            "Friedrich Schiller",
+            "Johann Wolfgang von Goethe",
+            "Heinrich Heine",
+            "Thomas Mann"
+          ],
+          "answer": 1,
+          "explanation": "Goethe arbeitete über 60 Jahre lang an ‚Faust I‘ (1808) und ‚Faust II‘ (1832)."
+        },
+        {
+          "id": "kl-3-s3",
+          "type": "cloze",
+          "prompt": "Im Roman ‚{{1984}}‘ von George Orwell überwacht ‚Big Brother‘ den fiktiven Staat Ozeanien bis in die Gedanken seiner Bürger.",
+          "answer": "1984",
+          "choices": [
+            "1984",
+            "Brave New World",
+            "Fahrenheit 451",
+            "Der Prozess"
+          ],
+          "explanation": "Orwell schrieb das Buch 1948 – und drehte die letzten beiden Ziffern einfach zu ‚1984‘ um."
+        },
+        {
+          "id": "kl-3-s4",
+          "type": "tf",
+          "statement": "Miguel de Cervantes’ ‚Don Quijote‘ (1605) gilt als einer der ersten großen modernen Romane Europas.",
+          "answer": true,
+          "explanation": "Richtig! Der Kampf des verträumten Ritters gegen Windmühlen wurde sogar zur weltbekannten Redewendung."
+        }
+      ]
+    }
+  ]
+}

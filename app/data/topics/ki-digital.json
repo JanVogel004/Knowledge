@@ -1,0 +1,173 @@
+{
+  "slug": "ki-digital",
+  "title": "Computer, Internet & KI",
+  "subtitle": "Von Alan Turing über TCP/IP bis zu modernen Sprachmodellen",
+  "category": "natur-technik",
+  "accent": "#0ea5e9",
+  "image": "./assets/topics/ki-digital.svg",
+  "intro": "Wie verwandeln Nullen und Einsen ein Stück Silizium in das World Wide Web und künstliche Intelligenz? Verstehe die wichtigsten Meilensteine unserer digitalen Welt.",
+  "lessons": [
+    {
+      "id": "ki-1",
+      "title": "1. Vom ersten Algorithmus zum Mikrochip",
+      "subtitle": "Ada Lovelace, Alan Turing und das Binärsystem",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Ada Lovelace schrieb bereits 1843 den ersten Computer-Algorithmus für eine mechanische Rechenmaschine.",
+        "Computer rechnen binär (0 und 1), weil Transistoren wie winzige elektronische Schalter arbeiten.",
+        "Moores Gesetz beschrieb jahrzehntelang die Verdopplung der Transistoren auf Chips alle ~2 Jahre."
+      ],
+      "steps": [
+        {
+          "id": "ki-1-s1",
+          "type": "fact",
+          "eyebrow": "Die erste Programmiererin",
+          "title": "Code vor der Elektrizität",
+          "body": "Lange bevor es elektronische Computer gab, entwarf der Brite Charles Babbage eine mechanische ‚Analytical Engine‘ aus Zahnrädern. Die Mathematikerin **Ada Lovelace** erkannte 1843 als Erste, dass die Maschine nicht nur Zahlen, sondern auch Musik und Symbole verarbeiten könnte – und schrieb den ersten publizierten **Algorithmus**.",
+          "callout": "Rund 100 Jahre später legte Alan Turing mit seiner theoretischen ‚Turing-Maschine‘ (1936) das Fundament der modernen Informatik."
+        },
+        {
+          "id": "ki-1-s2",
+          "type": "mc",
+          "question": "Warum arbeiten digitale Computer intern mit dem Binärsystem (0 und 1)?",
+          "options": [
+            "Weil Menschen nur bis zwei zählen konnten",
+            "Weil elektrische Zustände (Strom aus / Strom an) sich extrem zuverlässig schalten und unterscheiden lassen",
+            "Weil das Internet nur zwei Farben unterstützt",
+            "Weil Nullen weniger Speicherplatz brauchen als Einsen"
+          ],
+          "answer": 1,
+          "explanation": "Ein ‚Bit‘ kennt genau zwei Zustände (0 oder 1); acht Bits ergeben ein ‚Byte‘ (256 mögliche Werte)."
+        },
+        {
+          "id": "ki-1-s3",
+          "type": "tf",
+          "statement": "Ein Byte besteht aus genau 8 Bits.",
+          "answer": true,
+          "explanation": "Richtig! Ein Byte (8 Bits) reichte klassisch genau aus, um ein Textzeichen wie ‚A‘ oder ‚7‘ zu speichern."
+        },
+        {
+          "id": "ki-1-s4",
+          "type": "cloze",
+          "prompt": "Der britische Mathematiker {{Alan Turing}} schlug 1950 einen Test vor, um zu prüfen, ob eine Maschine intelligentes Verhalten zeigt.",
+          "answer": "Alan Turing",
+          "choices": [
+            "Alan Turing",
+            "Tim Berners-Lee",
+            "John von Neumann",
+            "Bill Gates"
+          ],
+          "explanation": "Der sogenannte Turing-Test prüft, ob ein Mensch im Textdialog eine Maschine von einem Menschen unterscheiden kann."
+        }
+      ]
+    },
+    {
+      "id": "ki-2",
+      "title": "2. Internet vs. World Wide Web",
+      "subtitle": "Datenpakete, DNS und Tim Berners-Lees Erfindung 1989",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Das Internet ist das globale Netz aus Kabeln, Routern und Protokollen (TCP/IP) – entstanden aus dem ARPANET.",
+        "Das World Wide Web (WWW) ist nur ein Dienst auf dem Internet (Webseiten, HTML, Links).",
+        "DNS funktioniert wie das Telefonbuch des Internets und übersetzt Domainnamen in IP-Adressen."
+      ],
+      "steps": [
+        {
+          "id": "ki-2-s1",
+          "type": "fact",
+          "eyebrow": "Oft verwechselt",
+          "title": "Straße (Internet) vs. Autos (WWW)",
+          "body": "Das **Internet** ist nicht dasselbe wie das **World Wide Web**. Das Internet ist die Infrastruktur aus Unterseekabeln, Glasfaser und Routern (wie das Straßennetz), das Daten in kleinen Paketen über **TCP/IP** verschickt. Das **WWW** wurde 1989 von **Tim Berners-Lee** am CERN erfunden – es nutzt **HTTP** und **HTML**, um Dokumente über Hyperlinks zu verknüpfen.",
+          "callout": "Über 95 % des weltweiten interkontinentalen Datenverkehrs laufen nicht über Satelliten, sondern über armdicke Glasfaserkabel am Meeresboden!"
+        },
+        {
+          "id": "ki-2-s2",
+          "type": "mc",
+          "question": "Welche Aufgabe hat das DNS (Domain Name System) im Internet?",
+          "options": [
+            "Es verschlüsselt Passwörter auf Webseiten",
+            "Es übersetzt menschenlesbare Domainnamen (z. B. wikipedia.org) in numerische IP-Adressen",
+            "Es blockiert automatisch Viren und Spam",
+            "Es komprimiert Videos für Smartphones"
+          ],
+          "answer": 1,
+          "explanation": "Ohne DNS müssten wir uns statt kurzer Webadressen kryptische IP-Zahlenfolgen merken."
+        },
+        {
+          "id": "ki-2-s3",
+          "type": "tf",
+          "statement": "Der Großteil des weltweiten Internetverkehrs zwischen Kontinenten wird über Satelliten im All übertragen.",
+          "answer": false,
+          "explanation": "Falsch! Fast der gesamte transozeanische Datenverkehr läuft blitzschnell durch Glasfaser-Seekabel auf dem Ozeanboden."
+        },
+        {
+          "id": "ki-2-s4",
+          "type": "cloze",
+          "prompt": "Das ‚S‘ am Ende von {{HTTPS}} zeigt an, dass die Verbindung zwischen Browser und Server verschlüsselt ist.",
+          "answer": "HTTPS",
+          "choices": [
+            "HTTPS",
+            "HTML",
+            "IPv6",
+            "USB"
+          ],
+          "explanation": "Das ‚S‘ steht für ‚Secure‘ (über TLS-Verschlüsselung)."
+        }
+      ]
+    },
+    {
+      "id": "ki-3",
+      "title": "3. Wie Künstliche Intelligenz heute lernt",
+      "subtitle": "Machine Learning, neuronale Netze & Large Language Models",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Statt fester Wenn-Dann-Regeln erkennt Machine Learning Muster aus großen Datenmengen.",
+        "Künstliche neuronale Netze sind grob von Signalverknüpfungen im Gehirn inspiriert.",
+        "Sprachmodelle (LLMs) basieren auf der Transformer-Architektur und sagen wahrscheinliche nächste Tokens voraus."
+      ],
+      "steps": [
+        {
+          "id": "ki-3-s1",
+          "type": "fact",
+          "eyebrow": "Vom Regelbuch zum Lernen",
+          "title": "Was hinter Chatbots & Sprachmodellen steckt",
+          "body": "Klassische Software folgt starren Regeln, die ein Mensch programmiert hat. **Machine Learning** dreht das um: Das Modell erhält Millionen Beispiele und passt Millionen oder Milliarden mathematischer Gewichte an, bis es Muster erkennt. Moderne **LLMs** zerlegen Text in kleine Wortteile (**Tokens**) und berechnen per **Transformer-Architektur**, was als Nächstes sinnvoll folgt.",
+          "callout": "Weil Sprachmodelle auf Wahrscheinlichkeiten basieren, können sie manchmal überzeugend klingende, aber falsche Fakten erfinden – man nennt das ‚Halluzinieren‘."
+        },
+        {
+          "id": "ki-3-s2",
+          "type": "mc",
+          "question": "Welche 2017 vorgestellte KI-Architektur bildet die Grundlage fast aller heutigen großen Sprachmodelle (wie GPT oder Gemini)?",
+          "options": [
+            "Das Transformer-Modell",
+            "Die Turing-Tabellenkalkulation",
+            "Das Lochkarten-System",
+            "Die Blockchain"
+          ],
+          "answer": 0,
+          "explanation": "Das Paper ‚Attention Is All You Need‘ stellte 2017 die Transformer-Architektur vor – sie erfasst Zusammenhänge in ganzen Texten gleichzeitig."
+        },
+        {
+          "id": "ki-3-s3",
+          "type": "tf",
+          "statement": "Ein KI-‚Halluzinieren‘ bedeutet, dass ein Sprachmodell sich plötzlich seiner selbst bewusst wird.",
+          "answer": false,
+          "explanation": "Falsch! ‚Halluzinieren‘ beschreibt schlicht, dass das Modell faktisch falsche oder erfundene Informationen selbstbewusst formuliert."
+        },
+        {
+          "id": "ki-3-s4",
+          "type": "cloze",
+          "prompt": "Sprachmodelle verarbeiten Text nicht buchstabenweise, sondern zerlegen ihn in Wortbausteine namens {{Tokens}}.",
+          "answer": "Tokens",
+          "choices": [
+            "Tokens",
+            "Pixel",
+            "Cookies",
+            "Router"
+          ],
+          "explanation": "Ein Token entspricht im Deutschen oder Englischen grob drei bis vier Zeichen bzw. einem kurzen Wort."
+        }
+      ]
+    }
+  ]
+}

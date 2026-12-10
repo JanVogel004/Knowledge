@@ -1,0 +1,185 @@
+{
+  "slug": "geografie-welt",
+  "title": "Länder, Hauptstädte & Rekorde",
+  "subtitle": "Kontinente, Flüsse, Gebirge & überraschende Grenzen",
+  "category": "geografie",
+  "accent": "#10b981",
+  "image": "./assets/topics/geografie-welt.svg",
+  "intro": "Heißt die Hauptstadt von Australien wirklich Sydney? Welches Land hat die meisten Zeitzonen, und wo fließen die längsten Ströme? Teste dein Weltkarten-Wissen!",
+  "lessons": [
+    {
+      "id": "geo-1",
+      "title": "1. Hauptstadt-Fallen & überraschende Fakten",
+      "subtitle": "Canberra, Brasilia, Bern und andere Klassiker",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Oft ist nicht die größte Metropole die Hauptstadt (z. B. Canberra, Ottawa, Brasília, Bern).",
+        "Frankreich hat durch seine Überseegebiete die meisten Zeitzonen eines einzelnen Staates (12).",
+        "Russland ist flächenmäßig der größte Staat der Erde, der Vatikan der kleinste."
+      ],
+      "steps": [
+        {
+          "id": "geo-1-s1",
+          "type": "fact",
+          "eyebrow": "Typische Quiz-Fallen",
+          "title": "Große Metropole ≠ Hauptstadt",
+          "body": "Wer bei Australien sofort ‚Sydney‘, bei Brasilien ‚Rio‘ oder bei Kanada ‚Toronto‘ ruft, tappt in die berühmteste Geografie-Falle! Viele Länder gründeten oder wählten bewusst **neutrale Hauptstädte** als Kompromiss zwischen rivalisierenden Großstädten – wie **Canberra** (zwischen Sydney und Melbourne) oder **Brasília** im Landesinneren.",
+          "callout": "Überraschung auf der Weltkarte: Durch Überseegebiete wie Französisch-Guayana, Réunion oder Polynesien erstreckt sich Frankreich über ganze 12 Zeitzonen – mehr als Russland (11)!"
+        },
+        {
+          "id": "geo-1-s2",
+          "type": "mc",
+          "question": "Wie heißt die offizielle Hauptstadt von Australien?",
+          "options": [
+            "Sydney",
+            "Melbourne",
+            "Canberra",
+            "Brisbane"
+          ],
+          "answer": 2,
+          "explanation": "Canberra wurde ab 1913 eigens als Planhauptstadt errichtet, weil sich Sydney und Melbourne nicht einigen konnten."
+        },
+        {
+          "id": "geo-1-s3",
+          "type": "mc",
+          "question": "Welches Land hat die Hauptstadt Ottawa?",
+          "options": [
+            "Neuseeland",
+            "Kanada",
+            "Irland",
+            "Südafrika"
+          ],
+          "answer": 1,
+          "explanation": "Ottawa liegt an der Grenze zwischen dem englischsprachigen Ontario und dem französischsprachigen Québec."
+        },
+        {
+          "id": "geo-1-s4",
+          "type": "tf",
+          "statement": "Istanbul ist die Hauptstadt der Türkei.",
+          "answer": false,
+          "explanation": "Falsch! Istanbul ist zwar die größte Stadt, doch seit 1923 unter Atatürk ist **Ankara** die Hauptstadt der Türkei."
+        },
+        {
+          "id": "geo-1-s5",
+          "type": "cloze",
+          "prompt": "Der flächenmäßig kleinste anerkannte Staat der Welt ist die {{Vatikanstadt}} mitten in Rom (0,44 km²).",
+          "answer": "Vatikanstadt",
+          "choices": [
+            "Vatikanstadt",
+            "Monaco",
+            "San Marino",
+            "Liechtenstein"
+          ],
+          "explanation": "Platz 2 belegt Monaco mit rund 2 km²."
+        }
+      ]
+    },
+    {
+      "id": "geo-2",
+      "title": "2. Extrempunkte: Flüsse, Berge & Wüsten",
+      "subtitle": "Nil vs. Amazonas, Mount Everest und die größte Wüste",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Der Amazonas führt mit Abstand das meiste Wasser der Welt; Nil und Amazonas konkurrieren um den Längentitel (~6.650 km).",
+        "Die größte Wüste der Erde ist gar nicht die Sahara, sondern die Eiswüste der Antarktis.",
+        "Der Mount Everest (8.848,86 m) ist der höchste Berg über dem Meeresspiegel."
+      ],
+      "steps": [
+        {
+          "id": "geo-2-s1",
+          "type": "fact",
+          "eyebrow": "Wüste ist nicht gleich Sand",
+          "title": "Warum die Antarktis eine Wüste ist",
+          "body": "Eine **Wüste** definiert sich in der Geografie nicht über Hitze oder Sand, sondern über **extrem geringe Niederschläge**! Die eisige **Antarktis** (ca. 14 Mio. km²) erhält im Inneren weniger Niederschlag als die Sahara – damit ist sie die mit Abstand größte Wüste der Erde. Die Sahara ist die größte *heiße* Trockenwüste.",
+          "callout": "Der tiefste Punkt der Ozeane liegt im Marianengraben im Westpazifik – rund 11.000 Meter unter dem Meeresspiegel (tiefer als der Everest hoch ist!)."
+        },
+        {
+          "id": "geo-2-s2",
+          "type": "mc",
+          "question": "Welcher Fluss führt weltweit mit Abstand die größte Wassermenge (rund 20 % allen Flusswassers, das ins Meer mündet)?",
+          "options": [
+            "Nil",
+            "Amazonas",
+            "Jangtsekiang",
+            "Mississippi"
+          ],
+          "answer": 1,
+          "explanation": "Der Amazonas transportiert rund fünfmal so viel Wasser wie der Kongo und etwa 60-mal so viel wie der Nil."
+        },
+        {
+          "id": "geo-2-s3",
+          "type": "order",
+          "question": "Ordne diese vier Gebirge/Kontinente bzw. Gipfel grob nach ihrer Höhe – vom höchsten Gebirge/Gipfel abwärts:",
+          "items": [
+            "Himalaya (Mount Everest, 8.849 m)",
+            "Anden (Aconcagua, 6.961 m)",
+            "Alpen (Mont Blanc, 4.805 m)",
+            "Harz (Brocken, 1.141 m)"
+          ],
+          "explanation": "Der Himalaya in Asien stellt alle anderen Gebirge in den Schatten – dort stehen sämtliche 14 Achttausender."
+        },
+        {
+          "id": "geo-2-s4",
+          "type": "tf",
+          "statement": "Der Panamakanal verbindet direkt den Atlantischen und den Pazifischen Ozean.",
+          "answer": true,
+          "explanation": "Richtig! Seit seiner Eröffnung 1914 erspart er Schiffen den langen, stürmischen Umweg um Kap Hoorn an der Südspitze Südamerikas."
+        }
+      ]
+    },
+    {
+      "id": "geo-3",
+      "title": "3. Kontinente, Ozeane & verrückte Grenzen",
+      "subtitle": "Wo die längste Landgrenze liegt und welches Land die meisten Nachbarn hat",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Asien ist sowohl nach Fläche (~30 % der Landmasse) als auch nach Bevölkerung der größte Kontinent.",
+        "Der Pazifik allein bedeckt rund ein Drittel der gesamten Erdoberfläche.",
+        "China und Russland teilen sich den Rekord für die meisten direkten Nachbarstaaten (jeweils 14)."
+      ],
+      "steps": [
+        {
+          "id": "geo-3-s1",
+          "type": "fact",
+          "eyebrow": "Grenzen & Nachbarn",
+          "title": "Ein Inselstaat, eine Grenze – oder gleich 14 Nachbarn",
+          "body": "Während **China** und **Russland** jeweils an **14 verschiedene Länder** grenzen, liegt die längste ununterbrochene Landgrenze zwischen zwei Staaten in Nordamerika: **USA und Kanada** teilen sich knapp **8.891 Kilometer** Grenze. In Europa liegt der Rekord bei Deutschland (9 Nachbarn) und Frankreich (8 in Europa + 3 über Überseegebiete).",
+          "callout": "Afrika umfasst **54 anerkannte Staaten** – so viele wie kein anderer Kontinent!"
+        },
+        {
+          "id": "geo-3-s2",
+          "type": "mc",
+          "question": "Welcher Ozean ist der größte und tiefste der Erde?",
+          "options": [
+            "Atlantischer Ozean",
+            "Indischer Ozean",
+            "Pazifischer Ozean",
+            "Arktischer Ozean"
+          ],
+          "answer": 2,
+          "explanation": "Der Pazifik ist größer als alle Kontinente der Erde zusammengenommen."
+        },
+        {
+          "id": "geo-3-s3",
+          "type": "cloze",
+          "prompt": "Das einzige große Land der Erde, durch das sowohl der Äquator als auch der südliche Wendekreis verlaufen und das fast ganz Südamerika prägt, ist {{Brasilien}}.",
+          "answer": "Brasilien",
+          "choices": [
+            "Brasilien",
+            "Peru",
+            "Argentinien",
+            "Kolumbien"
+          ],
+          "explanation": "Brasilien grenzt an fast alle südamerikanischen Länder – außer an Chile und Ecuador."
+        },
+        {
+          "id": "geo-3-s4",
+          "type": "tf",
+          "statement": "Afrika hat mehr souveräne Staaten als Europa.",
+          "answer": true,
+          "explanation": "Richtig! Afrika zählt 54 anerkannte Staaten, Europa rund 44–47."
+        }
+      ]
+    }
+  ]
+}

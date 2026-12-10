@@ -1,0 +1,209 @@
+{
+  "slug": "kalter-krieg",
+  "title": "Kalter Krieg & Zeitgeschichte",
+  "subtitle": "Berliner Mauer, Kubakrise, Wettlauf ins All & 1989",
+  "category": "geschichte",
+  "accent": "#06b6d4",
+  "image": "./assets/topics/kalter-krieg.svg",
+  "intro": "Mehr als vier Jahrzehnte lang teilte der ‚Eiserne Vorhang‘ die Welt in Ost und West. Warum kam es nie zum offenen Atomkrieg, weshalb baute man 1961 die Berliner Mauer – und wie fiel sie 1989 friedlich?",
+  "lessons": [
+    {
+      "id": "kk-1",
+      "title": "1. Eiserner Vorhang & geteiltes Deutschland",
+      "subtitle": "Blockbildung, Luftbrücke und Mauerbau 1961",
+      "durationMinutes": 4,
+      "takeaways": [
+        "USA/NATO (Westblock) und Sowjetunion/Warschauer Pakt (Ostblock) standen sich ideologisch gegenüber.",
+        "1948/49 versorgten ‚Rosinenbomber‘ das blockierte West-Berlin aus der Luft.",
+        "Am 13. August 1961 riegelte die DDR-Führung West-Berlin durch die Mauer ab."
+      ],
+      "steps": [
+        {
+          "id": "kk-1-s1",
+          "type": "fact",
+          "eyebrow": "Zwei Supermächte",
+          "title": "Warum hieß er ‚Kalter‘ Krieg?",
+          "body": "Nach 1945 zerbrach die Kriegsallianz: Demokratie und Marktwirtschaft (USA) standen kommunistischer Einparteienherrschaft und Planwirtschaft (UdSSR) gegenüber. Da beide Seiten bald **Atomwaffen** besaßen, vermieden sie direkte Kämpfe gegeneinander – der Konflikt blieb ‚kalt‘, entlud sich aber in Stellvertreterkriegen wie Korea und Vietnam.",
+          "callout": "Auf der US-Wirtschaftshilfe ‚Marshallplan‘ (1948) baute Westeuropas Wiederaufbau auf; osteuropäische Staaten durften auf sowjetischen Druck nicht teilnehmen."
+        },
+        {
+          "id": "kk-1-s2",
+          "type": "mc",
+          "question": "Wie reagierten die Westalliierten auf die sowjetische Blockade West-Berlins 1948/49?",
+          "options": [
+            "Mit einem Panzereinmarsch durch die DDR",
+            "Mit einer gigantischen Luftbrücke (‚Rosinenbomber‘) zur Versorgung der Stadt",
+            "Mit dem sofortigen Abzug aus Berlin",
+            "Mit dem Bau eines Tunnels nach Hannover"
+          ],
+          "answer": 1,
+          "explanation": "Fast elf Monate lang landeten im Minutentakt Frachtflugzeuge in Tempelhof und Gatow und versorgten über 2 Millionen West-Berliner."
+        },
+        {
+          "id": "kk-1-s3",
+          "type": "tf",
+          "statement": "Die Berliner Mauer wurde 1961 gebaut, um Flüchtlinge aus West-Berlin an der Einreise in die DDR zu hindern.",
+          "answer": false,
+          "explanation": "Falsch! Es war genau umgekehrt: Über 2,7 Millionen Menschen waren aus der DDR in den Westen geflohen – die SED-Führung riegelte ihre eigenen Bürger ein."
+        },
+        {
+          "id": "kk-1-s4",
+          "type": "cloze",
+          "prompt": "Am {{13. August 1961}} begann der Bau der Berliner Mauer mit Stacheldraht und Beton.",
+          "answer": "13. August 1961",
+          "choices": [
+            "13. August 1961",
+            "9. November 1989",
+            "17. Juni 1953",
+            "3. Oktober 1990"
+          ],
+          "explanation": "Kurz zuvor hatte DDR-Staatschef Walter Ulbricht noch erklärt: ‚Niemand hat die Absicht, eine Mauer zu errichten!‘"
+        },
+        {
+          "id": "kk-1-s5",
+          "type": "mc",
+          "question": "Welches Militärbündnis gründeten die Sowjetunion und ihre Verbündeten 1955 als Gegenstück zur NATO?",
+          "options": [
+            "Den Völkerbund",
+            "Den Warschauer Pakt",
+            "Die EWG",
+            "Die OSZE"
+          ],
+          "answer": 1,
+          "explanation": "Der Warschauer Pakt entstand 1955 unmittelbar nach dem Beitritt der Bundesrepublik Deutschland zur NATO."
+        }
+      ]
+    },
+    {
+      "id": "kk-2",
+      "title": "2. Kubakrise & Wettlauf ins All",
+      "subtitle": "13 Tage am Abgrund und ‚Sputnik‘ bis Apollo 11",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Im Oktober 1962 stand die Welt während der Kubakrise nur Haaresbreite vor einem Atomkrieg.",
+        "Danach richteten Washington und Moskau das ‚Rote Telefon‘ (Fernschreiber) ein.",
+        "Der Space Race brachte Sputnik (1957), Juri Gagarin (1961) und die Mondlandung (1969)."
+      ],
+      "steps": [
+        {
+          "id": "kk-2-s1",
+          "type": "fact",
+          "eyebrow": "Oktober 1962",
+          "title": "13 Tage, die den Atem anhielten",
+          "body": "Als US-Aufklärungsflugzeuge sowjetische Atomraketen auf der Insel **Kuba** – nur 150 km vor Florida – fotografierten, verhängte Präsident **John F. Kennedy** eine Seeblockade. 13 Tage lang drohte der dritte Weltkrieg, bis **Nikita Chruschtschow** einlenkte: Abzug der Raketen gegen das Versprechen, Kuba nicht anzugreifen (und heimlichen US-Raketenabzug aus der Türkei).",
+          "callout": "Auf dem sowjetischen U-Boot B-59 verhinderte ein einziger Offizier (Wassili Archipow) durch sein Veto den Abschuss eines nuklearen Torpedos!"
+        },
+        {
+          "id": "kk-2-s2",
+          "type": "mc",
+          "question": "Was löste 1957 im Westen den sogenannten ‚Sputnik-Schock‘ aus?",
+          "options": [
+            "Der erste bemannte Mondflug der USA",
+            "Der Start des ersten künstlichen Erdsatelliten durch die Sowjetunion",
+            "Der Absturz eines amerikanischen Spionageflugzeugs",
+            "Die Erfindung des ersten Personal Computers"
+          ],
+          "answer": 1,
+          "explanation": "Die kleine silberne Kugel ‚Sputnik 1‘ piepte aus dem Orbit – und bewies, dass sowjetische Trägerraketen auch interkontinentale Reichweite hatten."
+        },
+        {
+          "id": "kk-2-s3",
+          "type": "order",
+          "question": "Bringe die Meilensteine des Wettlaufs ins All in die richtige Reihenfolge:",
+          "items": [
+            "Erster Satellit Sputnik 1 (1957)",
+            "Juri Gagarin als erster Mensch im All (1961)",
+            "Erste Mondlandung mit Apollo 11 (1969)"
+          ],
+          "explanation": "Die Sowjetunion lag anfangs vorn, bevor die USA mit dem Apollo-Programm als Erste auf dem Mond landeten."
+        },
+        {
+          "id": "kk-2-s4",
+          "type": "tf",
+          "statement": "Das berühmte ‚Rote Telefon‘ zwischen Weißem Haus und Kreml war tatsächlich eine direkte Fernschreib- und Textleitung, kein Telefon.",
+          "answer": true,
+          "explanation": "Richtig! Schriftliche Nachrichten verhinderten Missverständnisse bei der Übersetzung in Krisensituationen."
+        },
+        {
+          "id": "kk-2-s5",
+          "type": "cloze",
+          "prompt": "Am 20. Juli 1969 betrat {{Neil Armstrong}} im Rahmen von Apollo 11 als erster Mensch den Mond.",
+          "answer": "Neil Armstrong",
+          "choices": [
+            "Neil Armstrong",
+            "Buzz Aldrin",
+            "Juri Gagarin",
+            "John Glenn"
+          ],
+          "explanation": "Kurz nach ihm folgte Buzz Aldrin, während Michael Collins im Kommandomodul um den Mond kreiste."
+        }
+      ]
+    },
+    {
+      "id": "kk-3",
+      "title": "3. Entspannung, Glasnost & Fall der Mauer",
+      "subtitle": "Ostpolitik, Gorbatschow und das Wunder von 1989",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Willy Brandts ‚Neue Ostpolitik‘ (Wandel durch Annäherung) brachte ab 1969 Entspannung.",
+        "Michail Gorbatschow wollte die UdSSR mit Glasnost (Offenheit) und Perestroika (Umbau) reformieren.",
+        "Friedliche Revolutionen in Polen, Ungarn und der DDR führten am 9. November 1989 zum Mauerfall."
+      ],
+      "steps": [
+        {
+          "id": "kk-3-s1",
+          "type": "fact",
+          "eyebrow": "Reform und friedliche Revolution",
+          "title": "Wie 1989 plötzlich alles ins Rutschen kam",
+          "body": "Ende der 1980er-Jahre war die Sowjetunion wirtschaftlich erschöpft. Der neue Generalsekretär **Michail Gorbatschow** setzte auf **Glasnost** (Offenheit) und **Perestroika** (Umbau) – und beendete die Politik, Proteste in Osteuropa militärisch niederzuschlagen. Als Ungarn 1989 den Grenzzaun nach Österreich öffnete und in Leipzig Hunderttausende demonstrierten, geriet die SED unter Druck.",
+          "callout": "Auf einer Pressekonferenz am 9. November 1989 verlas Politbüromitglied Günter Schabowski versehentlich, Ausreisen seien ‚sofort, unverzüglich‘ möglich – noch am selben Abend strömten Zehntausende über die Grenzübergänge!"
+        },
+        {
+          "id": "kk-3-s2",
+          "type": "mc",
+          "question": "Was bedeutete das sowjetische Reformwort ‚Glasnost‘ unter Michail Gorbatschow?",
+          "options": [
+            "Militärische Aufrüstung",
+            "Offenheit, Transparenz und mehr Meinungsfreiheit",
+            "Planwirtschaftliches Wachstum",
+            "Schließung aller Grenzen"
+          ],
+          "answer": 1,
+          "explanation": "Während *Perestroika* den wirtschaftlichen und politischen Umbau meinte, stand *Glasnost* für Offenheit gegenüber Missständen und Kritik."
+        },
+        {
+          "id": "kk-3-s3",
+          "type": "cloze",
+          "prompt": "Bei den Leipziger {{Montagsdemonstrationen}} im Herbst 1989 riefen die Menschen friedlich ‚Wir sind das Volk‘.",
+          "answer": "Montagsdemonstrationen",
+          "choices": [
+            "Montagsdemonstrationen",
+            "Märzrevolutionen",
+            "Streikwellen",
+            "Grenzschließungen"
+          ],
+          "explanation": "Am 9. Oktober 1989 zogen über 70.000 Menschen durch Leipzig – und die Sicherheitskräfte griffen nicht ein."
+        },
+        {
+          "id": "kk-3-s4",
+          "type": "order",
+          "question": "Ordne die Ereignisse der deutschen Einheit chronologisch:",
+          "items": [
+            "Ungarn öffnet den Eisernen Vorhang für DDR-Bürger (Sept. 1989)",
+            "Fall der Berliner Mauer (9. November 1989)",
+            "Deutsche Wiedervereinigung (3. Oktober 1990)",
+            "Auflösung der Sowjetunion (Dezember 1991)"
+          ],
+          "explanation": "Zwischen dem Mauerfall und dem formalen Ende der Sowjetunion lagen kaum mehr als zwei Jahre."
+        },
+        {
+          "id": "kk-3-s5",
+          "type": "tf",
+          "statement": "Die deutsche Wiedervereinigung am 3. Oktober 1990 wurde international durch den ‚Zwei-plus-Vier-Vertrag‘ abgesichert.",
+          "answer": true,
+          "explanation": "Richtig! Die beiden deutschen Staaten und die vier ehemaligen Siegermächte (USA, UdSSR, Großbritannien, Frankreich) stimmten damit dem souveränen vereinten Deutschland zu."
+        }
+      ]
+    }
+  ]
+}

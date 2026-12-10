@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="wp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    </defs>
+  
+    <rect width="800" height="450" fill="url(#wp-bg)"/>
+    <!-- EU / UN style circle of stars -->
+    <g transform="translate(400 220)" fill="#fde047" opacity="0.32">
+      <circle cx="0" cy="-140" r="8"/>
+      <circle cx="99" cy="-99" r="8"/>
+      <circle cx="140" cy="0" r="8"/>
+      <circle cx="99" cy="99" r="8"/>
+      <circle cx="0" cy="140" r="8"/>
+      <circle cx="-99" cy="99" r="8"/>
+      <circle cx="-140" cy="0" r="8"/>
+      <circle cx="-99" cy="-99" r="8"/>
+    </g>
+    <!-- Parliament dome & columns -->
+    <g transform="translate(260 280)" fill="#e2e8f0">
+      <path d="M-85 -35 A85 85 0 0 1 85 -35 Z" fill="#38bdf8"/>
+      <polygon points="-110,-35 0,-85 110,-35" fill="#f8fafc"/>
+      <rect x="-92" y="-35" width="22" height="115"/>
+      <rect x="-46" y="-35" width="22" height="115"/>
+      <rect x="24" y="-35" width="22" height="115"/>
+      <rect x="70" y="-35" width="22" height="115"/>
+      <rect x="-118" y="80" width="236" height="22" rx="4" fill="#94a3b8"/>
+    </g>
+    <!-- Justice scales -->
+    <g transform="translate(575 215)" stroke="#fde047" stroke-width="6" fill="none">
+      <line x1="0" y1="-85" x2="0" y2="95"/>
+      <line x1="-45" y1="95" x2="45" y2="95"/>
+      <line x1="-80" y1="-55" x2="80" y2="-55"/>
+      <path d="M-80 -55 L-105 15 L-55 15 Z" stroke-width="3"/>
+      <path d="M80 -55 L55 15 L105 15 Z" stroke-width="3"/>
+      <path d="M-112 15 A34 22 0 0 0 -48 15 Z" fill="#facc15" stroke="none"/>
+      <path d="M48 15 A34 22 0 0 0 112 15 Z" fill="#facc15" stroke="none"/>
+    </g>
+    
+</svg>

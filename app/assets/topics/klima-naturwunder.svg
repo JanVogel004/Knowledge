@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="kn-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="55%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="kn-aur" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    </defs>
+  
+    <rect width="800" height="450" fill="url(#kn-bg)"/>
+    <!-- Aurora ribbon -->
+    <path d="M40 130 Q230 40 420 115 T760 85 L760 155 Q560 190 400 165 T40 190 Z" fill="url(#kn-aur)"/>
+    <!-- Sun -->
+    <circle cx="620" cy="125" r="46" fill="#fde047"/>
+    <!-- Volcano & snow mountain -->
+    <polygon points="120,350 285,135 450,350" fill="#1e293b"/>
+    <polygon points="240,193 285,135 330,193 302,182 285,200 265,182" fill="#f97316"/>
+    <path d="M270 135 Q285 92 315 72 Q355 95 322 135 Z" fill="#fb923c" opacity="0.75"/>
+    <polygon points="360,350 535,165 710,350" fill="#334155"/>
+    <polygon points="485,218 535,165 585,218 552,206 535,224 514,206" fill="#f8fafc"/>
+    <!-- Ocean wave -->
+    <path d="M0 335 Q160 300 320 335 T640 335 T800 335 L800 450 L0 450 Z" fill="#0284c7"/>
+    <path d="M0 375 Q140 350 280 375 T560 375 T800 375 L800 450 L0 450 Z" fill="#0369a1"/>
+    
+</svg>

@@ -1,0 +1,286 @@
+{
+  "slug": "antike",
+  "title": "Antike: Griechenland & Rom",
+  "subtitle": "Demokratie, Philosophie, Legionen & Vermächtnis",
+  "category": "geschichte",
+  "accent": "#f97316",
+  "image": "./assets/topics/antike.webp",
+  "intro": "Unser politisches Denken, unser Rechtssystem, Architektur und Theater – vieles wurzelt am Mittelmeer vor über 2.000 Jahren. Reise von der Athener Polis bis ins Römische Weltreich.",
+  "lessons": [
+    {
+      "id": "ant-1",
+      "title": "1. Athen, Sparta & die Geburt der Demokratie",
+      "subtitle": "Polis-Welt, direkte Bürgerherrschaft und Perserkriege",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Das antike Griechenland war kein Einheitsstaat, sondern ein Flickenteppich aus Stadtstaaten (Poleis).",
+        "Athen führte ab 508/07 v. Chr. die erste bekannte Demokratie ein – allerdings nur für freie Männer.",
+        "Bei Marathon und Salamis wehrten die Griechen das riesige Perserreich ab."
+      ],
+      "steps": [
+        {
+          "id": "ant-1-s1",
+          "type": "fact",
+          "eyebrow": "Die griechische Polis",
+          "title": "Demokratie auf der Agora",
+          "body": "Um 500 v. Chr. zerschlug der Reformer **Kleisthenes** in Athen die Macht alter Adelsfamilien und schuf die **Demokratie** (*demos* = Volk, *kratos* = Herrschaft). Männliche Vollbürger stimmten auf dem Hügel Pnyx direkt über Gesetze und Kriege ab. Frauen, Sklaven und Zugezogene blieben jedoch ausgeschlossen.",
+          "callout": "Um Tyrannen zu verhindern, konnten Athener per ‚Scherbengericht‘ (Ostrakismos) unliebsame Politiker auf Tonscherben ritzen – bei genügend Stimmen musste derjenige für zehn Jahre in die Verbannung."
+        },
+        {
+          "id": "ant-1-s2",
+          "type": "mc",
+          "question": "Was war die ‚Polis‘ im antiken Griechenland?",
+          "options": [
+            "Ein schwer gepanzerter Fußsoldat",
+            "Ein eigenständiger Stadtstaat samt umliegendem Land",
+            "Der oberste Priester von Delphi",
+            "Ein römisches Kriegsschiff"
+          ],
+          "answer": 1,
+          "explanation": "Athen, Sparta, Korinth oder Theben waren jeweils eigene Poleis mit eigenen Gesetzen, Münzen und oft eigener Verfassung."
+        },
+        {
+          "id": "ant-1-s3",
+          "type": "tf",
+          "statement": "In der antiken Athener Demokratie hatten Frauen und versklavte Menschen dasselbe Stimmrecht wie freie Männer.",
+          "answer": false,
+          "explanation": "Falsch! Nur etwa 10–20 % der Bevölkerung (freie, volljährige Männer mit athenischen Eltern) waren stimmberechtigte Bürger."
+        },
+        {
+          "id": "ant-1-s4",
+          "type": "cloze",
+          "prompt": "Nach dem griechischen Sieg bei {{Marathon}} (490 v. Chr.) soll ein Bote die rund 40 Kilometer nach Athen gelaufen sein.",
+          "answer": "Marathon",
+          "choices": [
+            "Marathon",
+            "Thermopylen",
+            "Troja",
+            "Korinth"
+          ],
+          "explanation": "Diese legendäre Geschichte gab dem modernen olympischen Marathonlauf seinen Namen."
+        },
+        {
+          "id": "ant-1-s5",
+          "type": "mc",
+          "question": "Welcher griechische Stadtstaat war berühmt für seine extrem militärisch geprägte Gesellschaft und Elite-Hopliten?",
+          "options": [
+            "Athen",
+            "Sparta",
+            "Milet",
+            "Rhodos"
+          ],
+          "answer": 1,
+          "explanation": "Sparta unterhielt die schlagkräftigste Berufsarmee Griechenlands und lebte unter strengen Gesetzen, die dem legendären Lykurg zugeschrieben wurden."
+        }
+      ]
+    },
+    {
+      "id": "ant-2",
+      "title": "2. Alexander der Große & Hellenismus",
+      "subtitle": "In zwölf Jahren vom Balkan bis an den Indus",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Alexander von Makedonien besiegte das Perserreich und blieb in offenen Feldschlachten ungeschlagen.",
+        "Durch seine Eroberungen verschmolzen griechische und orientalische Kulturen zum Hellenismus.",
+        "Alexandria in Ägypten wurde mit seiner berühmten Bibliothek zum Zentrum der Wissenschaft."
+      ],
+      "steps": [
+        {
+          "id": "ant-2-s1",
+          "type": "fact",
+          "eyebrow": "Der Weltzug",
+          "title": "Schüler des Aristoteles, König mit 20",
+          "body": "Sein Lehrer war niemand Geringeres als der Philosoph **Aristoteles**. Mit 20 Jahren bestieg **Alexander der Große** 336 v. Chr. den Thron Makedoniens, überschritt den Hellespont und zerschlug innerhalb weniger Jahre das riesige **Perserreich** unter Dareios III. – bis hinein nach Ägypten, Babylon und Nordwest-Indien.",
+          "callout": "Nach seinem frühen Tod mit nur 32 Jahren in Babylon (323 v. Chr.) zerfiel sein Weltreich unter seinen Generälen (den Diadochen) in mehrere Reiche."
+        },
+        {
+          "id": "ant-2-s2",
+          "type": "mc",
+          "question": "Welche Epoche begann mit den Eroberungen Alexanders des Großen?",
+          "options": [
+            "Die Renaissance",
+            "Der Hellenismus",
+            "Die Spätantike",
+            "Das Barock"
+          ],
+          "answer": 1,
+          "explanation": "Im Hellenismus (ca. 323–30 v. Chr.) wurde Griechisch zur Weltsprache des östlichen Mittelmeers und Vorderasiens."
+        },
+        {
+          "id": "ant-2-s3",
+          "type": "tf",
+          "statement": "Der Leuchtturm von Pharos und die berühmte große Bibliothek standen in der Stadt Alexandria in Ägypten.",
+          "answer": true,
+          "explanation": "Richtig! Beide gehörten zu den bedeutendsten Bauwerken bzw. Wissenszentren der hellenistischen Antike."
+        },
+        {
+          "id": "ant-2-s4",
+          "type": "cloze",
+          "prompt": "Der berühmte griechische Philosoph {{Aristoteles}} war in Makedonien der Privatlehrer des jungen Alexander.",
+          "answer": "Aristoteles",
+          "choices": [
+            "Aristoteles",
+            "Sokrates",
+            "Platon",
+            "Epikur"
+          ],
+          "explanation": "Aristoteles unterrichtete Alexander unter anderem in Ethik, Politik, Medizin und Literatur – Homer gehörte zu Alexanders Lieblingslektüre."
+        },
+        {
+          "id": "ant-2-s5",
+          "type": "mc",
+          "question": "Wie alt war Alexander der Große, als er 323 v. Chr. in Babylon starb?",
+          "options": [
+            "24 Jahre",
+            "32 Jahre",
+            "48 Jahre",
+            "61 Jahre"
+          ],
+          "answer": 1,
+          "explanation": "Trotz nur 13 Jahren Regierungszeit veränderte er die Weltgeschichte nachhaltig."
+        }
+      ]
+    },
+    {
+      "id": "ant-3",
+      "title": "3. Von der Römischen Republik zum Kaiserreich",
+      "subtitle": "Senat, Hannibal, Julius Caesar und Augustus",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Rom schaffte 509 v. Chr. die Könige ab und schuf eine Republik mit Senat und zwei Konsuln.",
+        "In den Punischen Kriegen besiegte Rom den Rivalen Karthago trotz Hannibals Alpenüberquerung.",
+        "Nach Bürgerkriegen und Caesars Ermordung wurde Augustus der erste römische Kaiser."
+      ],
+      "steps": [
+        {
+          "id": "ant-3-s1",
+          "type": "fact",
+          "eyebrow": "SPQR — Senatus Populusque Romanus",
+          "title": "Machtbalance gegen Alleinherrscher",
+          "body": "Aus Angst vor einem neuen König verteilte die **Römische Republik** die Macht geschickt: Jedes Jahr wurden zwei **Konsuln** gewählt, die sich gegenseitig blockieren konnten (*Veto*). Der **Senat** lenkte die Außenpolitik. Nur in höchster Not durfte für maximal sechs Monate ein *Diktator* ernannt werden.",
+          "callout": "Auf römischen Standarten stand ‚SPQR‘ – ‚Senat und Volk von Rom‘. Auch im modernen Rom prangen diese vier Buchstaben noch auf Gullydeckeln und Gebäuden!"
+        },
+        {
+          "id": "ant-3-s2",
+          "type": "mc",
+          "question": "Welcher karthagische Feldherr überquerte im 2. Punischen Krieg 218 v. Chr. mit Kriegselefanten die Alpen?",
+          "options": [
+            "Scipio Africanus",
+            "Hannibal Barkas",
+            "Spartacus",
+            "Vercingetorix"
+          ],
+          "answer": 1,
+          "explanation": "Hannibal fügte Rom bei Cannae eine vernichtende Niederlage zu, konnte die Stadt selbst aber nie einnehmen."
+        },
+        {
+          "id": "ant-3-s3",
+          "type": "fact",
+          "eyebrow": "Das Ende der Republik",
+          "title": "Der Rubikon und die Iden des März",
+          "body": "49 v. Chr. überschritt der erfolgreiche Feldherr **Julius Caesar** mit seiner Legion den Grenzfluss **Rubikon** – der Bürgerkrieg begann. Caesar wurde ‚Diktator auf Lebenszeit‘, doch Republikaner ermordeten ihn am **15. März 44 v. Chr.** Im folgenden Machtkampf siegte sein Adoptivsohn Octavian, der als **Augustus** das Römische Kaiserreich begründete.",
+          "callout": "‚Den Rubikon überschreiten‘ bedeutet bis heute: eine unumkehrbare Entscheidung treffen."
+        },
+        {
+          "id": "ant-3-s4",
+          "type": "order",
+          "question": "Ordne diese Stationen der römischen Geschichte zeitlich:",
+          "items": [
+            "Hannibals Zug über die Alpen (218 v. Chr.)",
+            "Ermordung Julius Caesars an den Iden des März (44 v. Chr.)",
+            "Beginn des Kaisertums unter Augustus (27 v. Chr.)",
+            "Größte Ausdehnung des Imperiums unter Kaiser Trajan (117 n. Chr.)"
+          ],
+          "explanation": "Vom Aufstieg gegen Karthago bis zur maximalen Größe unter Trajan vergingen über 300 Jahre."
+        },
+        {
+          "id": "ant-3-s5",
+          "type": "tf",
+          "statement": "Julius Caesar war offiziell der erste römische Kaiser.",
+          "answer": false,
+          "explanation": "Falsch! Ein häufiger Irrtum: Caesar war Diktator der Republik. Der erste echte Kaiser (Princeps) war sein Adoptivsohn Augustus ab 27 v. Chr."
+        },
+        {
+          "id": "ant-3-s6",
+          "type": "cloze",
+          "prompt": "‚Alle Wege führen nach Rom‘: Auf der berühmten gepflasterten Fernstraße {{Via Appia}} marschierten Legionen und fuhren Händler Richtung Süditalien.",
+          "answer": "Via Appia",
+          "choices": [
+            "Via Appia",
+            "Limes",
+            "Akropolis",
+            "Forum"
+          ],
+          "explanation": "Das über 80.000 km lange Straßennetz verband das gesamte Reich von Schottland bis Syrien."
+        }
+      ]
+    },
+    {
+      "id": "ant-4",
+      "title": "4. Alltag, Baukunst & Untergang Roms",
+      "subtitle": "Aquädukte, Kolosseum, Christentum und Teilung des Reiches",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Römischer Beton (Opus caementicium) und Bögen ermöglichten Thermen, Aquädukte und die Kuppel des Pantheons.",
+        "Das Christentum wandelte sich von einer verfolgten Minderheit zur Staatsreligion (380 n. Chr.).",
+        "395 n. Chr. wurde das Reich geteilt; Westrom endete 476, Ostrom (Byzanz) bestand noch 1.000 Jahre weiter."
+      ],
+      "steps": [
+        {
+          "id": "ant-4-s1",
+          "type": "fact",
+          "eyebrow": "Hightech der Antike",
+          "title": "Beton, Aquädukte und Fußbodenheizung",
+          "body": "Römische Städte besaßen fließendes Wasser über riesige **Aquädukte**, öffentliche Bäder (Thermen) mit **Hypokausten-Fußbodenheizung** und gigantische Amphitheater wie das **Kolosseum** für 50.000 Zuschauer. Ihr Geheimrezept beim Bauen war vulkanischer Beton, der sogar unter Meerwasser aushärtete.",
+          "callout": "Die 43 Meter weite Betonkuppel des römischen Pantheons ist noch heute – fast 1.900 Jahre nach ihrem Bau – die größte unbewehrte Betonkuppel der Welt!"
+        },
+        {
+          "id": "ant-4-s2",
+          "type": "mc",
+          "question": "Wozu dienten römische Aquädukte?",
+          "options": [
+            "Als Beobachtungstürme am Limes",
+            "Zur kontinuierlichen Versorgung der Städte mit frischem Quellwasser",
+            "Als unterirdische Grabkammern",
+            "Als Trainingsbahnen für Streitwagen"
+          ],
+          "answer": 1,
+          "explanation": "Mithilfe eines präzisen, sanften Gefälles leiteten Aquädukte Trinkwasser oft über Dutzende Kilometer zu Brunnen, Bädern und Haushalten."
+        },
+        {
+          "id": "ant-4-s3",
+          "type": "tf",
+          "statement": "Mit dem Ende des Weströmischen Reiches im Jahr 476 n. Chr. ging auch das Oströmische Reich (Byzanz) sofort unter.",
+          "answer": false,
+          "explanation": "Falsch! Das Oströmische Reich mit seiner Hauptstadt Konstantinopel überlebte bis ins Jahr 1453 – fast tausend Jahre länger!"
+        },
+        {
+          "id": "ant-4-s4",
+          "type": "cloze",
+          "prompt": "Kaiser {{Konstantin}} verlegte die Hauptstadt an den Bosporus (Konstantinopel) und erlaubte 313 n. Chr. das Christentum im Reich.",
+          "answer": "Konstantin",
+          "choices": [
+            "Konstantin",
+            "Nero",
+            "Trajan",
+            "Caligula"
+          ],
+          "explanation": "Im Edikt von Mailand (313 n. Chr.) gewährte Konstantin der Große Religionsfreiheit."
+        },
+        {
+          "id": "ant-4-s5",
+          "type": "mc",
+          "question": "Welches Jahr gilt traditionell als das Ende des Weströmischen Reiches?",
+          "options": [
+            "117 n. Chr.",
+            "313 n. Chr.",
+            "476 n. Chr.",
+            "800 n. Chr."
+          ],
+          "answer": 2,
+          "explanation": "476 n. Chr. setzte der germanische Heerführer Odoaker den letzten weströmischen Kaiser Romulus Augustulus ab."
+        }
+      ]
+    }
+  ]
+}

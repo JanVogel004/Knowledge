@@ -1,0 +1,185 @@
+{
+  "slug": "astronomie",
+  "title": "Astronomie & Weltall",
+  "subtitle": "Planeten, Schwarze Löcher, Raumfahrt & Kosmologie",
+  "category": "natur-technik",
+  "accent": "#6366f1",
+  "image": "./assets/topics/astronomie.svg",
+  "intro": "Wie groß ist unser Sonnensystem wirklich, warum wird die Zeit nahe einem Schwarzen Loch langsamer, und was sieht das James-Webb-Teleskop am Rand des sichtbaren Universums?",
+  "lessons": [
+    {
+      "id": "ast-1",
+      "title": "1. Unser Sonnensystem im Schnelldurchlauf",
+      "subtitle": "Gesteinsplaneten, Gasriesen und warum die Venus heißer ist als Merkur",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Vier kleine Gesteinsplaneten innen, vier riesige Gas-/Eisplaneten außen.",
+        "Die Venus ist trotz größerer Sonnenentfernung der heißeste Planet (extremer Treibhauseffekt).",
+        "Zwischen Mars und Jupiter liegt der Asteroidengürtel, jenseits des Neptun der Kuipergürtel mit Pluto."
+      ],
+      "steps": [
+        {
+          "id": "ast-1-s1",
+          "type": "fact",
+          "eyebrow": "Kosmische Nachbarschaft",
+          "title": "Acht Planeten, zwei Welten",
+          "body": "Unsere Sonne vereint über **99,8 % der gesamten Masse** des Sonnensystems. Innen kreisen die vier kompakten Gesteinsplaneten **Merkur, Venus, Erde, Mars**. Weiter draußen ziehen die Giganten ihre Bahnen: die Gasriesen **Jupiter und Saturn** sowie die Eisriesen **Uranus und Neptun**.",
+          "callout": "Auf dem Jupiter tobt der ‚Große Rote Fleck‘ – ein Wirbelsturm, der größer ist als unsere gesamte Erde und seit mindestens 350 Jahren anhält!"
+        },
+        {
+          "id": "ast-1-s2",
+          "type": "mc",
+          "question": "Welcher Planet in unserem Sonnensystem hat die höchste Durchschnittstemperatur auf seiner Oberfläche (~465 °C)?",
+          "options": [
+            "Merkur (weil er der Sonne am nächsten ist)",
+            "Venus (wegen ihrer dichten CO₂-Treibhausatmosphäre)",
+            "Mars",
+            "Jupiter"
+          ],
+          "answer": 1,
+          "explanation": "Merkur hat kaum Atmosphäre und kühlt nachts auf -170 °C ab; die Venus fängt Sonnenwärme unter einer 90-bar-CO₂-Decke ein wie ein Backofen."
+        },
+        {
+          "id": "ast-1-s3",
+          "type": "order",
+          "question": "Ordne diese vier Planeten von innen (sonnennah) nach außen:",
+          "items": [
+            "Merkur",
+            "Erde",
+            "Jupiter",
+            "Neptun"
+          ],
+          "explanation": "Merksatz für alle acht: ‚Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel‘."
+        },
+        {
+          "id": "ast-1-s4",
+          "type": "tf",
+          "statement": "Ein Tag auf der Venus (eine eigene Achsendrehung) dauert länger als ein Venus-Jahr (ein Umlauf um die Sonne).",
+          "answer": true,
+          "explanation": "Richtig! Die Venus dreht sich extrem langsam (243 Erdtage) – und sogar rückwärts –, braucht für einen Sonnenumlauf aber nur 225 Erdtage."
+        },
+        {
+          "id": "ast-1-s5",
+          "type": "cloze",
+          "prompt": "2006 stufte die Internationale Astronomische Union {{Pluto}} vom neunten Planeten zum Zwergplaneten herab.",
+          "answer": "Pluto",
+          "choices": [
+            "Pluto",
+            "Ceres",
+            "Titan",
+            "Europa"
+          ],
+          "explanation": "Pluto teilt sich seine Bahn im Kuipergürtel mit vielen ähnlichen eisigen Himmelskörpern."
+        }
+      ]
+    },
+    {
+      "id": "ast-2",
+      "title": "2. Sterne, Supernovae & Schwarze Löcher",
+      "subtitle": "Lebenszyklus der Sterne und gekrümmte Raumzeit",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Sterne leuchten durch Kernfusion von Wasserstoff zu Helium in ihrem Inneren.",
+        "Schwere Elemente wie Eisen, Gold und der Sauerstoff in uns entstanden in Sternen und Supernovae.",
+        "Ab dem Ereignishorizont eines Schwarzen Lochs kann nicht einmal mehr Licht entkommen."
+      ],
+      "steps": [
+        {
+          "id": "ast-2-s1",
+          "type": "fact",
+          "eyebrow": "Sternenstaub",
+          "title": "Wie aus alten Sonnen wir entstanden",
+          "body": "Kurz nach dem Urknall gab es fast nur Wasserstoff und Helium. Erst im glühenden Ofen massereicher Sterne entstanden Kohlenstoff, Sauerstoff und Eisen. Wenn ein Riesenstern am Ende als **Supernova** explodiert, schleudert er diese Elemente ins All – genau aus solchen Gaswolken bildeten sich unsere Erde und wir selbst.",
+          "callout": "Unser eigener Stern, die Sonne, wird in rund 5 Milliarden Jahren nicht explodieren, sondern sich zum ‚Roten Riesen‘ aufblähen und als ‚Weißer Zwerg‘ enden."
+        },
+        {
+          "id": "ast-2-s2",
+          "type": "mc",
+          "question": "Wie nennt man die Grenze um ein Schwarzes Loch, hinter der nichts – nicht einmal Licht – mehr entkommen kann?",
+          "options": [
+            "Photonenring",
+            "Ereignishorizont",
+            "Oortsche Wolke",
+            "Astrophäre"
+          ],
+          "answer": 1,
+          "explanation": "Am Ereignishorizont übersteigt die benötigte Fluchtgeschwindigkeit die Lichtgeschwindigkeit."
+        },
+        {
+          "id": "ast-2-s3",
+          "type": "tf",
+          "statement": "Ein Lichtjahr ist eine Maßeinheit für Zeit, nämlich rund 365 Tage.",
+          "answer": false,
+          "explanation": "Falsch! Ein Lichtjahr ist eine **Entfernung**: die Strecke, die Licht in einem Jahr zurücklegt (~9,46 Billionen Kilometer)."
+        },
+        {
+          "id": "ast-2-s4",
+          "type": "cloze",
+          "prompt": "Das supermassereiche Schwarze Loch im Zentrum unserer Heimatgalaxie Milchstraße trägt den Namen {{Sagittarius A*}}.",
+          "answer": "Sagittarius A*",
+          "choices": [
+            "Sagittarius A*",
+            "Andromeda X",
+            "Proxima Centauri",
+            "Orion B"
+          ],
+          "explanation": "2022 veröffentlichte das Event Horizon Telescope das erste direkte Bild seines Schattens."
+        }
+      ]
+    },
+    {
+      "id": "ast-3",
+      "title": "3. Raumfahrt, Teleskope & Urknall",
+      "subtitle": "Voyager, ISS und der Blick in die kosmische Vergangenheit",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Weil Licht Zeit braucht, ist jeder Blick tief ins All automatisch ein Blick in die Vergangenheit.",
+        "Das Universum ist rund 13,8 Milliarden Jahre alt und dehnt sich beschleunigt aus.",
+        "Voyager 1 ist das am weitesten von der Erde entfernte menschengemachte Objekt."
+      ],
+      "steps": [
+        {
+          "id": "ast-3-s1",
+          "type": "fact",
+          "eyebrow": "Zeitmaschine Teleskop",
+          "title": "Warum das James-Webb-Teleskop im Infrarot sieht",
+          "body": "Licht braucht für 1.000 Lichtjahre auch 1.000 Jahre bis zu unseren Augen. Das **James-Webb-Weltraumteleskop (JWST)** blickt über 13 Milliarden Jahre zurück zu den ersten Galaxien. Weil das Licht durch die Ausdehnung des Universums ‚gedehnt‘ wurde (**Rotverschiebung**), kommt es heute als unsichtbare **Infrarotstrahlung** bei uns an.",
+          "callout": "Selbst das Licht unserer Sonne braucht 8 Minuten und 20 Sekunden bis zur Erde – wir sehen die Sonne also immer so, wie sie vor gut 8 Minuten war."
+        },
+        {
+          "id": "ast-3-s2",
+          "type": "mc",
+          "question": "Wie alt ist unser Universum laut aktuellen Messungen der kosmischen Hintergrundstrahlung?",
+          "options": [
+            "Rund 4,5 Milliarden Jahre",
+            "Rund 13,8 Milliarden Jahre",
+            "Rund 100 Milliarden Jahre",
+            "Rund 65 Millionen Jahre"
+          ],
+          "answer": 1,
+          "explanation": "4,5 Milliarden Jahre ist das Alter unserer Erde und Sonne – das Universum ist etwa dreimal so alt (13,8 Milliarden Jahre)."
+        },
+        {
+          "id": "ast-3-s3",
+          "type": "tf",
+          "statement": "Die Raumsonde Voyager 1 trägt eine goldene Datenplatte (‚Golden Record‘) mit Musik und Grußbotschaften von der Erde.",
+          "answer": true,
+          "explanation": "Richtig! 1977 gestartet, fliegt Voyager 1 heute im interstellaren Raum jenseits der Heliosphäre."
+        },
+        {
+          "id": "ast-3-s4",
+          "type": "mc",
+          "question": "In welcher Höhe umkreist die Internationale Raumstation (ISS) ungefähr die Erde?",
+          "options": [
+            "Etwa 40 Kilometer",
+            "Etwa 400 Kilometer",
+            "Etwa 36.000 Kilometer",
+            "Etwa 384.000 Kilometer"
+          ],
+          "answer": 1,
+          "explanation": "In rund 400 km Höhe rast die ISS mit ~28.000 km/h um die Erde und erlebt alle 90 Minuten einen Sonnenaufgang."
+        }
+      ]
+    }
+  ]
+}

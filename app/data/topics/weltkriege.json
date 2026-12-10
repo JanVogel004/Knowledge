@@ -1,0 +1,322 @@
+{
+  "slug": "weltkriege",
+  "title": "Die Weltkriege (1914–1945)",
+  "subtitle": "Ursachen, Wendepunkte, Alltag & die Weltordnung danach",
+  "category": "geschichte",
+  "accent": "#e11d48",
+  "image": "./assets/topics/weltkriege.svg",
+  "intro": "Wie konnten zwei Konflikte innerhalb von nur 31 Jahren die gesamte Weltkarte neu zeichnen? In vier kompakten Lektionen erkundest du Auslöser, militärische Wendepunkte, das Leben der Zivilbevölkerung und die Lehren für die Nachkriegsordnung.",
+  "lessons": [
+    {
+      "id": "wk-1",
+      "title": "1. Der Weg in den Ersten Weltkrieg",
+      "subtitle": "Bündnissysteme, Wettrüsten & die Julikrise 1914",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Europa war vor 1914 durch starre Bündnisse (Mittelmächte vs. Entente) hochgradig vernetzt.",
+        "Das Attentat von Sarajevo am 28. Juni 1914 löste über die Julikrise eine Kettenreaktion aus.",
+        "Der deutsche Schlieffen-Plan scheiterte schon im Herbst 1914 an der Marne."
+      ],
+      "steps": [
+        {
+          "id": "wk-1-s1",
+          "type": "fact",
+          "eyebrow": "Ausgangslage 1914",
+          "title": "Das europäische Pulverfass",
+          "body": "Um 1914 standen sich in Europa zwei hochgerüstete Blöcke gegenüber: die **Mittelmächte** (Deutsches Reich, Österreich-Ungarn) und die **Triple Entente** (Frankreich, Großbritannien, Russland). Kolonialer Wettbewerb, Nationalismus auf dem Balkan und ein Flottenwettrüsten hatten das Vertrauen zerstört.",
+          "callout": "Wusstest du? Viele Herrscherhäuser Europas waren miteinander verwandt – Kaiser Wilhelm II., Zar Nikolaus II. und König Georg V. waren allesamt Enkel oder Angeheiratete von Queen Victoria."
+        },
+        {
+          "id": "wk-1-s2",
+          "type": "mc",
+          "question": "Welches Ereignis am 28. Juni 1914 gilt als unmittelbarer Auslöser der Julikrise?",
+          "options": [
+            "Der Einmarsch deutscher Truppen in Belgien",
+            "Das Attentat auf den österreichischen Thronfolger Franz Ferdinand in Sarajevo",
+            "Die russische Generalmobilmachung an der Ostgrenze",
+            "Der Untergang des Passagierschiffs RMS Lusitania"
+          ],
+          "answer": 1,
+          "explanation": "Der serbisch-bosnische Nationalist Gavrilo Princip erschoss Erzherzog Franz Ferdinand und seine Frau Sophie in Sarajevo. Einen Monat später erklärte Österreich-Ungarn Serbien den Krieg."
+        },
+        {
+          "id": "wk-1-s3",
+          "type": "fact",
+          "eyebrow": "Strategie & Illusion",
+          "title": "Der Schlieffen-Plan und die ‚Schlafwandler‘",
+          "body": "Deutschland wollte einen Zweifrontenkrieg vermeiden: Nach dem **Schlieffen-Plan** sollte Frankreich durch einen schnellen Umgehungsangriff über das neutrale Belgien binnen sechs Wochen besiegt werden, bevor Russland voll mobilisiert war. Doch der belgische Widerstand und der schnelle britische Kriegseintritt durchkreuzten die Rechnung.",
+          "callout": "Historiker Christopher Clark prägte für die Regierungschefs von 1914 den Begriff ‚Schlafwandler‘, weil viele eine Eskalation in Kauf nahmen, ohne die Folgen zu überblicken."
+        },
+        {
+          "id": "wk-1-s4",
+          "type": "tf",
+          "statement": "Großbritannien trat 1914 vor allem deshalb in den Krieg ein, weil Deutschland die Neutralität Belgiens verletzte.",
+          "answer": true,
+          "explanation": "Richtig! Großbritannien hatte die belgische Neutralität im Londoner Vertrag von 1839 garantiert. Der deutsche Einmarsch am 4. August 1914 führte noch am selben Tag zur britischen Kriegserklärung."
+        },
+        {
+          "id": "wk-1-s5",
+          "type": "cloze",
+          "prompt": "Nach dem Scheitern des schnellen Vormarschs an der {{Marne}} erstarrte die Westfront Ende 1914 im monate- und jahrelangen Stellungskrieg.",
+          "answer": "Marne",
+          "choices": [
+            "Marne",
+            "Elbe",
+            "Themse",
+            "Donau"
+          ],
+          "explanation": "In der Ersten Marneschlacht im September 1914 stoppten französische und britische Truppen den deutschen Vormarsch rund 40 km vor Paris."
+        },
+        {
+          "id": "wk-1-s6",
+          "type": "order",
+          "question": "Bringe die Ereignisse des Jahres 1914 in die richtige Reihenfolge:",
+          "items": [
+            "Attentat von Sarajevo (28. Juni)",
+            "Kriegserklärung Österreich-Ungarns an Serbien (28. Juli)",
+            "Deutscher Einmarsch in Belgien (4. August)",
+            "Erste Marneschlacht & Beginn des Stellungskriegs (September)"
+          ],
+          "explanation": "Zwischen dem Attentat und dem Festfahren der Westfront lagen nur knapp drei Monate."
+        },
+        {
+          "id": "wk-1-s7",
+          "type": "mc",
+          "question": "Welche beiden Großmächte bildeten 1914 den Kern der ‚Mittelmächte‘?",
+          "options": [
+            "Frankreich und Russland",
+            "Deutsches Reich und Österreich-Ungarn",
+            "Großbritannien und Italien",
+            "USA und Japan"
+          ],
+          "answer": 1,
+          "explanation": "Das Deutsche Reich und Österreich-Ungarn bildeten das Bündnis im Herzen Europas; später schlossen sich das Osmanische Reich und Bulgarien an."
+        }
+      ]
+    },
+    {
+      "id": "wk-2",
+      "title": "2. Stellungskrieg, Wende 1917 & Versailles",
+      "subtitle": "Materialschlachten, Oktoberrevolution und brüchiger Frieden",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Maschinengewehre, Giftgas, Panzer und Flugzeuge machten den 1. Weltkrieg zum ersten industriellen Massenkrieg.",
+        "1917 kippte das Gleichgewicht durch die Russische Revolution und den Kriegseintritt der USA.",
+        "Der Versailler Vertrag von 1919 hinterließ tiefe wirtschaftliche und politische Spannungen."
+      ],
+      "steps": [
+        {
+          "id": "wk-2-s1",
+          "type": "fact",
+          "eyebrow": "Industrialisierter Krieg",
+          "title": "Verdun, Somme und neue Waffen",
+          "body": "Zwischen der Nordsee und der Schweizer Grenze zogen sich über **700 Kilometer Schützengräben**. Bei Materialschlachten wie **Verdun** und an der **Somme** (1916) starben Hunderttausende für wenige Kilometer Landgewinn. Erstmals kamen im großen Stil Chlorgas, Flammenwerfer, U-Boote, Luftaufklärer und britische Panzer (Tanks) zum Einsatz.",
+          "callout": "An der Somme verzeichnete die britische Armee allein am ersten Tag (1. Juli 1916) fast 20.000 Tote – der verlustreichste Tag ihrer Militärgeschichte."
+        },
+        {
+          "id": "wk-2-s2",
+          "type": "mc",
+          "question": "Warum traten die USA im April 1917 auf Seiten der Entente in den Ersten Weltkrieg ein?",
+          "options": [
+            "Wegen des deutschen uneingeschränkten U-Boot-Kriegs und der Zimmermann-Depesche",
+            "Weil Japan Kalifornien bedrohte",
+            "Um den russischen Zaren militärisch wieder einzusetzen",
+            "Wegen eines Streits um den Panamakanal"
+          ],
+          "answer": 0,
+          "explanation": "Deutschland versenkte ohne Vorwarnung Handelsschiffe im Atlantik und bot Mexiko im geheimen Zimmermann-Telegramm ein Bündnis gegen die USA an."
+        },
+        {
+          "id": "wk-2-s3",
+          "type": "fact",
+          "eyebrow": "Schicksalsjahr 1917/18",
+          "title": "Russlands Ausscheiden und das Ende der Kaiserreiche",
+          "body": "Nach der **Oktoberrevolution 1917** unter Lenin schloss Sowjetrussland im März 1918 den Frieden von Brest-Litowsk mit Deutschland. Doch die frischen US-Truppen im Westen und die britische Seeblockade brachen die erschöpften Mittelmächte. Im November 1918 dankte Kaiser Wilhelm II. ab, und in Berlin wurde die Republik ausgerufen.",
+          "callout": "Am 11. November 1918 um 11 Uhr trat im Wald von Compiègne der Waffenstillstand in Kraft – weltweit bis heute bekannt als ‚Armistice Day‘ / ‚Remembrance Day‘."
+        },
+        {
+          "id": "wk-2-s4",
+          "type": "tf",
+          "statement": "Nach dem Ersten Weltkrieg zerbrachen gleich vier große Imperien: das Deutsche Kaiserreich, Österreich-Ungarn, das Russische Zarenreich und das Osmanische Reich.",
+          "answer": true,
+          "explanation": "Richtig! Alle vier alten Monarchien verschwanden von der Landkarte; in Mittel- und Osteuropa entstanden viele neue Nationalstaaten wie Polen, die Tschechoslowakei und Jugoslawien."
+        },
+        {
+          "id": "wk-2-s5",
+          "type": "cloze",
+          "prompt": "Im {{Versailler Vertrag}} von 1919 musste Deutschland Gebiete abtreten, seine Armee auf 100.000 Mann begrenzen und hohe Reparationen zusagen.",
+          "answer": "Versailler Vertrag",
+          "choices": [
+            "Versailler Vertrag",
+            "Wiener Kongress",
+            "Potsdamer Abkommen",
+            "Westfälischer Frieden"
+          ],
+          "explanation": "Der Friedensvertrag wurde im Spiegelsaal von Versailles unterzeichnet – genau dort, wo 1871 das Deutsche Kaiserreich ausgerufen worden war."
+        },
+        {
+          "id": "wk-2-s6",
+          "type": "mc",
+          "question": "Welche internationale Organisation wurde 1919 auf Initiative von US-Präsident Woodrow Wilson zur Friedenssicherung gegründet?",
+          "options": [
+            "Die NATO",
+            "Der Völkerbund",
+            "Der Europarat",
+            "Die Welthandelsorganisation"
+          ],
+          "answer": 1,
+          "explanation": "Der Völkerbund (League of Nations) mit Sitz in Genf war der Vorläufer der UNO – allerdings traten die USA ihm letztlich selbst nie bei."
+        }
+      ]
+    },
+    {
+      "id": "wk-3",
+      "title": "3. Vom Krisenjahrzehnt zum Zweiten Weltkrieg",
+      "subtitle": "Weltwirtschaftskrise, NS-Diktatur & Kriegsausbruch 1939",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Die Weltwirtschaftskrise ab 1929 destabilisierte junge Demokratien massiv.",
+        "Die Appeasement-Politik Westeuropas konnte Hitlers Expansionskurs nicht stoppen.",
+        "Mit dem Überfall auf Polen am 1. September 1939 begann der Zweite Weltkrieg."
+      ],
+      "steps": [
+        {
+          "id": "wk-3-s1",
+          "type": "fact",
+          "eyebrow": "Die Zwischenkriegszeit",
+          "title": "Scheitern der Beschwichtigung",
+          "body": "Nach der **Machtübernahme der Nationalsozialisten 1933** rüstete Deutschland massiv auf. Westmächte wie Großbritannien und Frankreich versuchten zunächst mit **Appeasement** (Zugeständnissen), einen neuen großen Krieg zu verhindern – etwa im **Münchner Abkommen 1938**, das die Zerschlagung der Tschechoslowakei ermöglichte.",
+          "callout": "Am 23. August 1939 schockierten Hitler und Stalin die Welt mit dem geheimen Hitler-Stalin-Pakt – darin teilten sie Osteuropa in Interessensphären auf."
+        },
+        {
+          "id": "wk-3-s2",
+          "type": "mc",
+          "question": "Mit welchem Ereignis begann am 1. September 1939 der Zweite Weltkrieg in Europa?",
+          "options": [
+            "Dem Angriff Japans auf Pearl Harbor",
+            "Dem deutschen Überfall auf Polen",
+            "Der Besetzung von Paris",
+            "Der Luftschlacht um England"
+          ],
+          "answer": 1,
+          "explanation": "Am 1. September 1939 griff die Wehrmacht Polen an. Zwei Tage später erklärten Großbritannien und Frankreich Deutschland den Krieg."
+        },
+        {
+          "id": "wk-3-s3",
+          "type": "fact",
+          "eyebrow": "1940–1941",
+          "title": "Blitzkriege und weltweite Eskalation",
+          "body": "1940 überrannte Deutschland Dänemark, Norwegen, die Benelux-Staaten und Frankreich. Großbritannien hielt unter Premier **Winston Churchill** in der Luftschlacht um England stand. 1941 wurde der Konflikt endgültig zum Weltkrieg: Im Juni brach Hitler den Pakt mit der Sowjetunion (**Unternehmen Barbarossa**), im Dezember griff Japan **Pearl Harbor** an.",
+          "callout": "Der Krieg in Europa und Asien kostete geschätzt 60 bis 70 Millionen Menschen das Leben – darunter sechs Millionen europäische Juden im industriell organisierten Holocaust."
+        },
+        {
+          "id": "wk-3-s4",
+          "type": "tf",
+          "statement": "Großbritannien kapitulierte im Sommer 1940 kurz nach der Niederlage Frankreichs.",
+          "answer": false,
+          "explanation": "Falsch! Unter Winston Churchill lehnte Großbritannien jedes Friedensangebot ab und wehrte die Angriffe der deutschen Luftwaffe mithilfe von Radar und der Royal Air Force ab."
+        },
+        {
+          "id": "wk-3-s5",
+          "type": "order",
+          "question": "Ordne diese Eskalationsschritte des Zweiten Weltkriegs chronologisch:",
+          "items": [
+            "Münchner Abkommen (1938)",
+            "Überfall auf Polen (Sept. 1939)",
+            "Deutscher Angriff auf die Sowjetunion (Juni 1941)",
+            "Japanischer Angriff auf Pearl Harbor (Dez. 1941)"
+          ],
+          "explanation": "Zwischen dem Münchner Abkommen und dem globalen Kriegseintritt der USA Ende 1941 lagen gut drei Jahre."
+        },
+        {
+          "id": "wk-3-s6",
+          "type": "cloze",
+          "prompt": "Das Bündnis aus Deutschland, Italien und Japan wurde im Zweiten Weltkrieg als die {{Achsenmächte}} bezeichnet.",
+          "answer": "Achsenmächte",
+          "choices": [
+            "Achsenmächte",
+            "Entente",
+            "Alliierten",
+            "Mittelmächte"
+          ],
+          "explanation": "Ihnen gegenüber stand die Anti-Hitler-Koalition der Alliierten, angeführt von Großbritannien, der Sowjetunion und den USA."
+        }
+      ]
+    },
+    {
+      "id": "wk-4",
+      "title": "4. Wendepunkte & Nachkriegsordnung",
+      "subtitle": "Stalingrad, Midway, D-Day und die Geburt der UNO",
+      "durationMinutes": 5,
+      "takeaways": [
+        "1942/43 wendete sich das Kriegsglück bei Midway, El Alamein und Stalingrad.",
+        "Der D-Day am 6. Juni 1944 eröffnete die lang erwartete Westfront in der Normandie.",
+        "Aus den Trümmern entstanden 1945 die Vereinten Nationen (UNO) und wenig später der Kalte Krieg."
+      ],
+      "steps": [
+        {
+          "id": "wk-4-s1",
+          "type": "fact",
+          "eyebrow": "Die große Wende",
+          "title": "Midway, El Alamein und Stalingrad",
+          "body": "Bis 1942 dehnten die Achsenmächte ihren Machtbereich enorm aus. Dann kippte der Krieg: Im Juni 1942 besiegten die USA Japans Flugzeugträgerflotte bei **Midway**. Im Herbst stoppten britische Truppen das Afrikakorps bei **El Alamein**, und im Winter 1942/43 kapitulierte die eingekesselte deutsche 6. Armee in **Stalingrad**.",
+          "callout": "Die Entschlüsselung des deutschen Funkcodes ‚Enigma‘ (u. a. durch polnische Kryptoanalytiker und Alan Turings Team in Bletchley Park) verkürzte den Krieg schätzungsweise um bis zu zwei Jahre."
+        },
+        {
+          "id": "wk-4-s2",
+          "type": "mc",
+          "question": "Was geschah am 6. Juni 1944, dem sogenannten ‚D-Day‘?",
+          "options": [
+            "Die Kapitulation Deutschlands in Berlin-Karlshorst",
+            "Die Landung der westlichen Alliierten in der Normandie",
+            "Der Abwurf der ersten Atombombe auf Hiroshima",
+            "Die Befreiung des Konzentrationslagers Auschwitz"
+          ],
+          "answer": 1,
+          "explanation": "Bei der ‚Operation Overlord‘ landeten über 150.000 alliierte Soldaten an fünf Strandabschnitten in Nordfrankreich – die größte amphibische Landungsoperation der Geschichte."
+        },
+        {
+          "id": "wk-4-s3",
+          "type": "fact",
+          "eyebrow": "1945: Kriegsende & Neuanfang",
+          "title": "Kapitulation und Nürnberger Prozesse",
+          "body": "Am **8. Mai 1945** trat die bedingungslose Kapitulation der Wehrmacht in Kraft; im August 1945 kapitulierte Japan nach den Atombombenabwürfen auf **Hiroshima und Nagasaki**. Mit den **Nürnberger Prozessen** wurde erstmals völkerrechtlich festgelegt, dass auch Staatsoberhäupter persönlich für Kriegsverbrechen und Verbrechen gegen die Menschlichkeit haften.",
+          "callout": "Am 24. Oktober 1945 trat die Charta der Vereinten Nationen (UNO) in Kraft – mit dem Ziel, künftige Generationen vor der ‚Geißel des Krieges‘ zu bewahren."
+        },
+        {
+          "id": "wk-4-s4",
+          "type": "tf",
+          "statement": "Die vier Siegermächte teilten Deutschland und Berlin nach dem Zweiten Weltkrieg in vier Besatzungszonen auf.",
+          "answer": true,
+          "explanation": "Richtig! USA, Großbritannien, Frankreich und die Sowjetunion übernahmen die Kontrolle über die vier Zonen sowie über die gemeinsam verwaltete Stadt Berlin."
+        },
+        {
+          "id": "wk-4-s5",
+          "type": "cloze",
+          "prompt": "Auf der Konferenz von {{Potsdam}} im Sommer 1945 berieten Truman, Churchill/Attlee und Stalin über die Nachkriegsordnung in Europa.",
+          "answer": "Potsdam",
+          "choices": [
+            "Potsdam",
+            "Versailles",
+            "Genf",
+            "München"
+          ],
+          "explanation": "Im Schloss Cecilienhof in Potsdam einigten sich die Alliierten auf Prinzipien wie Entnazifizierung, Demilitarisierung und Reparationen."
+        },
+        {
+          "id": "wk-4-s6",
+          "type": "mc",
+          "question": "Welche beiden Städte wurden im August 1945 durch Atombomben zerstört?",
+          "options": [
+            "Tokio und Osaka",
+            "Hiroshima und Nagasaki",
+            "Kyoto und Yokohama",
+            "Seoul und Okinawa"
+          ],
+          "answer": 1,
+          "explanation": "Am 6. August 1945 traf die Bombe ‚Little Boy‘ Hiroshima, drei Tage später ‚Fat Man‘ Nagasaki. Kurz darauf verkündete Kaiser Hirohito die Kapitulation."
+        }
+      ]
+    }
+  ]
+}
