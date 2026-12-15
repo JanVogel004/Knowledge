@@ -204,6 +204,67 @@
           "explanation": "Richtig! Die beiden deutschen Staaten und die vier ehemaligen Siegermächte (USA, UdSSR, Großbritannien, Frankreich) stimmten damit dem souveränen vereinten Deutschland zu."
         }
       ]
+    },
+    {
+      "id": "kk-4",
+      "title": "4. Entkolonialisierung, BÃ¼rgerrechte & Stellvertreterkriege",
+      "subtitle": "Gandhi, Martin Luther King, Mandela, Vietnam & 1968",
+      "durationMinutes": 5,
+      "takeaways": [
+        "1947 endete die britische Kolonialherrschaft in Indien (gewaltfreier Widerstand unter Mahatma Gandhi).",
+        "Martin Luther King Jr. (â€šI Have a Dreamâ€˜ 1963) erkÃ¤mpfte in den USA das Ende der gesetzlichen Rassentrennung.",
+        "Nelson Mandela beendete nach 27 Jahren Haft 1994 friedlich die Apartheid in SÃ¼dafrika."
+      ],
+      "steps": [
+        {
+          "id": "kk-4-s1",
+          "type": "fact",
+          "eyebrow": "Weltgeschichte nach 1945",
+          "title": "Freiheit, BÃ¼rgerrechte und das Ende der Imperien",
+          "body": "Parallel zum Ost-West-Konflikt verÃ¤nderte sich der Globale SÃ¼den grundlegend: 1947 wurden **Indien und Pakistan** unabhÃ¤ngig, 1960 erlangten allein im â€šAfrikanischen Jahrâ€˜ 17 Staaten ihre Freiheit. In den USA hielt **Martin Luther King Jr.** 1963 seine Rede â€š*I Have a Dream*â€˜, und in SÃ¼dafrika wurde **Nelson Mandela** nach 27 Jahren Haft 1994 erster demokratisch gewÃ¤hlter schwarzer PrÃ¤sident.",
+          "callout": "Und der kÃ¼rzeste Krieg der Geschichte? Schon 1896 dauerte der Britisch-Sansibarische Krieg nur rund 38 bis 45 Minuten â€“ ein legendÃ¤rer Trivial-Pursuit-Klassiker!"
+        },
+        {
+          "id": "kk-4-s2",
+          "type": "mc",
+          "question": "In welchem Land beendete Nelson Mandela 1994 als erster frei gewÃ¤hlter PrÃ¤sident offiziell das System der â€šApartheidâ€˜?",
+          "options": [
+            "Kenia",
+            "SÃ¼dafrika",
+            "Simbabwe",
+            "Nigeria"
+          ],
+          "answer": 1,
+          "explanation": "1993 erhielten Nelson Mandela und der damalige PrÃ¤sident Frederik Willem de Klerk gemeinsam den Friedensnobelpreis."
+        },
+        {
+          "id": "kk-4-s3",
+          "type": "cloze",
+          "prompt": "Im August 1963 hielt BÃ¼rgerrechtler {{Martin Luther King}} vor dem Lincoln Memorial in Washington seine weltberÃ¼hmte Rede â€šI Have a Dreamâ€˜.",
+          "answer": "Martin Luther King",
+          "choices": [
+            "Martin Luther King",
+            "Malcolm X",
+            "John F. Kennedy",
+            "Barack Obama"
+          ],
+          "explanation": "1964 erhielt er als damals jÃ¼ngster PreistrÃ¤ger den Friedensnobelpreis."
+        },
+        {
+          "id": "kk-4-s4",
+          "type": "mc",
+          "question": "Welcher US-PrÃ¤sident musste 1974 infolge der â€šWatergate-AffÃ¤reâ€˜ als bislang einziger US-PrÃ¤sident zurÃ¼cktreten?",
+          "options": [
+            "Lyndon B. Johnson",
+            "Richard Nixon",
+            "Jimmy Carter",
+            "Ronald Reagan"
+          ],
+          "answer": 1,
+          "explanation": "Journalisten der Washington Post deckten den Einbruch ins Hauptquartier der Demokraten im Watergate-GebÃ¤ude und dessen Vertuschung auf."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "geschichte"
 }

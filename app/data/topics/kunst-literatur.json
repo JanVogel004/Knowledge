@@ -166,6 +166,80 @@
           "explanation": "Richtig! Der Kampf des verträumten Ritters gegen Windmühlen wurde sogar zur weltbekannten Redewendung."
         }
       ]
+    },
+    {
+      "id": "kl-4",
+      "title": "4. Architektur, Theater & Trivial-Pursuit-Literatur",
+      "subtitle": "Gotik vs. Barock, Pseudonyme, NobelpreistrÃ¤ger & Opern",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Gotik erkennt man an SpitzbÃ¶gen, hohen Fenstern und Strebewerk; Romanik an runden BÃ¶gen und dicken Mauern.",
+        "Viele Autorinnen des 19. Jh. nutzten mÃ¤nnliche Pseudonyme (z. B. Mary Ann Evans als â€šGeorge Eliotâ€˜, Charlotte BrontÃ« als â€šCurrer Bellâ€˜).",
+        "Ã‰douard Manets â€šFrÃ¼hstÃ¼ck im GrÃ¼nenâ€˜ (1863) lÃ¶ste einen berÃ¼hmten Kunstskandal in Paris aus."
+      ],
+      "steps": [
+        {
+          "id": "kl-4-s1",
+          "type": "fact",
+          "eyebrow": "Braune Wissensecke: Profi-Tipps",
+          "title": "Spitzbogen, Pseudonyme und Kunstskandale",
+          "body": "Kirchen-Stile in 10 Sekunden unterscheiden: **Romanik** = gedrungene RundbÃ¶gen, wuchtige Festungsmauern; **Gotik** = himmelstrebende **SpitzbÃ¶gen** und bunte Glasrosen (z. B. Notre-Dame, KÃ¶lner Dom); **Barock** = prunkvolles Gold, Schwung und Dramatik. In der Literatur schrieben geniale Autorinnen wie **Mary Ann Evans** (*Middlemarch*) unter dem Namen **George Eliot**, um ernst genommen zu werden.",
+          "callout": "Auf der OpernbÃ¼hne sind **Giuseppe Verdi** (*Aida*, *La Traviata*), **Giacomo Puccini** (*La BohÃ¨me*, *Turandot*) und **Richard Wagner** (*Der Ring des Nibelungen*) die beliebtesten Quiz-Komponisten!"
+        },
+        {
+          "id": "kl-4-s2",
+          "type": "mc",
+          "question": "Woran erkennt man gotische Architektur (z. B. KÃ¶lner Dom oder Notre-Dame) am sichersten im Unterschied zur Romanik?",
+          "options": [
+            "An flachen HolzdÃ¤chern ohne TÃ¼rme",
+            "An SpitzbÃ¶gen, hohen Lichtfenstern und Ã¤uÃŸerem Strebewerk",
+            "An runden Kuppelbauten aus Glas",
+            "An dorischen TempelsÃ¤ulen"
+          ],
+          "answer": 1,
+          "explanation": "SpitzbÃ¶gen und StrebebÃ¶gen leiteten das Gewicht nach auÃŸen ab â€“ so konnten Mauern durch riesige Buntglasfenster ersetzt werden."
+        },
+        {
+          "id": "kl-4-s3",
+          "type": "mc",
+          "question": "Unter welchem mÃ¤nnlichen Pseudonym verÃ¶ffentlichte die englische Schriftstellerin Mary Ann Evans ihren Klassiker â€šMiddlemarchâ€˜?",
+          "options": [
+            "George Orwell",
+            "George Eliot",
+            "Mark Twain",
+            "Lewis Carroll"
+          ],
+          "answer": 1,
+          "explanation": "Mark Twain war das Pseudonym von Samuel Langhorne Clemens; Lewis Carroll hieÃŸ eigentlich Charles Lutwidge Dodgson."
+        },
+        {
+          "id": "kl-4-s4",
+          "type": "cloze",
+          "prompt": "Der berÃ¼hmte katalanische Architekt {{Antoni GaudÃ­}} entwarf in Barcelona die noch immer im Bau befindliche Basilika Sagrada FamÃ­lia.",
+          "answer": "Antoni GaudÃ­",
+          "choices": [
+            "Antoni GaudÃ­",
+            "Le Corbusier",
+            "Frank Lloyd Wright",
+            "Norman Foster"
+          ],
+          "explanation": "GaudÃ­s verspielter Stil gehÃ¶rt zum katalanischen Modernisme (Jugendstil)."
+        },
+        {
+          "id": "kl-4-s5",
+          "type": "mc",
+          "question": "Wer schrieb den Weltbestseller â€šDer kleine Prinzâ€˜ (1943)?",
+          "options": [
+            "Jules Verne",
+            "Antoine de Saint-ExupÃ©ry",
+            "Victor Hugo",
+            "Albert Camus"
+          ],
+          "answer": 1,
+          "explanation": "Der franzÃ¶sische Pilot und Schriftsteller illustrierte das Buch auch selbst mit seinen berÃ¼hmten Aquarellen."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "kunst-literatur"
 }

@@ -193,6 +193,67 @@
           "explanation": "Richtig! ‚Catenaccio‘ bedeutet wörtlich ‚Türriegel‘ – perfektioniert in den 1960ern u. a. von Helenio Herrera bei Inter Mailand."
         }
       ]
+    },
+    {
+      "id": "fb-4",
+      "title": "4. Champions League, EM & Trivial-Pursuit-Spezial",
+      "subtitle": "Ballon dâ€™Or, Rekordmeister & kuriose FuÃŸball-Fakten",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Real Madrid ist mit deutlichem Abstand Rekordsieger der UEFA Champions League / Europapokal der Landesmeister.",
+        "Lionel Messi hÃ¤lt mit 8 Auszeichnungen den Rekord beim Ballon dâ€™Or.",
+        "Spanien gewann 2024 in Deutschland als erste Nation den 4. Europameistertitel."
+      ],
+      "steps": [
+        {
+          "id": "fb-4-s1",
+          "type": "fact",
+          "eyebrow": "Vereins- & Europageschichte",
+          "title": "Henkelpott, Ballon dâ€™Or und Rekorde",
+          "body": "Auf Vereinsebene ist **Real Madrid** die unangefochtene Nummer 1 im Europapokal (15 Titel). Bei den Europameisterschaften der MÃ¤nner zog **Spanien** 2024 mit dem 4. Titel an Deutschland (3) vorbei. Und bei den Einzelauszeichnungen prÃ¤gten **Lionel Messi** (8Ã— Ballon dâ€™Or) und **Cristiano Ronaldo** (5Ã—) fast zwei Jahrzehnte.",
+          "callout": "Wie groÃŸ ist ein FuÃŸballtor offiziell? Exakt **7,32 Meter breit** und **2,44 Meter hoch** â€“ das entspricht genau 8 Yards mal 8 FuÃŸ!"
+        },
+        {
+          "id": "fb-4-s2",
+          "type": "mc",
+          "question": "Wie breit ist ein regulÃ¤res FuÃŸballtor laut FIFA-Regeln (8 Yards)?",
+          "options": [
+            "6,50 Meter",
+            "7,32 Meter",
+            "8,00 Meter",
+            "5,85 Meter"
+          ],
+          "answer": 1,
+          "explanation": "7,32 m breit und 2,44 m hoch â€“ die krummen Meter-Werte stammen direkt aus den englischen FuÃŸ-/Yard-MaÃŸen von 1863!"
+        },
+        {
+          "id": "fb-4-s3",
+          "type": "mc",
+          "question": "Welcher Verein gewann die meisten Titel in der Geschichte der UEFA Champions League (inkl. Europapokal der Landesmeister)?",
+          "options": [
+            "AC Mailand",
+            "FC Bayern MÃ¼nchen",
+            "Real Madrid",
+            "FC Liverpool"
+          ],
+          "answer": 2,
+          "explanation": "Real Madrid gewann bereits die ersten fÃ¼nf Ausgaben (1956â€“1960) und baute den Rekord bis heute auf 15 Titel aus."
+        },
+        {
+          "id": "fb-4-s4",
+          "type": "cloze",
+          "prompt": "Der Elfmeterpunkt liegt genau {{11 Meter}} (12 Yards) von der Torlinie entfernt.",
+          "answer": "11 Meter",
+          "choices": [
+            "11 Meter",
+            "9 Meter",
+            "16 Meter",
+            "14 Meter"
+          ],
+          "explanation": "16,5 Meter (18 Yards) betrÃ¤gt dagegen die Tiefe des gesamten Strafraums."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "sport-vergnuegen"
 }

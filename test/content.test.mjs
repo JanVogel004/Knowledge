@@ -13,9 +13,12 @@ test('Katalog und alle Themen-JSONs samt Bildern sind vollständig und valide', 
   const catalog = JSON.parse(catalogRaw);
 
   assert.ok(Array.isArray(catalog.categories) && catalog.categories.length >= 2);
-  assert.ok(Array.isArray(catalog.topics) && catalog.topics.length >= 16);
+  assert.ok(Array.isArray(catalog.tpCategories) && catalog.tpCategories.length === 6);
+  assert.ok(Array.isArray(catalog.topics) && catalog.topics.length >= 24);
 
   const categoryIds = new Set(catalog.categories.map((c) => c.id));
+  const tpCategoryIds = new Set(catalog.tpCategories.map((c) => c.id));
+  const tpCounts = Object.fromEntries(catalog.tpCategories.map((c) => [c.id, 0]));
   const seenSlugs = new Set();
   const seenLessonIds = new Set();
   const seenStepIds = new Set();
@@ -26,6 +29,8 @@ test('Katalog und alle Themen-JSONs samt Bildern sind vollständig und valide', 
     assert.ok(!seenSlugs.has(meta.slug), `Doppelter slug: ${meta.slug}`);
     seenSlugs.add(meta.slug);
     assert.ok(categoryIds.has(meta.category), `Unbekannte Kategorie ${meta.category} in ${meta.slug}`);
+    assert.ok(tpCategoryIds.has(meta.tpCategory), `Unbekannte tpCategory ${meta.tpCategory} in ${meta.slug}`);
+    tpCounts[meta.tpCategory] += 1;
 
     const imgRel = String(meta.image || '').replace(/^\.\//, '');
     const imgPath = path.join(APP_DIR, imgRel);
@@ -79,5 +84,8 @@ test('Katalog und alle Themen-JSONs samt Bildern sind vollständig und valide', 
     }
   }
 
-  assert.ok(totalSteps >= 250, `Erwarte umfangreichen Katalog (>= 250 Steps), gefunden: ${totalSteps}`);
+  for (const [tpId, count] of Object.entries(tpCounts)) {
+    assert.ok(count >= 2, `Trivial-Pursuit-Kategorie ${tpId} braucht >= 2 Themen, gefunden: ${count}`);
+  }
+  assert.ok(totalSteps >= 380, `Erwarte tiefen Katalog (>= 380 Steps), gefunden: ${totalSteps}`);
 });

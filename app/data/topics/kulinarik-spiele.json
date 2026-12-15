@@ -1,0 +1,190 @@
+{
+  "slug": "kulinarik-spiele",
+  "title": "Essen, Trinken & Spiele",
+  "subtitle": "Weltküchen, Gewürze, Schach, Brettspiel-Klassiker & Trivial Pursuit",
+  "category": "sport",
+  "tpCategory": "sport-vergnuegen",
+  "accent": "#f97316",
+  "image": "./assets/topics/kulinarik-spiele.svg",
+  "intro": "Die orange Trivial-Pursuit-Kategorie heißt nicht umsonst ‚Sport & Vergnügen‘! Hier geht es um Kulinarik, Kaffee & Gewürze, Schach, Kartenspiele und berühmte Brett- & Videospiele.",
+  "lessons": [
+    {
+      "id": "ks-1",
+      "title": "1. Weltküchen, Gewürze & Getränke",
+      "subtitle": "Safran, Wasabi, Champagner & woher der Kaffee wirklich kommt",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Safran (aus den Narben des Krokus) ist nach Gewicht das teuerste Gewürz der Welt.",
+        "Kaffee stammt ursprünglich aus dem Hochland Äthiopiens; Tee hat seine Wurzeln in China.",
+        "Echter Champagner darf nur aus der französischen Region Champagne nach traditioneller Flaschengärung stammen."
+      ],
+      "steps": [
+        {
+          "id": "ks-1-s1",
+          "type": "fact",
+          "eyebrow": "Trivial-Pursuit-Klassiker: Vergnügen",
+          "title": "Warum Safran so kostbar ist",
+          "body": "Für ein einziges Kilogramm **Safran** müssen rund **150.000 bis 200.000 Blüten** des Safrankrokus von Hand gepflückt werden – aus jeder Blüte gewinnt man nur drei zarte rote Fäden! Ebenfalls ein beliebtes Quiz-Detail: **Champagner**, **Parmigiano Reggiano** oder **Roquefort** sind geschützte Herkunftsbezeichnungen, die nur aus exakt definierten Regionen stammen dürfen.",
+          "callout": "Die Schärfe von Chili wird auf der **Scoville-Skala** gemessen: Eine milde Paprika hat 0, eine Jalapeño ~5.000, eine Habanero ~250.000 Scoville!"
+        },
+        {
+          "id": "ks-1-s2",
+          "type": "mc",
+          "question": "Welches Gewürz gilt nach Gewicht als das teuerste der Welt?",
+          "options": [
+            "Echte Vanille",
+            "Kardamom",
+            "Safran",
+            "Schwarzer Pfeffer"
+          ],
+          "answer": 2,
+          "explanation": "Vanille und Kardamom folgen erst auf Platz 2 und 3; Safran erfordert extrem aufwendige Handarbeit."
+        },
+        {
+          "id": "ks-1-s3",
+          "type": "cloze",
+          "prompt": "Die Schärfe von Chilischoten wird international auf der {{Scoville-Skala}} angegeben.",
+          "answer": "Scoville-Skala",
+          "choices": ["Scoville-Skala", "Mohs-Skala", "Beaufort-Skala", "Richterskala"],
+          "explanation": "Entwickelt 1912 vom amerikanischen Pharmakologen Wilbur Scoville; verantwortlich für die Schärfe ist der Stoff Capsaicin."
+        },
+        {
+          "id": "ks-1-s4",
+          "type": "tf",
+          "statement": "Grüner Tee und schwarzer Tee stammen von zwei völlig unterschiedlichen Pflanzenarten.",
+          "answer": false,
+          "explanation": "Falsch! Beide stammen von derselben Teepflanze (*Camellia sinensis*) – der Unterschied liegt in der Verarbeitung (Oxidation/Fermentation)."
+        },
+        {
+          "id": "ks-1-s5",
+          "type": "mc",
+          "question": "Aus welchem Land stammt der klassische grüne Pesto-Allrounder ‚Pesto alla Genovese‘ (Basilikum, Pinienkerne, Parmesan, Olivenöl)?",
+          "options": [
+            "Griechenland",
+            "Italien (Ligurien / Genua)",
+            "Spanien",
+            "Südfrankreich"
+          ],
+          "answer": 1,
+          "explanation": "‚Pesto‘ kommt vom italienischen ‚pestare‘ (zerstoßen im Mörser)."
+        }
+      ]
+    },
+    {
+      "id": "ks-2",
+      "title": "2. Schach, Poker & Brettspiel-Geschichte",
+      "subtitle": "64 Felder, Deep Blue 1997 & wie Trivial Pursuit erfunden wurde",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Das moderne Schach stammt vom indischen Spiel ‚Chaturanga‘ ab und hat 64 Felder und 32 Figuren.",
+        "1997 besiegte der IBM-Schachcomputer ‚Deep Blue‘ erstmals den amtierenden Weltmeister Garri Kasparow.",
+        "Trivial Pursuit wurde 1979 von zwei kanadischen Journalisten (Chris Haney & Scott Abbott) in Montreal erfunden."
+      ],
+      "steps": [
+        {
+          "id": "ks-2-s1",
+          "type": "fact",
+          "eyebrow": "Spiel der Könige & Quiz-König",
+          "title": "Wie ein fehlendes Scrabble-Teil zu Trivial Pursuit führte",
+          "body": "Am 15. Dezember **1979** wollten die kanadischen Journalisten **Chris Haney und Scott Abbott** in Montreal Scrabble spielen – doch es fehlten Buchstabensteine. Spontan beschlossen sie, ein eigenes Wissensspiel zu erfinden: **Trivial Pursuit**! Das Schachspiel dagegen ist rund 1.500 Jahre älter und entwickelte sich aus dem indischen *Chaturanga* über Persien nach Europa (‚Schachmatt‘ = persisch *Schah mat*, ‚der König ist hilflos‘).",
+          "callout": "Im Schach gibt es nur eine einzige Figur, die über andere Figuren springen darf: der **Springer**!"
+        },
+        {
+          "id": "ks-2-s2",
+          "type": "mc",
+          "question": "In welchem Land wurde das Brettspiel ‚Trivial Pursuit‘ im Jahr 1979 erfunden?",
+          "options": [
+            "USA",
+            "Großbritannien",
+            "Kanada",
+            "Deutschland"
+          ],
+          "answer": 2,
+          "explanation": "Chris Haney und Scott Abbott entwickelten es in Montreal; 1981 kam die erste Edition auf den Markt."
+        },
+        {
+          "id": "ks-2-s3",
+          "type": "mc",
+          "question": "Welche ist die höchste Hand im klassischen Poker (Texas Hold’em)?",
+          "options": [
+            "Full House",
+            "Vierling (Four of a Kind)",
+            "Royal Flush (10, Bube, Dame, König, Ass derselben Farbe)",
+            "Straight Flush bis König"
+          ],
+          "answer": 2,
+          "explanation": "Die Wahrscheinlichkeit für einen Royal Flush aus 5 Karten liegt bei etwa 1 zu 649.740!"
+        },
+        {
+          "id": "ks-2-s4",
+          "type": "cloze",
+          "prompt": "Das deutsche Erfolgs-Brettspiel ‚Die Siedler von {{Catan}}‘ (1995 von Klaus Teuber) löste weltweit den Boom moderner Eurogames aus.",
+          "answer": "Catan",
+          "choices": ["Catan", "Carcassonne", "Risiko", "Cluedo"],
+          "explanation": "1995 gewann es die Auszeichnung ‚Spiel des Jahres‘ und wurde in über 40 Sprachen übersetzt."
+        },
+        {
+          "id": "ks-2-s5",
+          "type": "tf",
+          "statement": "Beim Schach steht die weiße Dame zu Beginn der Partie immer auf einem weißen Feld (‚Dame auf eigener Farbe‘).",
+          "answer": true,
+          "explanation": "Richtig! Weiß auf d1 (weißes Feld), Schwarz auf d8 (schwarzes Feld)."
+        }
+      ]
+    },
+    {
+      "id": "ks-3",
+      "title": "3. Videospiel-Klassiker & Rekorde",
+      "subtitle": "Pong, Tetris, Super Mario & Minecraft",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Tetris wurde 1984 vom russischen Programmierer Alexei Paschitnow erfunden.",
+        "Shigeru Miyamoto schuf für Nintendo Ikonen wie Super Mario, Donkey Kong und The Legend of Zelda.",
+        "Minecraft (2009 von Markus ‚Notch‘ Persson) ist das meistverkaufte Videospiel aller Zeiten."
+      ],
+      "steps": [
+        {
+          "id": "ks-3-s1",
+          "type": "fact",
+          "eyebrow": "Digitale Spielekultur",
+          "title": "Vom Arcade-Automaten zum Milliardenmarkt",
+          "body": "1972 machte **Pong** (Atari) Videospiele populär, 1980 fraß sich **Pac-Man** durch Spielhallen, und 1984 erfand **Alexei Paschitnow** in Moskau **Tetris** (aus griechisch *tetra* = vier, weil jeder Stein aus 4 Quadraten besteht). Heute ist die Gaming-Branche umsatzstärker als Kino- und Musikindustrie zusammen!",
+          "callout": "Wie hieß Super Mario bei seinem ersten Auftritt in ‚Donkey Kong‘ (1981)? Ganz schlicht ‚Jumpman‘!"
+        },
+        {
+          "id": "ks-3-s2",
+          "type": "mc",
+          "question": "Welches Videospiel ist mit über 300 Millionen verkauften Exemplaren das meistverkaufte Spiel aller Zeiten?",
+          "options": [
+            "Grand Theft Auto V",
+            "Minecraft",
+            "Super Mario Bros.",
+            "FIFA 23"
+          ],
+          "answer": 1,
+          "explanation": "Minecraft liegt weltweit auf Platz 1, gefolgt von GTA V (über 200 Mio.)."
+        },
+        {
+          "id": "ks-3-s3",
+          "type": "tf",
+          "statement": "Jeder Spielstein im Klassiker ‚Tetris‘ besteht aus genau vier zusammenhängenden Quadraten (Tetromino).",
+          "answer": true,
+          "explanation": "Richtig! Daher der Name aus ‚Tetra‘ (vier) und Paschitnows Lieblingssport ‚Tennis‘."
+        },
+        {
+          "id": "ks-3-s4",
+          "type": "mc",
+          "question": "Welches japanische Unternehmen entwickelte Konsolen wie NES, Game Boy, Wii und Switch?",
+          "options": [
+            "Sega",
+            "Nintendo",
+            "Sony",
+            "Atari"
+          ],
+          "answer": 1,
+          "explanation": "Übrigens: Nintendo wurde bereits 1889 in Kyoto gegründet – damals als Hersteller handbemalter Spielkarten!"
+        }
+      ]
+    }
+  ]
+}

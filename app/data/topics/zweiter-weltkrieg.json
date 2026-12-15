@@ -1,0 +1,259 @@
+{
+  "slug": "zweiter-weltkrieg",
+  "title": "Der Zweite Weltkrieg (1939–1945)",
+  "subtitle": "Blitzkrieg, Ostfront, Holocaust, Pazifikkrieg, D-Day & Nachkriegsordnung",
+  "category": "geschichte",
+  "tpCategory": "geschichte",
+  "accent": "#be123c",
+  "image": "./assets/topics/zweiter-weltkrieg.svg",
+  "intro": "Der verheerendste Krieg der Menschheitsgeschichte mit 60 bis 70 Millionen Toten: Verstehe die Feldzüge in Europa, Nordafrika und dem Pazifik, die Entschlüsselung der Enigma, den Holocaust und die Geburt der heutigen Weltordnung.",
+  "lessons": [
+    {
+      "id": "wk2-1",
+      "title": "1. 1939–1941: Blitzkrieg, Dünkirchen & Luftschlacht",
+      "subtitle": "Westfeldzug, Battle of Britain, Radar und Enigma",
+      "durationMinutes": 5,
+      "takeaways": [
+        "1940 umging die Wehrmacht die französische Maginot-Linie durch die Ardennen.",
+        "Bei der ‚Operation Dynamo‘ wurden über 330.000 alliierte Soldaten von Dünkirchen nach England evakuiert.",
+        "Radar und die Entschlüsselung der Enigma gaben Großbritannien entscheidende Vorteile."
+      ],
+      "steps": [
+        {
+          "id": "wk2-1-s1",
+          "type": "fact",
+          "eyebrow": "Frühjahr 1940",
+          "title": "Umgehung der Maginot-Linie & das Wunder von Dünkirchen",
+          "body": "Frankreich vertraute auf die gewaltige Bunkeranlage der **Maginot-Linie** entlang der deutschen Grenze. Doch deutsche Panzerverbände stießen im Mai 1940 überraschend durch die bewaldeten **Ardennen** vor und schnitten alliierte Truppen am Ärmelkanal ab. In einer beispiellosen Rettungsaktion (**Operation Dynamo**) brachten Kriegsschiffe und Hunderte zivile Boote über **338.000 Soldaten** von den Stränden bei **Dünkirchen** nach England.",
+          "callout": "Im selben Sommer begann die Luftschlacht um England (‚Battle of Britain‘) – der erste reine Luftkrieg der Geschichte."
+        },
+        {
+          "id": "wk2-1-s2",
+          "type": "mc",
+          "question": "Wie hieß die starke französische Befestigungslinie entlang der deutsch-französischen Grenze, die 1940 durch die Ardennen umgangen wurde?",
+          "options": [
+            "Siegfriedlinie",
+            "Maginot-Linie",
+            "Curzon-Linie",
+            "Atlantikwall"
+          ],
+          "answer": 1,
+          "explanation": "Benannt nach Kriegsminister André Maginot – sie war frontal extrem stark, aber nicht bis zur belgischen Küste durchgezogen."
+        },
+        {
+          "id": "wk2-1-s3",
+          "type": "cloze",
+          "prompt": "In der geheimen britischen Entschlüsselungszentrale {{Bletchley Park}} knackten Mathematiker wie Alan Turing den deutschen Funkcode ‚Enigma‘.",
+          "answer": "Bletchley Park",
+          "choices": ["Bletchley Park", "Los Alamos", "Peenemünde", "Scapa Flow"],
+          "explanation": "Wichtige Vorarbeit hatten bereits polnische Kryptoanalytiker (Marian Rejewski u. a.) vor 1939 geleistet."
+        },
+        {
+          "id": "wk2-1-s4",
+          "type": "tf",
+          "statement": "In der ‚Atlantikschlacht‘ versuchten deutsche U-Boote (‚Wolfsrudel‘), die lebenswichtigen Versorgungskonvois aus Nordamerika nach Großbritannien abzuschneiden.",
+          "answer": true,
+          "explanation": "Richtig! Erst durch Sonar, Luftüberwachung, größere Konvois und geknackte Funksprüche gewannen die Alliierten 1943 dauerhaft die Oberhand im Atlantik."
+        },
+        {
+          "id": "wk2-1-s5",
+          "type": "mc",
+          "question": "Welcher deutsche General führte ab 1941 das Deutsche Afrikakorps in Nordafrika?",
+          "options": [
+            "Erwin Rommel",
+            "Friedrich Paulus",
+            "Erich von Manstein",
+            "Karl Dönitz"
+          ],
+          "answer": 0,
+          "explanation": "Erwin Rommel wurde im Herbst 1942 in der Schlacht von El Alamein vom britischen General Bernard Montgomery entscheidend geschlagen."
+        }
+      ]
+    },
+    {
+      "id": "wk2-2",
+      "title": "2. Ostfront, Holocaust & Widerstand",
+      "subtitle": "Unternehmen Barbarossa, Stalingrad, Shoah & 20. Juli 1944",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Am 22. Juni 1941 überfiel Deutschland die Sowjetunion (Unternehmen Barbarossa) – der verlustreichste Kriegsschauplatz der Geschichte.",
+        "Im Holocaust (Shoah) ermordete das NS-Regime systematisch sechs Millionen europäische Juden sowie Millionen weitere Menschen.",
+        "Widerstandsgruppen wie die Weiße Rose oder der Kreis um Stauffenberg (20. Juli 1944) stellten sich gegen das Regime."
+      ],
+      "steps": [
+        {
+          "id": "wk2-2-s1",
+          "type": "fact",
+          "eyebrow": "Vernichtungskrieg im Osten",
+          "title": "Barbarossa, Stalingrad und Kursk",
+          "body": "Mit über 3 Millionen Soldaten startete am **22. Juni 1941** das **Unternehmen Barbarossa** gegen die Sowjetunion – der größte Bodenangriff der Geschichte. Vor Moskau blieb der Vorstoß im Winter 1941 stecken. In **Stalingrad** (1942/43) und in der größten Panzerschlacht der Geschichte bei **Kursk** (Juli 1943) verlor die Wehrmacht endgültig die Initiative.",
+          "callout": "Auf der Wannseekonferenz im Januar 1942 koordinierten NS-Behörden die ‚Endlösung‘ – die systematische Ermordung der europäischen Juden in Vernichtungslagern wie Auschwitz-Birkenau, Treblinka und Sobibór."
+        },
+        {
+          "id": "wk2-2-s2",
+          "type": "mc",
+          "question": "Welchen Decknamen trug der deutsche Überfall auf die Sowjetunion am 22. Juni 1941?",
+          "options": [
+            "Operation Overlord",
+            "Unternehmen Barbarossa",
+            "Operation Market Garden",
+            "Unternehmen Seelöwe"
+          ],
+          "answer": 1,
+          "explanation": "Benannt nach dem mittelalterlichen Kaiser Friedrich I. Barbarossa. ‚Seelöwe‘ war die nie ausgeführte geplante Invasion Großbritanniens."
+        },
+        {
+          "id": "wk2-2-s3",
+          "type": "cloze",
+          "prompt": "Die studentische Widerstandsgruppe in München um Hans und Sophie Scholl verteilte Flugblätter gegen das NS-Regime unter dem Namen {{Weiße Rose}}.",
+          "answer": "Weiße Rose",
+          "choices": ["Weiße Rose", "Edelweißpiraten", "Rote Kapelle", "Kreisauer Kreis"],
+          "explanation": "Hans und Sophie Scholl sowie Christoph Probst wurden im Februar 1943 verhaftet und hingerichtet."
+        },
+        {
+          "id": "wk2-2-s4",
+          "type": "mc",
+          "question": "Wer verübte am 20. Juli 1944 im Führerhauptquartier ‚Wolfsschanze‘ das bekannteste Attentat auf Adolf Hitler?",
+          "options": [
+            "Georg Elser",
+            "Claus Schenk Graf von Stauffenberg",
+            "Dietrich Bonhoeffer",
+            "Oskar Schindler"
+          ],
+          "answer": 1,
+          "explanation": "Die Bombe explodierte, doch Hitler überlebte leicht verletzt hinter einem schweren Eichentisch; der Umsturzversuch (Operation Walküre) scheiterte. (Georg Elser hatte bereits 1939 in München ein Attentat verübt.)"
+        },
+        {
+          "id": "wk2-2-s5",
+          "type": "tf",
+          "statement": "Die Sowjetunion trug mit geschätzt rund 27 Millionen zivilen und militärischen Toten die mit Abstand höchsten Menschenverluste aller am 2. Weltkrieg beteiligten Staaten.",
+          "answer": true,
+          "explanation": "Richtig! Gefolgt von China (~15–20 Mio.) und Polen (rund 6 Mio. Tote, fast ein Fünftel der Vorkriegsbevölkerung)."
+        }
+      ]
+    },
+    {
+      "id": "wk2-3",
+      "title": "3. Pazifikkrieg, Island Hopping & Manhattan-Projekt",
+      "subtitle": "Von Pearl Harbor und Midway bis Iwo Jima und Hiroshima",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Am 7. Dezember 1941 griff Japan den US-Flottenstützpunkt Pearl Harbor auf Hawaii an.",
+        "In der Schlacht um Midway (Juni 1942) verlor Japan vier Flugzeugträger – die Wende im Pazifik.",
+        "Im geheimen Manhattan-Projekt unter Robert Oppenheimer entwickelten die USA die erste Atombombe."
+      ],
+      "steps": [
+        {
+          "id": "wk2-3-s1",
+          "type": "fact",
+          "eyebrow": "Krieg im Pazifik",
+          "title": "Flugzeugträger statt Schlachtschiffe",
+          "body": "Mit dem Überraschungsangriff auf **Pearl Harbor** (7. Dezember 1941) riss Japan die USA in den Krieg. Doch nur sechs Monate später versenkten US-Sturzkampfbomber bei **Midway** vier japanische Flugzeugträger. Fortan arbeiteten sich US-Truppen per ‚**Island Hopping**‘ (Guadalcanal, Iwo Jima, Okinawa) unter schweren Verlusten Richtung Japan vor.",
+          "callout": "Auf US-Seite nutzten Marinefunker die komplexe Sprache der **Navajo-Indigenen** (‚Code Talkers‘) – ein Code, der im gesamten Krieg nie geknackt wurde!"
+        },
+        {
+          "id": "wk2-3-s2",
+          "type": "mc",
+          "question": "Unter welchem Codenamen entwickelten die USA während des Zweiten Weltkriegs die erste Atombombe?",
+          "options": [
+            "Apollo-Projekt",
+            "Manhattan-Projekt",
+            "Projekt Mercury",
+            "Operation Paperclip"
+          ],
+          "answer": 1,
+          "explanation": "Unter wissenschaftlicher Leitung von J. Robert Oppenheimer (Los Alamos) erfolgte im Juli 1945 der erste Kernwaffentest (‚Trinity‘)."
+        },
+        {
+          "id": "wk2-3-s3",
+          "type": "order",
+          "question": "Ordne diese Ereignisse des Pazifikkriegs zeitlich:",
+          "items": [
+            "Japanischer Angriff auf Pearl Harbor (Dez. 1941)",
+            "Seeschlacht bei Midway (Juni 1942)",
+            "Schlacht um Iwo Jima (Feb./März 1945)",
+            "Kapitulation Japans an Bord der USS Missouri (Sept. 1945)"
+          ],
+          "explanation": "Nach den Atombombenabwürfen im August 1945 erfolgte die formelle Unterzeichnung am 2. September 1945 in der Bucht von Tokio."
+        },
+        {
+          "id": "wk2-3-s4",
+          "type": "tf",
+          "statement": "Bei Pearl Harbor im Dezember 1941 lagen alle amerikanischen Flugzeugträger im Hafen und wurden komplett zerstört.",
+          "answer": false,
+          "explanation": "Falsch! Zum Glück für die US Navy waren die Flugzeugträger an diesem Morgen auf See – sonst hätte der Pazifikkrieg deutlich länger gedauert."
+        }
+      ]
+    },
+    {
+      "id": "wk-4",
+      "title": "4. D-Day, Kriegsende & Nachkriegsordnung",
+      "subtitle": "Normandie 1944, Jalta, Potsdam, Nürnberg & die Geburt der UNO",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Der D-Day am 6. Juni 1944 eröffnete die lang erwartete Westfront in der Normandie.",
+        "Am 8. Mai 1945 endete der Krieg in Europa; in Nürnberg wurden erstmals Kriegsverbrecher völkerrechtlich verurteilt.",
+        "Aus den Trümmern entstanden 1945 die Vereinten Nationen (UNO) und die Teilung Europas."
+      ],
+      "steps": [
+        {
+          "id": "wk-4-s1",
+          "type": "fact",
+          "eyebrow": "Die große Wende",
+          "title": "Midway, El Alamein und Stalingrad",
+          "body": "Bis 1942 dehnten die Achsenmächte ihren Machtbereich enorm aus. Dann kippte der Krieg: Im Juni 1942 besiegten die USA Japans Flugzeugträgerflotte bei **Midway**. Im Herbst stoppten britische Truppen das Afrikakorps bei **El Alamein**, und im Winter 1942/43 kapitulierte die eingekesselte deutsche 6. Armee in **Stalingrad**.",
+          "callout": "Auf der Konferenz von **Jalta** (Februar 1945) trafen sich die ‚Großen Drei‘ – Roosevelt, Churchill und Stalin – ein letztes Mal gemeinsam, um das Nachkriegseuropa abzustecken."
+        },
+        {
+          "id": "wk-4-s2",
+          "type": "mc",
+          "question": "Was geschah am 6. Juni 1944, dem sogenannten ‚D-Day‘?",
+          "options": [
+            "Die Kapitulation Deutschlands in Berlin-Karlshorst",
+            "Die Landung der westlichen Alliierten in der Normandie",
+            "Der Abwurf der ersten Atombombe auf Hiroshima",
+            "Die Befreiung des Konzentrationslagers Auschwitz"
+          ],
+          "answer": 1,
+          "explanation": "Bei der ‚Operation Overlord‘ landeten über 150.000 alliierte Soldaten an fünf Strandabschnitten in Nordfrankreich – die größte amphibische Landungsoperation der Geschichte."
+        },
+        {
+          "id": "wk-4-s3",
+          "type": "fact",
+          "eyebrow": "1945: Kriegsende & Neuanfang",
+          "title": "Kapitulation und Nürnberger Prozesse",
+          "body": "Am **8. Mai 1945** trat die bedingungslose Kapitulation der Wehrmacht in Kraft; im August 1945 kapitulierte Japan nach den Atombombenabwürfen auf **Hiroshima und Nagasaki**. Mit den **Nürnberger Prozessen** wurde erstmals völkerrechtlich festgelegt, dass auch Staatsoberhäupter persönlich für Kriegsverbrechen und Verbrechen gegen die Menschlichkeit haften.",
+          "callout": "Am 24. Oktober 1945 trat die Charta der Vereinten Nationen (UNO) in Kraft – mit dem Ziel, künftige Generationen vor der ‚Geißel des Krieges‘ zu bewahren."
+        },
+        {
+          "id": "wk-4-s4",
+          "type": "tf",
+          "statement": "Die vier Siegermächte teilten Deutschland und Berlin nach dem Zweiten Weltkrieg in vier Besatzungszonen auf.",
+          "answer": true,
+          "explanation": "Richtig! USA, Großbritannien, Frankreich und die Sowjetunion übernahmen die Kontrolle über die vier Zonen sowie über die gemeinsam verwaltete Stadt Berlin."
+        },
+        {
+          "id": "wk-4-s5",
+          "type": "cloze",
+          "prompt": "Auf der Konferenz von {{Potsdam}} im Sommer 1945 berieten Truman, Churchill/Attlee und Stalin über die Nachkriegsordnung in Europa.",
+          "answer": "Potsdam",
+          "choices": ["Potsdam", "Versailles", "Genf", "München"],
+          "explanation": "Im Schloss Cecilienhof in Potsdam einigten sich die Alliierten auf Prinzipien wie Entnazifizierung, Demilitarisierung und Reparationen."
+        },
+        {
+          "id": "wk-4-s6",
+          "type": "mc",
+          "question": "Welche beiden Städte wurden im August 1945 durch Atombomben zerstört?",
+          "options": [
+            "Tokio und Osaka",
+            "Hiroshima und Nagasaki",
+            "Kyoto und Yokohama",
+            "Seoul und Okinawa"
+          ],
+          "answer": 1,
+          "explanation": "Am 6. August 1945 traf die Bombe ‚Little Boy‘ Hiroshima, drei Tage später ‚Fat Man‘ Nagasaki. Kurz darauf verkündete Kaiser Hirohito die Kapitulation."
+        }
+      ]
+    }
+  ]
+}

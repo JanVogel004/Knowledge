@@ -180,6 +180,67 @@
           "explanation": "In rund 400 km Höhe rast die ISS mit ~28.000 km/h um die Erde und erlebt alle 90 Minuten einen Sonnenaufgang."
         }
       ]
+    },
+    {
+      "id": "ast-4",
+      "title": "4. Monde, Kometen & Sternbilder (Quiz-Profi)",
+      "subtitle": "Halley, Titan, Andromeda & warum es Jahreszeiten gibt",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Jahreszeiten entstehen durch die 23,5Â°-Neigung der Erdachse â€“ NICHT durch den Abstand zur Sonne.",
+        "Der Halleysche Komet kehrt alle ~75â€“76 Jahre in die NÃ¤he der Erde zurÃ¼ck (nÃ¤chstes Mal 2061).",
+        "Unsere nÃ¤chste groÃŸe Nachbargalaxie heiÃŸt Andromeda und ist rund 2,5 Millionen Lichtjahre entfernt."
+      ],
+      "steps": [
+        {
+          "id": "ast-4-s1",
+          "type": "fact",
+          "eyebrow": "HÃ¤ufige IrrtÃ¼mer im All",
+          "title": "Warum es im Sommer warm ist â€“ obwohl die Sonne weiter weg ist!",
+          "body": "Ãœberraschend: Auf der Nordhalbkugel ist die Erde der Sonne im **Januar** am nÃ¤chsten (Perihel) und im **Juli** am fernsten! Sommer und Winter entstehen allein durch die **Neigung der Erdachse um 23,5Â°**: Im Juni neigt sich die Nordhalbkugel der Sonne entgegen, sodass die Strahlen steiler und lÃ¤nger auf den Boden treffen.",
+          "callout": "Der grÃ¶ÃŸte Mond im gesamten Sonnensystem ist **Ganymed** (umkreist Jupiter) â€“ er ist sogar grÃ¶ÃŸer als der Planet Merkur!"
+        },
+        {
+          "id": "ast-4-s2",
+          "type": "mc",
+          "question": "Wodurch entstehen die Jahreszeiten auf der Erde?",
+          "options": [
+            "Weil die Erde der Sonne im Sommer viel nÃ¤her ist als im Winter",
+            "Durch die Neigung der Erdachse um ca. 23,5Â° wÃ¤hrend des Sonnenumlaufs",
+            "Weil die Sonne im Winter schwÃ¤cher brennt",
+            "Durch die Anziehungskraft des Mondes"
+          ],
+          "answer": 1,
+          "explanation": "Darum herrscht auf der SÃ¼dhalbkugel (z. B. Australien) Sommer, wenn bei uns Winter ist."
+        },
+        {
+          "id": "ast-4-s3",
+          "type": "cloze",
+          "prompt": "Unsere nÃ¤chste groÃŸe Nachbar-Spiralgalaxie trÃ¤gt den Namen {{Andromeda}} und wird in ca. 4,5 Milliarden Jahren mit der MilchstraÃŸe verschmelzen.",
+          "answer": "Andromeda",
+          "choices": [
+            "Andromeda",
+            "Orion",
+            "Cassiopeia",
+            "Kleine Magellansche Wolke"
+          ],
+          "explanation": "In einer dunklen Nacht ist die Andromedagalaxie sogar mit bloÃŸem Auge als schwacher Nebelfleck erkennbar."
+        },
+        {
+          "id": "ast-4-s4",
+          "type": "mc",
+          "question": "Welcher berÃ¼hmte Komet kehrt etwa alle 75 bis 76 Jahre ins innere Sonnensystem zurÃ¼ck (zuletzt 1986, wieder 2061)?",
+          "options": [
+            "Hale-Bopp",
+            "Halleyscher Komet",
+            "Shoemaker-Levy 9",
+            "NEOWISE"
+          ],
+          "answer": 1,
+          "explanation": "Benannt nach dem Astronomen Edmond Halley, der 1705 erstmals berechnete, dass frÃ¼here Sichtungen immer derselbe Komet waren."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "wissenschaft-technik"
 }

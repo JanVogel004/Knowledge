@@ -167,6 +167,67 @@
           "explanation": "Richtig! Wechselstrom ließ sich über Transformatoren verlustärmer über große Entfernungen übertragen als Edisons Gleichstrom."
         }
       ]
+    },
+    {
+      "id": "pe-4",
+      "title": "4. Chemische Symbole, Mohs-HÃ¤rte & MaÃŸeinheiten",
+      "subtitle": "Au, Ag, Hg, Diamant vs. Korund & Celsius bis Kelvin",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Viele Elementsymbole stammen aus dem Lateinischen: Au (Gold/Aurum), Ag (Silber/Argentum), Fe (Eisen/Ferrum), Hg (Quecksilber).",
+        "Auf der Mohs-HÃ¤rteskala (1â€“10) hat Talk 1, Quarz 7, Korund (Rubin/Saphir) 9 und Diamant 10.",
+        "Der absolute Nullpunkt liegt bei 0 Kelvin = -273,15 Â°C."
+      ],
+      "steps": [
+        {
+          "id": "pe-4-s1",
+          "type": "fact",
+          "eyebrow": "Trivial-Pursuit-Klassiker Chemie",
+          "title": "Warum Gold â€šAuâ€˜ und Quecksilber â€šHgâ€˜ heiÃŸt",
+          "body": "Im Periodensystem Ã¼berraschen oft lateinische oder griechische KÃ¼rzel: **Au** (*Aurum* = Gold), **Ag** (*Argentum* = Silber), **Fe** (*Ferrum* = Eisen), **Pb** (*Plumbum* = Blei), **Na** (Natrium) und **Hg** (*Hydrargyrum* = â€šflÃ¼ssiges Silberâ€˜ = **Quecksilber** â€“ das einzige bei Raumtemperatur flÃ¼ssige Metall!).",
+          "callout": "Auf der **Mohs-HÃ¤rteskala** fÃ¼r Mineralien liegt direkt unter dem Diamanten (HÃ¤rte 10) auf Stufe 9 der **Korund** â€“ dazu gehÃ¶ren sowohl Rubine als auch Saphire!"
+        },
+        {
+          "id": "pe-4-s2",
+          "type": "mc",
+          "question": "Welches Element verbirgt sich hinter dem chemischen Symbol â€šHgâ€˜?",
+          "options": [
+            "Helium",
+            "Quecksilber",
+            "Gold",
+            "Wasserstoff"
+          ],
+          "answer": 1,
+          "explanation": "Von griechisch â€šhydrargyrosâ€˜ (Wassersilber). Bei -39 Â°C gefriert es, bei Raumtemperatur ist es flÃ¼ssig."
+        },
+        {
+          "id": "pe-4-s3",
+          "type": "mc",
+          "question": "Welches Mineral liegt auf der Mohs-HÃ¤rteskala auf Stufe 9 â€“ direkt unter dem Diamanten (Stufe 10)?",
+          "options": [
+            "Quarz",
+            "Korund (z. B. Rubin & Saphir)",
+            "Topas",
+            "Gips"
+          ],
+          "answer": 1,
+          "explanation": "Ein echter Trivial-Pursuit-Profi-Punkt: Stufe 1 Talk, 7 Quarz, 8 Topas, 9 Korund, 10 Diamant."
+        },
+        {
+          "id": "pe-4-s4",
+          "type": "cloze",
+          "prompt": "Die tiefstmÃ¶gliche Temperatur im Universum â€“ der absolute Nullpunkt (0 Kelvin) â€“ liegt bei rund {{-273,15 Â°C}}.",
+          "answer": "-273,15 Â°C",
+          "choices": [
+            "-273,15 Â°C",
+            "-100 Â°C",
+            "-459 Â°C",
+            "-180 Â°C"
+          ],
+          "explanation": "(-459,67 ist derselbe absolute Nullpunkt â€“ allerdings in Grad Fahrenheit!)"
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "wissenschaft-technik"
 }

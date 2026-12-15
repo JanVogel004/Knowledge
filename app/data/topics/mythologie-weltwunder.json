@@ -1,0 +1,178 @@
+{
+  "slug": "mythologie-weltwunder",
+  "title": "Mythologie, Religion & Weltwunder",
+  "subtitle": "Griechische & nordische Götter, 7 Weltwunder & Weltreligionen",
+  "category": "kultur-denken",
+  "tpCategory": "kunst-literatur",
+  "accent": "#ca8a04",
+  "image": "./assets/topics/mythologie-weltwunder.svg",
+  "intro": "Wer schmiedete Thors Hammer, welches antike Weltwunder steht als einziges noch heute, und worin unterscheiden sich die großen Weltreligionen? Absolute Pflicht-Themen für Trivial Pursuit!",
+  "lessons": [
+    {
+      "id": "mw-1",
+      "title": "1. Griechische, römische & nordische Götter",
+      "subtitle": "Olymp, Walhalla und warum unsere Wochentage nach Göttern heißen",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Griechische und römische Götter entsprechen sich oft direkt (Zeus/Jupiter, Athene/Minerva, Poseidon/Neptun).",
+        "Unsere Wochentage Donnerstag (Donar/Thor) und Freitag (Freya/Frigg) stammen aus der germanisch-nordischen Mythologie.",
+        "Homers ‚Ilias‘ erzählt vom Trojanischen Krieg, die ‚Odyssee‘ von der zehnjährigen Irrfahrt des Odysseus."
+      ],
+      "steps": [
+        {
+          "id": "mw-1-s1",
+          "type": "fact",
+          "eyebrow": "Götterwelten im Vergleich",
+          "title": "Olymp vs. Asgard",
+          "body": "In der griechischen Mythologie herrschten die zwölf Götter auf dem Berg **Olymp** – angeführt von Blitzeschleuderer **Zeus**, Weisheitsgöttin **Athene** und Meeresgott **Poseidon**. Die Römer übernahmen viele Mythen unter lateinischen Namen (Jupiter, Minerva, Neptun). Im Norden dagegen regierte der einäugige **Odin** über **Asgard**, während **Thor** mit seinem Hammer **Mjölnir** Donner erzeugte.",
+          "callout": "Auf dem Marsch in den Weltraum leben die alten Götter weiter: Fast alle Planeten unseres Sonnensystems tragen römische Götternamen (Merkur, Venus, Mars, Jupiter, Saturn, Neptun)!"
+        },
+        {
+          "id": "mw-1-s2",
+          "type": "mc",
+          "question": "Wie heißt der römische Name der griechischen Liebesgöttin Aphrodite?",
+          "options": [
+            "Juno",
+            "Venus",
+            "Diana",
+            "Minerva"
+          ],
+          "answer": 1,
+          "explanation": "Aphrodite = Venus, Hera = Juno, Artemis = Diana, Athene = Minerva."
+        },
+        {
+          "id": "mw-1-s3",
+          "type": "cloze",
+          "prompt": "Der berühmte Kriegshammer des nordischen Donnergottes Thor heißt {{Mjölnir}}.",
+          "answer": "Mjölnir",
+          "choices": ["Mjölnir", "Excalibur", "Gungnir", "Dreizack"],
+          "explanation": "Geschmiedet wurde Mjölnir von den Zwergen Brokk und Sindri; Gungnir war Odins Speer."
+        },
+        {
+          "id": "mw-1-s4",
+          "type": "tf",
+          "statement": "Der deutsche Wochentag ‚Donnerstag‘ ist nach dem germanischen Donnergott Donar (nordisch: Thor) benannt.",
+          "answer": true,
+          "explanation": "Richtig! Genauso wie englisch ‚Thursday‘ (Thor’s Day) und ‚Wednesday‘ (Woden’s/Odin’s Day)."
+        },
+        {
+          "id": "mw-1-s5",
+          "type": "mc",
+          "question": "Welche einzige verwundbare Stelle hatte der griechische Held Achilles im Trojanischen Krieg?",
+          "options": [
+            "Sein linkes Auge",
+            "Seine Ferse",
+            "Sein Herz",
+            "Sein rechtes Handgelenk"
+          ],
+          "answer": 1,
+          "explanation": "Seine Mutter Thetis tauchte ihn als Baby in den Fluss Styx, um ihn unverwundbar zu machen – hielt ihn dabei aber an der Ferse fest (‚Achillesferse‘)."
+        }
+      ]
+    },
+    {
+      "id": "mw-2",
+      "title": "2. Die 7 Weltwunder der Antike & Moderne",
+      "subtitle": "Cheops-Pyramide, Koloss von Rhodos, Petra & Taj Mahal",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Nur ein einziges der 7 antiken Weltwunder steht heute noch: die Pyramiden von Gizeh.",
+        "Zu den antiken Wundern zählten u. a. der Koloss von Rhodos, der Leuchtturm von Alexandria und die Hängenden Gärten.",
+        "2007 wurden die ‚Neuen 7 Weltwunder‘ gewählt (u. a. Chinesische Mauer, Petra, Machu Picchu, Kolosseum, Taj Mahal)."
+      ],
+      "steps": [
+        {
+          "id": "mw-2-s1",
+          "type": "fact",
+          "eyebrow": "Monumente der Menschheit",
+          "title": "Sieben Wunder – und nur eines überlebte",
+          "body": "Antike Reiseschriftsteller stellten vor über 2.000 Jahren eine Liste von **sieben Weltwundern** rund ums östliche Mittelmeer auf: die **Pyramiden von Gizeh**, die **Hängenden Gärten von Babylon**, die **Zeusstatue von Olympia**, der **Artemistempel in Ephesos**, das **Mausoleum von Halikarnassos**, der **Koloss von Rhodos** und der **Leuchtturm von Alexandria**. Erdbeben und Brände zerstörten sechs davon.",
+          "callout": "Das Wort ‚Mausoleum‘ für ein monumentales Grabmal stammt direkt vom persischen Statthalter Maussolos und seinem Weltwunder-Grab in Halikarnassos!"
+        },
+        {
+          "id": "mw-2-s2",
+          "type": "mc",
+          "question": "Welches der sieben Weltwunder der Antike ist als einziges bis heute erhalten?",
+          "options": [
+            "Der Koloss von Rhodos",
+            "Die Große Pyramide von Gizeh (Cheops-Pyramide)",
+            "Die Hängenden Gärten von Babylon",
+            "Der Leuchtturm von Alexandria"
+          ],
+          "answer": 1,
+          "explanation": "Sie ist nicht nur das einzige noch stehende, sondern mit rund 4.500 Jahren sogar das mit Abstand älteste der sieben Weltwunder!"
+        },
+        {
+          "id": "mw-2-s3",
+          "type": "cloze",
+          "prompt": "Das berühmte weiße Marmor-Mausoleum {{Taj Mahal}} in Indien ließ Großmogul Shah Jahan im 17. Jahrhundert für seine verstorbene Frau erbauen.",
+          "answer": "Taj Mahal",
+          "choices": ["Taj Mahal", "Angkor Wat", "Alhambra", "Hagia Sophia"],
+          "explanation": "Es steht in der Stadt Agra und gehört zu den ‚Neuen 7 Weltwundern‘."
+        },
+        {
+          "id": "mw-2-s4",
+          "type": "mc",
+          "question": "In welchem Land liegt die berühmte in roten Felsen gehauene antike Stadt ‚Petra‘?",
+          "options": [
+            "Ägypten",
+            "Jordanien",
+            "Marokko",
+            "Oman"
+          ],
+          "answer": 1,
+          "explanation": "Petra war die Hauptstadt des Handelsvolks der Nabatäer und zählt zu den Neuen 7 Weltwundern."
+        }
+      ]
+    },
+    {
+      "id": "mw-3",
+      "title": "3. Die großen Weltreligionen im Überblick",
+      "subtitle": "Christentum, Islam, Hinduismus, Buddhismus & Judentum",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Judentum, Christentum und Islam sind abrahamitische, monotheistische Religionen mit gemeinsamen Wurzeln.",
+        "Der Hinduismus zählt zu den ältesten lebendigen Religionen (Veden, Karma, Wiedergeburt).",
+        "Der Buddhismus geht auf Siddhartha Gautama (Buddha) vor rund 2.500 Jahren in Nordindien/Nepal zurück."
+      ],
+      "steps": [
+        {
+          "id": "mw-3-s1",
+          "type": "fact",
+          "eyebrow": "Kultur & Glauben",
+          "title": "Fünf große Traditionen der Menschheit",
+          "body": "Das **Christentum** (~2,4 Mrd.) und der **Islam** (~1,9 Mrd.) sind weltweit die größten Religionen, gefolgt vom **Hinduismus** (~1,2 Mrd.) und **Buddhismus** (~500 Mio.). Das **Judentum** zählt rund 15 Millionen Gläubige, prägte aber als älteste monotheistische Tradition (Tora) sowohl Christentum als auch Islam maßgeblich.",
+          "callout": "Die Stadt **Jerusalem** ist für alle drei abrahamitischen Religionen heilig – mit Klagemauer, Grabeskirche und Felsendom/Al-Aqsa-Moschee auf engstem Raum."
+        },
+        {
+          "id": "mw-3-s2",
+          "type": "mc",
+          "question": "Wie hieß der historische Gründer des Buddhismus mit bürgerlichem Namen?",
+          "options": [
+            "Konfuzius",
+            "Siddhartha Gautama",
+            "Mahatma Gandhi",
+            "Zarathustra"
+          ],
+          "answer": 1,
+          "explanation": "‚Buddha‘ ist kein Eigenname, sondern ein Ehrentitel und bedeutet ‚der Erwachte‘."
+        },
+        {
+          "id": "mw-3-s3",
+          "type": "cloze",
+          "prompt": "Die heilige Schrift des Islam, die nach islamischem Glauben dem Propheten Mohammed offenbart wurde, heißt {{Koran}}.",
+          "answer": "Koran",
+          "choices": ["Koran", "Tora", "Veden", "Talmud"],
+          "explanation": "Der Koran umfasst 114 Suren (Kapitel)."
+        },
+        {
+          "id": "mw-3-s4",
+          "type": "tf",
+          "statement": "Die fünf Säulen des Islam umfassen Glaubensbekenntnis, Gebet, Almosen (Zakat), Fasten im Ramadan und die Pilgerfahrt nach Mekka (Haddsch).",
+          "answer": true,
+          "explanation": "Richtig! Die Pilgerfahrt nach Mekka gilt für Muslime als Pflicht, sofern Gesundheit und Mittel es erlauben."
+        }
+      ]
+    }
+  ]
+}

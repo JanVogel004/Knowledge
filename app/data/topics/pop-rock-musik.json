@@ -1,0 +1,172 @@
+{
+  "slug": "pop-rock-musik",
+  "title": "Pop, Rock & Musikgeschichte",
+  "subtitle": "Beatles, Elvis, Queen, Michael Jackson, Hip-Hop & legendäre Festivals",
+  "category": "unterhaltung",
+  "tpCategory": "unterhaltung",
+  "accent": "#db2777",
+  "image": "./assets/topics/pop-rock-musik.svg",
+  "intro": "Von Rock ’n’ Roll in Memphis über die ‚British Invasion‘, Woodstock 1969 und Michael Jacksons ‚Thriller‘ bis zu Hip-Hop und Eurovision – das perfekte Training für Trivial Pursuit ‚Unterhaltung‘.",
+  "lessons": [
+    {
+      "id": "pm-1",
+      "title": "1. Rock ’n’ Roll, Beatles & die 1960er",
+      "subtitle": "Elvis Presley, die Fab Four, Rolling Stones & Woodstock 1969",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Rock ’n’ Roll entstand in den 1950ern aus Rhythm & Blues, Gospel und Country (Chuck Berry, Little Richard, Elvis).",
+        "Die Beatles aus Liverpool sind die kommerziell erfolgreichste Band der Musikgeschichte.",
+        "Das Woodstock-Festival im August 1969 wurde zum Symbol der Hippie- und Gegenkultur."
+      ],
+      "steps": [
+        {
+          "id": "pm-1-s1",
+          "type": "fact",
+          "eyebrow": "Liverpool bis Woodstock",
+          "title": "Wie vier Jungs aus Liverpool die Popmusik erfanden",
+          "body": "John Lennon, Paul McCartney, George Harrison und Ringo Starr – die **Beatles** – veränderten zwischen 1962 und 1970 nicht nur Frisuren, sondern die gesamte Musikproduktion (z. B. *Sgt. Pepper’s* und *Abbey Road*). Im August **1969** feierten rund 400.000 Menschen auf einer Farm im US-Bundesstaat New York das legendäre **Woodstock-Festival** mit Jimi Hendrix, Janis Joplin und Santana.",
+          "callout": "Auf dem berühmten Zebrastreifen-Cover von ‚Abbey Road‘ (1969) läuft Paul McCartney barfuß – was eine bizarre Verschwörungstheorie (‚Paul is dead‘) auslöste!"
+        },
+        {
+          "id": "pm-1-s2",
+          "type": "mc",
+          "question": "Aus welcher englischen Hafenstadt stammten die Beatles?",
+          "options": [
+            "Manchester",
+            "Liverpool",
+            "Birmingham",
+            "Bristol"
+          ],
+          "answer": 1,
+          "explanation": "Dort spielten sie unzählige Konzerte im legendären ‚Cavern Club‘, bevor sie weltweit die ‚Beatlemania‘ auslösten."
+        },
+        {
+          "id": "pm-1-s3",
+          "type": "cloze",
+          "prompt": "Das berühmte Musikfestival von 1969 unter dem Motto ‚3 Days of Peace & Music‘ hieß {{Woodstock}}.",
+          "answer": "Woodstock",
+          "choices": ["Woodstock", "Live Aid", "Glastonbury", "Coachella"],
+          "explanation": "Eigentlich fand es gar nicht direkt im Ort Woodstock, sondern im rund 65 km entfernten Bethel (New York) statt."
+        },
+        {
+          "id": "pm-1-s4",
+          "type": "tf",
+          "statement": "Elvis Presley lebte auf seinem berühmten Anwesen ‚Graceland‘ in Memphis, Tennessee.",
+          "answer": true,
+          "explanation": "Richtig! Graceland ist bis heute nach dem Weißen Haus eines der meistbesuchten Wohnhäuser der USA."
+        }
+      ]
+    },
+    {
+      "id": "pm-2",
+      "title": "2. Queen, Disco, 80er & Michael Jackson",
+      "subtitle": "Live Aid 1985, MTV, Thriller und ABBA",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Michael Jacksons ‚Thriller‘ (1982) ist bis heute das meistverkaufte Studioalbum aller Zeiten.",
+        "Queen mit Freddie Mercury lieferte 1985 bei ‚Live Aid‘ im Wembley-Stadion einen der berühmtesten Live-Auftritte.",
+        "ABBA gewann 1974 mit ‚Waterloo‘ den Eurovision Song Contest für Schweden."
+      ],
+      "steps": [
+        {
+          "id": "pm-2-s1",
+          "type": "fact",
+          "eyebrow": "Die 70er & 80er",
+          "title": "MTV, Stadionrock und Rekordalben",
+          "body": "Mit dem Start des Musiksenders **MTV** am 1. August 1981 (allererstes Video: *‚Video Killed the Radio Star‘* von The Buggles) wurden Musikvideos zur Kunstform. **Michael Jackson** setzte mit *Thriller* und dem Moonwalk globale Maßstäbe, während **Queen** (Frontmann **Freddie Mercury**) mit *Bohemian Rhapsody* Oper und Rock verschmolz.",
+          "callout": "1985 schalteten geschätzt 1,5 Milliarden Menschen weltweit das Benefizkonzert ‚Live Aid‘ (London & Philadelphia) für die Hungerhilfe in Äthiopien ein."
+        },
+        {
+          "id": "pm-2-s2",
+          "type": "mc",
+          "question": "Welches Studioalbum von Michael Jackson (1982) gilt als das meistverkaufte Album der Musikgeschichte?",
+          "options": [
+            "Bad",
+            "Thriller",
+            "Dangerous",
+            "Off the Wall"
+          ],
+          "answer": 1,
+          "explanation": "Produziert von Quincy Jones enthielt ‚Thriller‘ Welthits wie ‚Billie Jean‘, ‚Beat It‘ und den Titelsong."
+        },
+        {
+          "id": "pm-2-s3",
+          "type": "mc",
+          "question": "Mit welchem Song gewann die schwedische Popgruppe ABBA 1974 den Eurovision Song Contest?",
+          "options": [
+            "Dancing Queen",
+            "Mamma Mia",
+            "Waterloo",
+            "The Winner Takes It All"
+          ],
+          "answer": 2,
+          "explanation": "Der Sieg 1974 in Brighton startete eine der größten Popkarrieren Europas."
+        },
+        {
+          "id": "pm-2-s4",
+          "type": "cloze",
+          "prompt": "Der charismatische Sänger der britischen Rockband Queen hieß mit Künstlernamen {{Freddie Mercury}}.",
+          "answer": "Freddie Mercury",
+          "choices": ["Freddie Mercury", "David Bowie", "Mick Jagger", "Elton John"],
+          "explanation": "Geboren wurde er 1946 als Farrokh Bulsara auf der Insel Sansibar."
+        },
+        {
+          "id": "pm-2-s5",
+          "type": "tf",
+          "statement": "Das allererste Musikvideo, das 1981 beim Sendestart von MTV lief, war ‚Video Killed the Radio Star‘ von The Buggles.",
+          "answer": true,
+          "explanation": "Richtig! Ein genialer Trivial-Pursuit-Fakt."
+        }
+      ]
+    },
+    {
+      "id": "pm-3",
+      "title": "3. Hip-Hop, Grunge & Streaming-Zeitalter",
+      "subtitle": "Von der Bronx 1973 über Nirvana bis Spotify & Taylor Swift",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Hip-Hop entstand am 11. August 1973 auf einer Blockparty von DJ Kool Herc in der New Yorker Bronx.",
+        "In den 1990ern veränderte Nirvana (‚Nevermind‘) aus Seattle mit Grunge die Rockmusik.",
+        "MP3, iPod und Streaming-Dienste verschoben Musik von Schallplatte & CD ins Digitale."
+      ],
+      "steps": [
+        {
+          "id": "pm-3-s1",
+          "type": "fact",
+          "eyebrow": "Vom Breakbeat zum Stream",
+          "title": "Wie eine Party in der Bronx eine Weltkultur startete",
+          "body": "Am **11. August 1973** verlängerte **DJ Kool Herc** auf einer Geburtstagsparty in der **Bronx (New York)** mit zwei Plattenspielern die rhythmischen Instrumentalstellen (Breakbeats) von Funk-Platten – die Geburtsstunde von **Hip-Hop** (mit Rap, DJing, Breakdance und Graffiti). Knapp 20 Jahre später brachte **Nirvana** mit *Smells Like Teen Spirit* den **Grunge** aus Seattle an die Chartspitze.",
+          "callout": "Das Datenformat **MP3**, das Musikdateien stark verkleinerte, wurde ab Ende der 1980er in Deutschland am Fraunhofer-Institut in Erlangen mitentwickelt!"
+        },
+        {
+          "id": "pm-3-s2",
+          "type": "mc",
+          "question": "In welchem New Yorker Stadtteil entstand in den 1970er-Jahren die Hip-Hop-Kultur?",
+          "options": [
+            "Manhattan",
+            "The Bronx",
+            "Staten Island",
+            "Long Island"
+          ],
+          "answer": 1,
+          "explanation": "In der South Bronx legten Pioniere wie DJ Kool Herc, Grandmaster Flash und Afrika Bambaataa den Grundstein."
+        },
+        {
+          "id": "pm-3-s3",
+          "type": "cloze",
+          "prompt": "Das 1991 erschienene Durchbruchsalbum von Nirvana mit dem schwimmenden Baby auf dem Cover heißt {{Nevermind}}.",
+          "answer": "Nevermind",
+          "choices": ["Nevermind", "Ten", "OK Computer", "Appetite for Destruction"],
+          "explanation": "‚Nevermind‘ verdrängte Anfang 1992 sogar Michael Jackson von Platz 1 der US-Charts."
+        },
+        {
+          "id": "pm-3-s4",
+          "type": "tf",
+          "statement": "Der schwedische Musik-Streamingdienst Spotify wurde 2006 von Daniel Ek und Martin Lorentzon gegründet.",
+          "answer": true,
+          "explanation": "Richtig! Heute machen Streaming-Dienste den mit Abstand größten Teil der weltweiten Musikumsätze aus."
+        }
+      ]
+    }
+  ]
+}

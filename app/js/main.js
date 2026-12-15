@@ -1,4 +1,10 @@
-import { loadCatalog, loadAllTopics, filterTopics, collectQuestions } from './catalog.js';
+import {
+  loadCatalog,
+  loadAllTopics,
+  filterTopics,
+  collectQuestions,
+  buildTrivialPursuitMatch,
+} from './catalog.js';
 import {
   isQuestionStep,
   prepareOrderOptions,
@@ -323,14 +329,14 @@ function startLesson(topicSlug, lessonId) {
   renderPlayerStep();
 }
 
-function startQuizSession({ title, topicSlug = null, questions = [] }) {
+function startQuizSession({ title, topicSlug = null, questions = [], isTpMatch = false }) {
   if (!questions.length) {
     showToast('Für diese Auswahl sind aktuell keine Fragen vorhanden.', true);
     return;
   }
 
   appState.player = {
-    mode: 'quiz',
+    mode: isTpMatch ? 'tp-match' : 'quiz',
     title,
     topic: topicSlug ? appState.topicsBySlug[topicSlug] : null,
     lesson: null,
@@ -340,6 +346,7 @@ function startQuizSession({ title, topicSlug = null, questions = [] }) {
     totalQuestions: questions.length,
     answered: false,
     stepState: null,
+    tpResults: [],
   };
 
   $('#player-summary').classList.add('hidden');
@@ -422,7 +429,10 @@ function renderPlayerStep() {
     return;
   }
 
-  const contextTag = step._topicTitle ? ` · ${escapeHtml(step._topicTitle)}` : '';
+  const tpBadge = step._tpMeta
+    ? ` · ${escapeHtml(step._tpMeta.icon)} ${escapeHtml(step._tpMeta.label)}`
+    : '';
+  const contextTag = tpBadge || (step._topicTitle ? ` · ${escapeHtml(step._topicTitle)}` : '');
 
   if (step.type === 'mc') {
     const optsHtml = p.stepState.options
@@ -530,6 +540,9 @@ function finalizeQuestionStep(step, result) {
   const p = appState.player;
   p.answered = true;
   if (result.correct) p.correctCount += 1;
+  if (p.mode === 'tp-match' && step._tpMeta) {
+    p.tpResults.push({ meta: step._tpMeta, correct: result.correct });
+  }
 
   store.recordStepAnswer({
     stepId: step.id,
@@ -721,9 +734,29 @@ function renderPlayerSummary() {
       `
       : '';
 
+  const tpSummaryHtml =
+    p.mode === 'tp-match' && p.tpResults?.length
+      ? `
+        <div class="summary-takeaways">
+          <h3>Deine gewonnenen Wissensecken</h3>
+          <div class="tp-wedge-row">
+            ${p.tpResults
+              .map(
+                (r) => `
+              <span class="tp-wedge-pill ${r.correct ? 'won' : 'lost'}" style="--tp-color: ${escapeHtml(r.meta.color)};">
+                ${escapeHtml(r.meta.icon)} ${escapeHtml(r.meta.label)} ${r.correct ? '✓' : '✕'}
+              </span>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+      `
+      : '';
+
   summary.innerHTML = `
     <div style="font-size: 2.4rem;">${accuracy >= 70 ? '🎉' : '💪'}</div>
-    <h2 style="margin:0;">${p.mode === 'lesson' ? 'Lektion abgeschlossen!' : 'Quiz beendet!'}</h2>
+    <h2 style="margin:0;">${p.mode === 'lesson' ? 'Lektion abgeschlossen!' : p.mode === 'tp-match' ? 'Trivial-Pursuit-Match beendet!' : 'Quiz beendet!'}</h2>
     <p class="muted" style="margin:0;">${escapeHtml(p.title)}</p>
     <div class="summary-metrics">
       <div class="mini-stat">
@@ -739,13 +772,19 @@ function renderPlayerSummary() {
         <strong>🔥 ${statsAfter.streak} · +${p.mode === 'lesson' ? bonusXp : 0} XP</strong>
       </div>
     </div>
+    ${tpSummaryHtml}
     ${takeawaysHtml}
     <div class="summary-actions">
+      ${p.mode === 'tp-match' ? `<button id="sum-tp-again" class="btn btn-primary btn-lg">🎲 Neues Match starten</button>` : ''}
       ${nextLesson ? `<button id="sum-next-lesson" class="btn btn-primary btn-lg">Nächste Lektion: ${escapeHtml(nextLesson.title)} →</button>` : ''}
       ${p.topic ? `<button id="sum-back-topic" class="btn btn-secondary">Zur Themen-Übersicht</button>` : ''}
       <button id="sum-back-discover" class="btn btn-ghost">Alle Themen</button>
     </div>
   `;
+
+  if (p.mode === 'tp-match') {
+    $('#sum-tp-again').addEventListener('click', startTrivialPursuitMatch);
+  }
 
   if (nextLesson) {
     $('#sum-next-lesson').addEventListener('click', () => startLesson(p.topic.slug, nextLesson.id));
@@ -756,6 +795,61 @@ function renderPlayerSummary() {
   $('#sum-back-discover').addEventListener('click', () => {
     renderDiscover();
     switchView('discover');
+  });
+}
+
+function startTrivialPursuitMatch() {
+  const questions = buildTrivialPursuitMatch(appState.topics, appState.catalog?.tpCategories || []);
+  startQuizSession({
+    title: 'Trivial Pursuit — 6 Wissensecken + Masterfrage',
+    questions,
+    isTpMatch: true,
+  });
+}
+
+function renderTrivialPursuitView() {
+  refreshHeaderMetrics();
+  const tpCats = appState.catalog?.tpCategories || [];
+  const grid = $('#tp-categories-grid');
+
+  grid.innerHTML = tpCats
+    .map((cat) => {
+      const allQ = collectQuestions(appState.topics, { tpCategory: cat.id, limit: 0 });
+      const solved = allQ.filter((q) => store.state.answeredSteps[q.id]?.correct).length;
+      const pct = allQ.length > 0 ? Math.round((solved / allQ.length) * 100) : 0;
+      const relatedTopics = appState.topics
+        .filter((t) => t.tpCategory === cat.id)
+        .map((t) => t.title)
+        .slice(0, 4)
+        .join(' · ');
+
+      return `
+        <div class="tp-card" style="--tp-color: ${escapeHtml(cat.color)}; --topic-accent: ${escapeHtml(cat.color)};">
+          <div class="tp-card-head">
+            <h3>${escapeHtml(cat.icon)} ${escapeHtml(cat.label)}</h3>
+            <span class="muted small">${solved} / ${allQ.length} gelöst</span>
+          </div>
+          <p class="muted small" style="margin:0; flex:1;">${escapeHtml(relatedTopics)}</p>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: ${pct}%"></div>
+          </div>
+          <button class="btn btn-secondary btn-sm tp-train-btn" data-tp-cat="${escapeHtml(cat.id)}">
+            ${escapeHtml(cat.icon)} 10 Fragen trainieren →
+          </button>
+        </div>
+      `;
+    })
+    .join('');
+
+  grid.querySelectorAll('.tp-train-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = tpCats.find((c) => c.id === btn.dataset.tpCat);
+      if (!cat) return;
+      startQuizSession({
+        title: `Trivial Pursuit: ${cat.icon} ${cat.label}`,
+        questions: collectQuestions(appState.topics, { tpCategory: cat.id, limit: 10 }),
+      });
+    });
   });
 }
 
@@ -795,6 +889,7 @@ function bindEvents() {
     pill.addEventListener('click', () => {
       const view = pill.dataset.view;
       if (view === 'discover') renderDiscover();
+      if (view === 'tp') renderTrivialPursuitView();
       if (view === 'stats') renderStatsView();
       switchView(view);
     });
@@ -820,6 +915,20 @@ function bindEvents() {
     startQuizSession({
       title: 'Täglicher Wissens-Mix',
       questions: collectQuestions(appState.topics, { limit: 8 }),
+    });
+  });
+
+  $('#btn-hero-tp').addEventListener('click', () => {
+    renderTrivialPursuitView();
+    switchView('tp');
+  });
+
+  $('#btn-tp-match').addEventListener('click', startTrivialPursuitMatch);
+
+  $('#btn-tp-endless').addEventListener('click', () => {
+    startQuizSession({
+      title: 'Trivial Pursuit — Großes 18-Fragen-Turnier',
+      questions: collectQuestions(appState.topics, { limit: 18 }),
     });
   });
 

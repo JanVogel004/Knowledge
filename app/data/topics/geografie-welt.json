@@ -180,6 +180,80 @@
           "explanation": "Richtig! Afrika zählt 54 anerkannte Staaten, Europa rund 44–47."
         }
       ]
+    },
+    {
+      "id": "geo-4",
+      "title": "4. Trivial-Pursuit-Erdkunde: Enklaven, Meerengen & Meere",
+      "subtitle": "Lesotho, Sargassosee, Bosporus, Gibraltar & Flaggen-Besonderheiten",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Lesotho (in SÃ¼dafrika), San Marino und Vatikanstadt (in Italien) sind komplette Enklaven-Staaten.",
+        "Die Sargassosee im Atlantik ist das einzige Meer ohne jede KÃ¼ste (nur von MeeresstrÃ¶mungen begrenzt).",
+        "Nepal hat als einziger Staat der Welt eine nicht-rechteckige Nationalflagge (zwei Dreiecke)."
+      ],
+      "steps": [
+        {
+          "id": "geo-4-s1",
+          "type": "fact",
+          "eyebrow": "Blaue Wissensecke: Profi-Wissen",
+          "title": "LÃ¤nder im Land & Meere ohne Strand",
+          "body": "Bei Trivial Pursuit lieben die Autoren geografische Ausnahmen: **Lesotho** liegt vollstÃ¤ndig umschlossen innerhalb SÃ¼dafrikas. Die **Sargassosee** im Nordatlantik ist das einzige Meer der Erde ohne eine einzige LandkÃ¼ste. Und wer nach Flaggen gefragt wird: **Nepal** hat die einzige nicht-viereckige Staatsflagge, wÃ¤hrend die **Schweiz** und der **Vatikan** die einzigen exakt quadratischen Nationalflaggen fÃ¼hren!",
+          "callout": "Welche beiden Kontinente trennt die StraÃŸe von Gibraltar? Europa (Spanien) und Afrika (Marokko) â€“ an der engsten Stelle nur ~14 Kilometer!"
+        },
+        {
+          "id": "geo-4-s2",
+          "type": "mc",
+          "question": "Welcher afrikanische Staat ist vollstÃ¤ndig vom Staatsgebiet SÃ¼dafrikas umschlossen (Enklave)?",
+          "options": [
+            "Namibia",
+            "Lesotho",
+            "Botswana",
+            "Eswatini"
+          ],
+          "answer": 1,
+          "explanation": "Eswatini (frÃ¼her Swasiland) grenzt auch noch an Mosambik â€“ nur Lesotho ist eine reine Enklave innerhalb SÃ¼dafrikas."
+        },
+        {
+          "id": "geo-4-s3",
+          "type": "mc",
+          "question": "Welches ist das einzige Meer der Erde, das keinerlei LandkÃ¼ste besitzt, sondern nur von MeeresstrÃ¶mungen begrenzt wird?",
+          "options": [
+            "Das Rote Meer",
+            "Die Sargassosee",
+            "Das Schwarze Meer",
+            "Die Tasmansee"
+          ],
+          "answer": 1,
+          "explanation": "Sie liegt im Nordatlantik nahe der Bermudas und ist berÃ¼hmt fÃ¼r schwimmende Braunalgen (Sargassum) und als Laichgebiet der Aale."
+        },
+        {
+          "id": "geo-4-s4",
+          "type": "cloze",
+          "prompt": "Die schmale Meerenge {{Bosporus}} trennt den europÃ¤ischen und den asiatischen Teil der Metropole Istanbul.",
+          "answer": "Bosporus",
+          "choices": [
+            "Bosporus",
+            "StraÃŸe von Hormus",
+            "StraÃŸe von Malakka",
+            "BeringstraÃŸe"
+          ],
+          "explanation": "Der Bosporus verbindet das Schwarze Meer mit dem Marmarameer."
+        },
+        {
+          "id": "geo-4-s5",
+          "type": "mc",
+          "question": "Welches Land besitzt als einziges der Welt eine Nationalflagge, die NICHT rechteckig oder quadratisch ist?",
+          "options": [
+            "Bhutan",
+            "Nepal",
+            "Schweiz",
+            "Sri Lanka"
+          ],
+          "answer": 1,
+          "explanation": "Die Flagge Nepals besteht aus zwei Ã¼bereinanderliegenden roten Dreiecken mit blauem Rand."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "erdkunde"
 }

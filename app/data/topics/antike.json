@@ -281,6 +281,67 @@
           "explanation": "476 n. Chr. setzte der germanische Heerführer Odoaker den letzten weströmischen Kaiser Romulus Augustulus ab."
         }
       ]
+    },
+    {
+      "id": "ant-5",
+      "title": "5. Altes Ã„gypten & Mesopotamien",
+      "subtitle": "Pharaonen, Keilschrift, Stein von Rosette & Kleopatra",
+      "durationMinutes": 5,
+      "takeaways": [
+        "In Mesopotamien (Zweistromland) entstanden um 3200 v. Chr. die Keilschrift und spÃ¤ter der Kodex Hammurapi.",
+        "Der Stein von Rosette (1799 entdeckt) ermÃ¶glichte Jean-FranÃ§ois Champollion 1822 die Entzifferung der Hieroglyphen.",
+        "Kleopatra VII. lebte zeitlich nÃ¤her an der Mondlandung 1969 als am Bau der Cheops-Pyramide!"
+      ],
+      "steps": [
+        {
+          "id": "ant-5-s1",
+          "type": "fact",
+          "eyebrow": "Vor Griechenland & Rom",
+          "title": "Wie alt das Alte Ã„gypten wirklich war",
+          "body": "Zwischen dem Bau der **Cheops-Pyramide** (~2580 v. Chr.) und **Kleopatra VII.** (starb 30 v. Chr.) liegen rund **2.550 Jahre** â€“ mehr als zwischen Kleopatra und unserer Gegenwart! Noch Ã¤lter waren die Stadtstaaten **Mesopotamiens** zwischen Euphrat und Tigris, wo Sumerer das Rad, das 60er-Zeitsystem (60 Minuten/Sekunden) und die **Keilschrift** entwickelten.",
+          "callout": "Auf dem dreisprachigen **Stein von Rosette** stand derselbe Erlass in Hieroglyphen, Demotisch und Altgriechisch â€“ der SchlÃ¼ssel zur Entzifferung durch Champollion (1822)."
+        },
+        {
+          "id": "ant-5-s2",
+          "type": "mc",
+          "question": "Welcher berÃ¼hmte Fund ermÃ¶glichte 1822 die Entzifferung der Ã¤gyptischen Hieroglyphen?",
+          "options": [
+            "Die Himmelsscheibe von Nebra",
+            "Der Stein von Rosette",
+            "Die Schriftrollen vom Toten Meer",
+            "Der Kodex Hammurapi"
+          ],
+          "answer": 1,
+          "explanation": "Soldaten Napoleons fanden die Basaltstele 1799 bei Rosette (Raschid) im Nildelta; heute steht sie im British Museum."
+        },
+        {
+          "id": "ant-5-s3",
+          "type": "cloze",
+          "prompt": "Das antike â€šZweistromlandâ€˜ Mesopotamien lag zwischen den beiden FlÃ¼ssen {{Euphrat und Tigris}}.",
+          "answer": "Euphrat und Tigris",
+          "choices": [
+            "Euphrat und Tigris",
+            "Nil und Jordan",
+            "Indus und Ganges",
+            "Donau und Rhein"
+          ],
+          "explanation": "Das Gebiet entspricht im Wesentlichen dem heutigen Irak sowie Teilen Syriens und der TÃ¼rkei."
+        },
+        {
+          "id": "ant-5-s4",
+          "type": "mc",
+          "question": "Welcher britische ArchÃ¤ologe entdeckte 1922 im Tal der KÃ¶nige das nahezu unversehrte Grab des Pharaos Tutanchamun?",
+          "options": [
+            "Heinrich Schliemann",
+            "Howard Carter",
+            "Hiram Bingham",
+            "Arthur Evans"
+          ],
+          "answer": 1,
+          "explanation": "Heinrich Schliemann grub Troja aus, Hiram Bingham machte Machu Picchu bekannt â€“ und Howard Carter fand Tutanchamuns Goldmaske."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "geschichte"
 }

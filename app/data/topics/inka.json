@@ -297,6 +297,61 @@
           "explanation": "Mit der Hinrichtung des letzten Herrschers Túpac Amaru endete 1572 die Inka-Dynastie."
         }
       ]
+    },
+    {
+      "id": "inka-5",
+      "title": "5. Inka, Maya & Azteken im Vergleich",
+      "subtitle": "Die drei groÃŸen Hochkulturen Lateinamerikas sicher unterscheiden",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Maya (Mittelamerika/YucatÃ¡n) entwickelten Hieroglyphenschrift, Kalender und die Zahl Null.",
+        "Azteken (Zentralmexiko) grÃ¼ndeten die Insel-Hauptstadt TenochtitlÃ¡n (heute Mexiko-Stadt).",
+        "Inka (Anden/Peru) beherrschten das grÃ¶ÃŸte Territorium â€“ ohne Schrift, dafÃ¼r mit Quipu und StraÃŸennetz."
+      ],
+      "steps": [
+        {
+          "id": "inka-5-s1",
+          "type": "fact",
+          "eyebrow": "Trivial-Pursuit-Klassiker",
+          "title": "Wer baute was? Die hÃ¤ufigste Verwechslung",
+          "body": "Im Quiz werden **Inka, Maya und Azteken** stÃ¤ndig verwechselt! Merksatz: **Maya** = Regenwald von Mexiko/Guatemala, Hieroglyphen, **ChichÃ©n ItzÃ¡**, BlÃ¼tezeit schon vor 1000 n. Chr. **Azteken** = Zentralmexiko, Inselstadt **TenochtitlÃ¡n**, erobert durch **HernÃ¡n CortÃ©s** (1521). **Inka** = Hochgebirge der Anden, **Cusco & Machu Picchu**, erobert durch **Francisco Pizarro** (1532).",
+          "callout": "Nur die Maya besaÃŸen eine voll entwickelte Laut- und Bilderschrift sowie ein eigenstÃ¤ndiges Zeichen fÃ¼r die Zahl Null!"
+        },
+        {
+          "id": "inka-5-s2",
+          "type": "mc",
+          "question": "Welche der drei altamerikanischen Hochkulturen errichtete die Stufenpyramide von ChichÃ©n ItzÃ¡ auf der Halbinsel YucatÃ¡n?",
+          "options": [
+            "Die Inka",
+            "Die Maya",
+            "Die Azteken",
+            "Die Olmeken"
+          ],
+          "answer": 1,
+          "explanation": "ChichÃ©n ItzÃ¡ ist eine der berÃ¼hmtesten Maya-StÃ¤tten und zÃ¤hlt zu den Neuen 7 Weltwundern."
+        },
+        {
+          "id": "inka-5-s3",
+          "type": "cloze",
+          "prompt": "Die prachtvolle Insel-Hauptstadt der Azteken im Texcoco-See, auf deren Ruinen heute Mexiko-Stadt steht, hieÃŸ {{TenochtitlÃ¡n}}.",
+          "answer": "TenochtitlÃ¡n",
+          "choices": [
+            "TenochtitlÃ¡n",
+            "Cusco",
+            "Tikal",
+            "Machu Picchu"
+          ],
+          "explanation": "Um 1500 lebten in TenochtitlÃ¡n Ã¼ber 200.000 Menschen â€“ mehr als in fast jeder europÃ¤ischen Stadt dieser Zeit!"
+        },
+        {
+          "id": "inka-5-s4",
+          "type": "tf",
+          "statement": "Der hÃ¶chste schiffbare See der Erde, der Titicacasee, galt in der Mythologie der Inka als Ursprungsort ihrer ersten Herrscher.",
+          "answer": true,
+          "explanation": "Richtig! Der Titicacasee liegt auf 3.812 Metern HÃ¶he zwischen Peru und Bolivien."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "geschichte"
 }

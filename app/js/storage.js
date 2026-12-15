@@ -22,29 +22,59 @@ export function createDefaultState() {
   };
 }
 
+function remapLegacyTopicSlug(topicSlug, lessonId) {
+  if (topicSlug !== 'weltkriege') return topicSlug || null;
+  if (lessonId === 'wk-3') return 'zwischenkriegszeit';
+  if (lessonId === 'wk-4') return 'zweiter-weltkrieg';
+  return 'erster-weltkrieg';
+}
+
 export function normalizeState(raw) {
   const base = createDefaultState();
   if (!raw || typeof raw !== 'object') return base;
 
+  const completedLessons = {};
+  if (raw.completedLessons && typeof raw.completedLessons === 'object' && !Array.isArray(raw.completedLessons)) {
+    for (const [lid, entry] of Object.entries(raw.completedLessons)) {
+      if (entry && typeof entry === 'object') {
+        completedLessons[lid] = {
+          ...entry,
+          topicSlug: remapLegacyTopicSlug(entry.topicSlug, lid),
+        };
+      }
+    }
+  }
+
+  const answeredSteps = {};
+  if (raw.answeredSteps && typeof raw.answeredSteps === 'object' && !Array.isArray(raw.answeredSteps)) {
+    for (const [sid, entry] of Object.entries(raw.answeredSteps)) {
+      if (entry && typeof entry === 'object') {
+        answeredSteps[sid] = {
+          ...entry,
+          topicSlug: remapLegacyTopicSlug(entry.topicSlug, entry.lessonId),
+        };
+      }
+    }
+  }
+
+  const lastLessonId = raw.lastLessonId ? String(raw.lastLessonId) : null;
+  const lastTopicSlug = raw.lastTopicSlug
+    ? remapLegacyTopicSlug(String(raw.lastTopicSlug), lastLessonId)
+    : null;
+
   return {
     version: 1,
     xp: Math.max(0, Number(raw.xp || 0)),
-    completedLessons:
-      raw.completedLessons && typeof raw.completedLessons === 'object' && !Array.isArray(raw.completedLessons)
-        ? { ...raw.completedLessons }
-        : {},
-    answeredSteps:
-      raw.answeredSteps && typeof raw.answeredSteps === 'object' && !Array.isArray(raw.answeredSteps)
-        ? { ...raw.answeredSteps }
-        : {},
+    completedLessons,
+    answeredSteps,
     wrongStepIds: Array.isArray(raw.wrongStepIds) ? [...new Set(raw.wrongStepIds.map(String))] : [],
     favoriteStepIds: Array.isArray(raw.favoriteStepIds) ? [...new Set(raw.favoriteStepIds.map(String))] : [],
     dailyActivity:
       raw.dailyActivity && typeof raw.dailyActivity === 'object' && !Array.isArray(raw.dailyActivity)
         ? { ...raw.dailyActivity }
         : {},
-    lastTopicSlug: raw.lastTopicSlug ? String(raw.lastTopicSlug) : null,
-    lastLessonId: raw.lastLessonId ? String(raw.lastLessonId) : null,
+    lastTopicSlug,
+    lastLessonId,
     theme: raw.theme === 'light' ? 'light' : 'dark',
   };
 }

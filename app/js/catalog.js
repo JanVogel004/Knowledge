@@ -48,12 +48,16 @@ export function filterTopics(topics, { category = 'all', query = '', statusFilte
   });
 }
 
-export function collectQuestions(topics, { topicSlug = null, stepIds = null, limit = 12, rng = Math.random } = {}) {
+export function collectQuestions(
+  topics,
+  { topicSlug = null, tpCategory = null, stepIds = null, limit = 12, rng = Math.random } = {}
+) {
   const idFilter = stepIds ? new Set(stepIds) : null;
   const pool = [];
 
   for (const topic of topics || []) {
     if (topicSlug && topic.slug !== topicSlug) continue;
+    if (tpCategory && topic.tpCategory !== tpCategory) continue;
     for (const lesson of topic.lessons || []) {
       for (const step of lesson.steps || []) {
         if (!isQuestionStep(step)) continue;
@@ -62,6 +66,7 @@ export function collectQuestions(topics, { topicSlug = null, stepIds = null, lim
           ...step,
           _topicSlug: topic.slug,
           _topicTitle: topic.title,
+          _tpCategory: topic.tpCategory || null,
           _lessonId: lesson.id,
           _lessonTitle: lesson.title,
         });
@@ -71,4 +76,31 @@ export function collectQuestions(topics, { topicSlug = null, stepIds = null, lim
 
   const shuffled = shuffleArray(pool, rng);
   return limit > 0 ? shuffled.slice(0, limit) : shuffled;
+}
+
+export function buildTrivialPursuitMatch(topics, tpCategories, rng = Math.random) {
+  const picked = [];
+  const usedIds = new Set();
+
+  for (const cat of tpCategories || []) {
+    const candidates = collectQuestions(topics, { tpCategory: cat.id, limit: 0, rng }).filter(
+      (q) => !usedIds.has(q.id)
+    );
+    if (candidates.length > 0) {
+      const q = { ...candidates[0], _tpMeta: cat };
+      picked.push(q);
+      usedIds.add(q.id);
+    }
+  }
+
+  // Finale Masterfrage aus beliebiger Kategorie
+  const allRemaining = collectQuestions(topics, { limit: 0, rng }).filter((q) => !usedIds.has(q.id));
+  if (allRemaining.length > 0) {
+    picked.push({
+      ...allRemaining[0],
+      _tpMeta: { id: 'master', label: 'Masterfrage (Finale)', color: '#a855f7', icon: '👑' },
+    });
+  }
+
+  return picked;
 }

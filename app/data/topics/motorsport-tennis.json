@@ -168,6 +168,67 @@
           "explanation": "Wer als Erster über legendäre Alpen- und Pyrenäenpässe wie den Col du Tourmalet fährt, sammelt Punkte für das Bergtrikot."
         }
       ]
+    },
+    {
+      "id": "mt-4",
+      "title": "4. US-Sport, Boxen & Golf (Trivial-Pursuit-Pflicht)",
+      "subtitle": "Super Bowl, NBA, Baseball, Muhammad Ali & Masters",
+      "durationMinutes": 4,
+      "takeaways": [
+        "In den USA dominieren die â€šBig Fourâ€˜: NFL (Football/Super Bowl), NBA (Basketball), MLB (Baseball/World Series) und NHL (Eishockey/Stanley Cup).",
+        "Ein â€šBirdieâ€˜ im Golf bedeutet 1 Schlag unter Par, ein â€šEagleâ€˜ 2 unter Par, ein â€šBogeyâ€˜ 1 Ã¼ber Par.",
+        "Muhammad Ali (geb. Cassius Clay) wurde als Erster dreimal Schwergewichts-Weltmeister im Boxen."
+      ],
+      "steps": [
+        {
+          "id": "mt-4-s1",
+          "type": "fact",
+          "eyebrow": "US-Sport & Golf im Quiz",
+          "title": "Stanley Cup, World Series und das grÃ¼ne Jackett",
+          "body": "Weil Trivial Pursuit aus Nordamerika stammt, kommen US-Sportarten auffÃ¤llig oft vor! Die wichtigsten TrophÃ¤en: **Vince Lombardi Trophy** (NFL Super Bowl), **Stanley Cup** (NHL Eishockey â€“ Ã¤lteste TrophÃ¤e seit 1893), **Commissionerâ€™s Trophy** (MLB Baseball World Series) und **Larry Oâ€™Brien Trophy** (NBA Basketball). Beim Golf-Masters in Augusta erhÃ¤lt der Sieger das berÃ¼hmte **Green Jacket**.",
+          "callout": "Basketball-Ikone **Michael Jordan** gewann mit den Chicago Bulls sechs NBA-Titel â€“ und verlor kein einziges Finale!"
+        },
+        {
+          "id": "mt-4-s2",
+          "type": "mc",
+          "question": "In welcher Sportart wird der traditionsreiche â€šStanley Cupâ€˜ vergeben?",
+          "options": [
+            "American Football",
+            "Eishockey (NHL)",
+            "Baseball (MLB)",
+            "Basketball (NBA)"
+          ],
+          "answer": 1,
+          "explanation": "Auf dem silbernen Stanley Cup werden die Namen aller Spieler der Meistermannschaft eingraviert."
+        },
+        {
+          "id": "mt-4-s3",
+          "type": "mc",
+          "question": "Was bedeutet im Golf ein â€šBirdieâ€˜?",
+          "options": [
+            "Ein Schlag Ã¼ber Par",
+            "Ein Schlag unter Par",
+            "Zwei SchlÃ¤ge unter Par",
+            "Ein direkt eingelochter Abschlag"
+          ],
+          "answer": 1,
+          "explanation": "-1 = Birdie, -2 = Eagle, -3 = Albatros, +1 = Bogey, direkt vom Abschlag = Hole-in-One."
+        },
+        {
+          "id": "mt-4-s4",
+          "type": "cloze",
+          "prompt": "Box-Legende Muhammad Ali gewann 1960 olympisches Gold in Rom noch unter seinem Geburtsnamen {{Cassius Clay}}.",
+          "answer": "Cassius Clay",
+          "choices": [
+            "Cassius Clay",
+            "Joe Frazier",
+            "George Foreman",
+            "Mike Tyson"
+          ],
+          "explanation": "Sein legendÃ¤rer Satz lautete: â€šFloat like a butterfly, sting like a bee.â€˜"
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "sport-vergnuegen"
 }

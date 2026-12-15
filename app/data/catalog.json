@@ -1,222 +1,287 @@
 {
   "appTitle": "Knowledge",
+  "tpCategories": [
+    { "id": "erdkunde", "label": "Erdkunde", "color": "#38bdf8", "icon": "🩵" },
+    { "id": "unterhaltung", "label": "Unterhaltung", "color": "#ec4899", "icon": "🩷" },
+    { "id": "geschichte", "label": "Geschichte", "color": "#facc15", "icon": "💛" },
+    { "id": "kunst-literatur", "label": "Kunst & Literatur", "color": "#b45309", "icon": "🤎" },
+    { "id": "wissenschaft-technik", "label": "Wissenschaft & Technik", "color": "#22c55e", "icon": "💚" },
+    { "id": "sport-vergnuegen", "label": "Sport & Vergnügen", "color": "#f97316", "icon": "🧡" }
+  ],
   "categories": [
-    {
-      "id": "all",
-      "label": "Alle Themen",
-      "icon": "✨"
-    },
-    {
-      "id": "geschichte",
-      "label": "Geschichte & Hochkulturen",
-      "icon": "🏛️"
-    },
-    {
-      "id": "sport",
-      "label": "Sport & Rekorde",
-      "icon": "🏆"
-    },
-    {
-      "id": "natur-technik",
-      "label": "Natur & Technik",
-      "icon": "🔬"
-    },
-    {
-      "id": "geografie",
-      "label": "Geografie & Welt",
-      "icon": "🌍"
-    },
-    {
-      "id": "kultur-denken",
-      "label": "Kunst, Literatur & Denken",
-      "icon": "🎨"
-    },
-    {
-      "id": "wirtschaft",
-      "label": "Wirtschaft & Gesellschaft",
-      "icon": "📈"
-    }
+    { "id": "all", "label": "Alle Themen", "icon": "✨" },
+    { "id": "geschichte", "label": "Geschichte & Hochkulturen", "icon": "🏛️" },
+    { "id": "unterhaltung", "label": "Unterhaltung & Popkultur", "icon": "🎬" },
+    { "id": "sport", "label": "Sport & Vergnügen", "icon": "🏆" },
+    { "id": "natur-technik", "label": "Wissenschaft & Technik", "icon": "🔬" },
+    { "id": "geografie", "label": "Erdkunde & Welt", "icon": "🌍" },
+    { "id": "kultur-denken", "label": "Kunst, Literatur & Denken", "icon": "🎨" },
+    { "id": "wirtschaft", "label": "Wirtschaft & Gesellschaft", "icon": "📈" }
   ],
   "topics": [
     {
-      "slug": "weltkriege",
-      "title": "Die Weltkriege (1914–1945)",
-      "subtitle": "Ursachen, Wendepunkte, Alltag & die Weltordnung danach",
+      "slug": "erster-weltkrieg",
+      "title": "Der Erste Weltkrieg (1914–1918)",
+      "subtitle": "Julikrise, Stellungskrieg, Fronten weltweit & Zusammenbruch der Kaiserreiche",
       "category": "geschichte",
+      "tpCategory": "geschichte",
       "accent": "#e11d48",
-      "image": "./assets/topics/weltkriege.svg",
-      "estimatedMinutes": 18,
-      "difficulty": "Basis bis Vertieft"
+      "image": "./assets/topics/erster-weltkrieg.svg",
+      "estimatedMinutes": 20,
+      "difficulty": "Vertieft"
+    },
+    {
+      "slug": "zwischenkriegszeit",
+      "title": "Zwischenkriegszeit (1918–1939)",
+      "subtitle": "Weimarer Republik, Goldene Zwanziger, Weltwirtschaftskrise & Weg in den Krieg",
+      "category": "geschichte",
+      "tpCategory": "geschichte",
+      "accent": "#d97706",
+      "image": "./assets/topics/zwischenkriegszeit.svg",
+      "estimatedMinutes": 16,
+      "difficulty": "Vertieft"
+    },
+    {
+      "slug": "zweiter-weltkrieg",
+      "title": "Der Zweite Weltkrieg (1939–1945)",
+      "subtitle": "Blitzkrieg, Ostfront, Holocaust, Pazifikkrieg, D-Day & Nachkriegsordnung",
+      "category": "geschichte",
+      "tpCategory": "geschichte",
+      "accent": "#be123c",
+      "image": "./assets/topics/zweiter-weltkrieg.svg",
+      "estimatedMinutes": 22,
+      "difficulty": "Vertieft"
     },
     {
       "slug": "inka",
       "title": "Das Reich der Inka",
-      "subtitle": "Anden-Hochkultur, Machu Picchu, Quipu-Knoten & Untergang",
+      "subtitle": "Anden-Hochkultur, Machu Picchu, Quipu, Untergang & Maya/Azteken-Vergleich",
       "category": "geschichte",
+      "tpCategory": "geschichte",
       "accent": "#eab308",
       "image": "./assets/topics/inka.webp",
-      "estimatedMinutes": 14,
-      "difficulty": "Einsteigerfreundlich"
+      "estimatedMinutes": 18,
+      "difficulty": "Einsteiger bis Vertieft"
     },
     {
       "slug": "antike",
       "title": "Antike: Griechenland & Rom",
-      "subtitle": "Demokratie, Philosophie, Legionen & Vermächtnis",
+      "subtitle": "Demokratie, Philosophie, Legionen, Ägypten & Mesopotamien",
       "category": "geschichte",
+      "tpCategory": "geschichte",
       "accent": "#f97316",
       "image": "./assets/topics/antike.webp",
-      "estimatedMinutes": 16,
-      "difficulty": "Basiswissen"
+      "estimatedMinutes": 20,
+      "difficulty": "Basis bis Vertieft"
     },
     {
       "slug": "mittelalter-renaissance",
       "title": "Mittelalter & Renaissance",
-      "subtitle": "Ritter, Buchdruck, Weltentdecker & Aufbruch in die Neuzeit",
+      "subtitle": "Ritter, Buchdruck, Entdecker, Absolutismus & Französische Revolution",
       "category": "geschichte",
+      "tpCategory": "geschichte",
       "accent": "#8b5cf6",
       "image": "./assets/topics/mittelalter-renaissance.webp",
-      "estimatedMinutes": 15,
-      "difficulty": "Basiswissen"
+      "estimatedMinutes": 20,
+      "difficulty": "Basis bis Vertieft"
     },
     {
       "slug": "kalter-krieg",
       "title": "Kalter Krieg & Zeitgeschichte",
-      "subtitle": "Berliner Mauer, Kubakrise, Wettlauf ins All & 1989",
+      "subtitle": "Berliner Mauer, Kubakrise, Wettlauf ins All, Bürgerrechte & 1989",
       "category": "geschichte",
+      "tpCategory": "geschichte",
       "accent": "#06b6d4",
       "image": "./assets/topics/kalter-krieg.svg",
-      "estimatedMinutes": 15,
+      "estimatedMinutes": 19,
       "difficulty": "Basis bis Vertieft"
+    },
+    {
+      "slug": "film-tv-popkultur",
+      "title": "Film, Serien & Oscars",
+      "subtitle": "Hollywood-Klassiker, Regie-Legenden, Kultserien & Oscar-Rekorde",
+      "category": "unterhaltung",
+      "tpCategory": "unterhaltung",
+      "accent": "#ec4899",
+      "image": "./assets/topics/film-tv-popkultur.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit Pink"
+    },
+    {
+      "slug": "pop-rock-musik",
+      "title": "Pop, Rock & Musikgeschichte",
+      "subtitle": "Beatles, Elvis, Queen, Michael Jackson, Hip-Hop & legendäre Festivals",
+      "category": "unterhaltung",
+      "tpCategory": "unterhaltung",
+      "accent": "#db2777",
+      "image": "./assets/topics/pop-rock-musik.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit Pink"
     },
     {
       "slug": "fussball",
       "title": "Fußball & Weltmeisterschaften",
-      "subtitle": "Regeln, Taktik-Evolution, legendäre Turniere & Rekorde",
+      "subtitle": "Regeln, Taktik-Evolution, legendäre Turniere, Champions League & Rekorde",
       "category": "sport",
+      "tpCategory": "sport-vergnuegen",
       "accent": "#22c55e",
       "image": "./assets/topics/fussball.webp",
-      "estimatedMinutes": 14,
+      "estimatedMinutes": 18,
       "difficulty": "Für alle"
     },
     {
       "slug": "olympia",
       "title": "Olympische Spiele",
-      "subtitle": "Vom antiken Olympia bis zu modernen Weltrekorden",
+      "subtitle": "Vom antiken Olympia über Winterspiele bis zu modernen Weltrekorden",
       "category": "sport",
+      "tpCategory": "sport-vergnuegen",
       "accent": "#3b82f6",
       "image": "./assets/topics/olympia.webp",
-      "estimatedMinutes": 14,
+      "estimatedMinutes": 18,
       "difficulty": "Für alle"
     },
     {
       "slug": "motorsport-tennis",
       "title": "Formel 1, Tennis & Ausdauer",
-      "subtitle": "Königsklasse, Grand Slams, Tour de France & Marathon",
+      "subtitle": "Königsklasse, Grand Slams, Tour de France, US-Sport & Golf",
       "category": "sport",
+      "tpCategory": "sport-vergnuegen",
       "accent": "#ef4444",
       "image": "./assets/topics/motorsport-tennis.svg",
-      "estimatedMinutes": 14,
+      "estimatedMinutes": 18,
       "difficulty": "Für alle"
+    },
+    {
+      "slug": "kulinarik-spiele",
+      "title": "Essen, Trinken & Spiele",
+      "subtitle": "Weltküchen, Gewürze, Schach, Brettspiel-Klassiker & Trivial Pursuit",
+      "category": "sport",
+      "tpCategory": "sport-vergnuegen",
+      "accent": "#f97316",
+      "image": "./assets/topics/kulinarik-spiele.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit Orange"
     },
     {
       "slug": "astronomie",
       "title": "Astronomie & Weltall",
-      "subtitle": "Planeten, Schwarze Löcher, Raumfahrt & Kosmologie",
+      "subtitle": "Planeten, Schwarze Löcher, Raumfahrt, Kometen & Jahreszeiten",
       "category": "natur-technik",
+      "tpCategory": "wissenschaft-technik",
       "accent": "#6366f1",
       "image": "./assets/topics/astronomie.svg",
-      "estimatedMinutes": 16,
-      "difficulty": "Basiswissen"
+      "estimatedMinutes": 19,
+      "difficulty": "Basis bis Vertieft"
     },
     {
       "slug": "koerper-biologie",
       "title": "Menschlicher Körper & DNA",
-      "subtitle": "Gehirn, Herz, Immunsystem, Zellen & Evolution",
+      "subtitle": "Gehirn, Herz, Immunsystem, Anatomie, Blutgruppen & Evolution",
       "category": "natur-technik",
+      "tpCategory": "wissenschaft-technik",
       "accent": "#14b8a6",
       "image": "./assets/topics/koerper-biologie.svg",
-      "estimatedMinutes": 15,
-      "difficulty": "Basiswissen"
+      "estimatedMinutes": 19,
+      "difficulty": "Basis bis Vertieft"
     },
     {
       "slug": "physik-erfindungen",
       "title": "Physik, Chemie & Erfindungen",
-      "subtitle": "Energie, Licht, Elemente & Meilensteine der Technik",
+      "subtitle": "Energie, Licht, Elementsymbole, Mohs-Härte & Meilensteine der Technik",
       "category": "natur-technik",
+      "tpCategory": "wissenschaft-technik",
       "accent": "#f59e0b",
       "image": "./assets/topics/physik-erfindungen.webp",
-      "estimatedMinutes": 16,
+      "estimatedMinutes": 20,
       "difficulty": "Basis bis Vertieft"
     },
     {
       "slug": "ki-digital",
       "title": "Computer, Internet & KI",
-      "subtitle": "Von Alan Turing über TCP/IP bis zu modernen Sprachmodellen",
+      "subtitle": "Von Alan Turing über TCP/IP, Bluetooth & Linux bis zu modernen KI-Modellen",
       "category": "natur-technik",
+      "tpCategory": "wissenschaft-technik",
       "accent": "#0ea5e9",
       "image": "./assets/topics/ki-digital.svg",
-      "estimatedMinutes": 15,
+      "estimatedMinutes": 18,
       "difficulty": "Aktuell"
     },
     {
       "slug": "geografie-welt",
       "title": "Länder, Hauptstädte & Rekorde",
-      "subtitle": "Kontinente, Flüsse, Gebirge & überraschende Grenzen",
+      "subtitle": "Kontinente, Flüsse, Enklaven, Meerengen & Flaggen-Besonderheiten",
       "category": "geografie",
+      "tpCategory": "erdkunde",
       "accent": "#10b981",
       "image": "./assets/topics/geografie-welt.svg",
-      "estimatedMinutes": 15,
-      "difficulty": "Für alle"
+      "estimatedMinutes": 19,
+      "difficulty": "Trivial Pursuit Blau"
     },
     {
       "slug": "klima-naturwunder",
       "title": "Erde, Klima & Naturwunder",
-      "subtitle": "Plattentektonik, Ozeane, Vulkane & Wetterphänomene",
+      "subtitle": "Plattentektonik, Ozeane, Vulkane, Wasserfälle & Weltrekorde",
       "category": "geografie",
+      "tpCategory": "erdkunde",
       "accent": "#0284c7",
       "image": "./assets/topics/klima-naturwunder.svg",
-      "estimatedMinutes": 14,
-      "difficulty": "Basiswissen"
+      "estimatedMinutes": 18,
+      "difficulty": "Basis bis Vertieft"
     },
     {
       "slug": "kunst-literatur",
       "title": "Kunst, Musik & Weltliteratur",
-      "subtitle": "Meisterwerke, Epochen von Barock bis Moderne & Klassiker",
+      "subtitle": "Meisterwerke, Epochen, Architektur, Pseudonyme & Opern",
       "category": "kultur-denken",
+      "tpCategory": "kunst-literatur",
       "accent": "#ec4899",
       "image": "./assets/topics/kunst-literatur.svg",
-      "estimatedMinutes": 15,
-      "difficulty": "Kultur-Basis"
+      "estimatedMinutes": 19,
+      "difficulty": "Trivial Pursuit Braun"
+    },
+    {
+      "slug": "mythologie-weltwunder",
+      "title": "Mythologie, Religion & Weltwunder",
+      "subtitle": "Griechische & nordische Götter, 7 Weltwunder & Weltreligionen",
+      "category": "kultur-denken",
+      "tpCategory": "kunst-literatur",
+      "accent": "#ca8a04",
+      "image": "./assets/topics/mythologie-weltwunder.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit Klassiker"
     },
     {
       "slug": "philosophie-psychologie",
       "title": "Philosophie & Denkfehler",
-      "subtitle": "Sokrates, Kant, Stoizismus & kognitive Verzerrungen im Alltag",
+      "subtitle": "Sokrates, Kant, Stoizismus, Cognitive Biases & Psychologie-Klassiker",
       "category": "kultur-denken",
+      "tpCategory": "kunst-literatur",
       "accent": "#a855f7",
       "image": "./assets/topics/philosophie-psychologie.svg",
-      "estimatedMinutes": 15,
+      "estimatedMinutes": 19,
       "difficulty": "Alltagsnah"
     },
     {
       "slug": "wirtschaft-finanzen",
       "title": "Wirtschaft, Geld & Börse",
-      "subtitle": "Inflation, Zinseszins, Zentralbanken, Aktien & Welthandel",
+      "subtitle": "Inflation, Zinseszins, Zentralbanken, Euro, DAX & Finanzkrisen",
       "category": "wirtschaft",
+      "tpCategory": "geschichte",
       "accent": "#84cc16",
       "image": "./assets/topics/wirtschaft-finanzen.svg",
-      "estimatedMinutes": 15,
+      "estimatedMinutes": 18,
       "difficulty": "Praxiswissen"
     },
     {
       "slug": "weltpolitik-demokratie",
       "title": "Politik, Recht & Weltordnung",
-      "subtitle": "Gewaltenteilung, EU, UNO, Wahlen & Menschenrechte",
+      "subtitle": "Gewaltenteilung, EU, UNO, Den Haag, UNESCO & Menschenrechte",
       "category": "wirtschaft",
+      "tpCategory": "geschichte",
       "accent": "#64748b",
       "image": "./assets/topics/weltpolitik-demokratie.svg",
-      "estimatedMinutes": 14,
-      "difficulty": "Basiswissen"
+      "estimatedMinutes": 18,
+      "difficulty": "Basis bis Vertieft"
     }
   ]
 }

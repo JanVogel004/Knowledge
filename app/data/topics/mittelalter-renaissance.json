@@ -254,6 +254,67 @@
           "explanation": "Kartoffeln, Tomaten, Mais und Kakao kamen nach Europa; Pferde, Weizen, Kaffee – aber auch tödliche Seuchen wie Pocken – gelangten nach Amerika."
         }
       ]
+    },
+    {
+      "id": "mr-5",
+      "title": "5. Absolutismus, AufklÃ¤rung & FranzÃ¶sische Revolution",
+      "subtitle": "SonnenkÃ¶nig Ludwig XIV., Bastille 1789 & Napoleon",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Der Vertrag von Tordesillas (1494) teilte die Neue Welt zwischen Spanien und Portugal auf.",
+        "Mit dem Sturm auf die Bastille am 14. Juli 1789 begann die FranzÃ¶sische Revolution (â€šFreiheit, Gleichheit, BrÃ¼derlichkeitâ€˜).",
+        "Napoleon Bonaparte prÃ¤gte mit dem â€šCode Civilâ€˜ das moderne europÃ¤ische Zivilrecht und unterlag 1815 bei Waterloo."
+      ],
+      "steps": [
+        {
+          "id": "mr-5-s1",
+          "type": "fact",
+          "eyebrow": "Trivial-Pursuit-Pflichtwissen",
+          "title": "Von Versailles bis Waterloo",
+          "body": "Im 17. Jahrhundert verkÃ¶rperte der franzÃ¶sische â€šSonnenkÃ¶nigâ€˜ **Ludwig XIV.** den Absolutismus in Schloss Versailles. Doch Hunger, Schulden und Ideen der AufklÃ¤rung entluden sich am **14. Juli 1789** im **Sturm auf die Bastille**. Aus den Wirren der Revolution stieg General **Napoleon Bonaparte** zum Kaiser auf â€“ bis er 1815 bei **Waterloo** endgÃ¼ltig geschlagen und auf die Atlantikinsel **St. Helena** verbannt wurde.",
+          "callout": "Schon 1494 hatten Spanien und Portugal im **Vertrag von Tordesillas** einfach eine Linie durch den Atlantik gezogen â€“ deshalb spricht man heute in Brasilien Portugiesisch und im Ã¼brigen SÃ¼damerika Spanisch!"
+        },
+        {
+          "id": "mr-5-s2",
+          "type": "mc",
+          "question": "Welche beiden LÃ¤nder teilten 1494 im Vertrag von Tordesillas die neu entdeckten Gebiete auÃŸerhalb Europas unter sich auf?",
+          "options": [
+            "England und Frankreich",
+            "Spanien und Portugal",
+            "Niederlande und Spanien",
+            "Venedig und Genua"
+          ],
+          "answer": 1,
+          "explanation": "Genau deshalb fiel das Ã¶stliche SÃ¼damerika (Brasilien) an Portugal."
+        },
+        {
+          "id": "mr-5-s3",
+          "type": "cloze",
+          "prompt": "Nach seiner endgÃ¼ltigen Niederlage in der Schlacht bei {{Waterloo}} (1815) wurde Napoleon auf die Insel St. Helena verbannt.",
+          "answer": "Waterloo",
+          "choices": [
+            "Waterloo",
+            "Austerlitz",
+            "Trafalgar",
+            "Leipzig"
+          ],
+          "explanation": "Bei Waterloo im heutigen Belgien siegten britisch-alliierten Truppen unter Wellington gemeinsam mit den PreuÃŸen unter BlÃ¼cher."
+        },
+        {
+          "id": "mr-5-s4",
+          "type": "mc",
+          "question": "Welches Datum ist bis heute der franzÃ¶sische Nationalfeiertag in Erinnerung an den Sturm auf die Bastille 1789?",
+          "options": [
+            "4. Juli",
+            "14. Juli",
+            "1. Mai",
+            "3. Oktober"
+          ],
+          "answer": 1,
+          "explanation": "Der 4. Juli ist der US-UnabhÃ¤ngigkeitstag (1776), der 14. Juli der franzÃ¶sische â€šQuatorze Juilletâ€˜."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "geschichte"
 }

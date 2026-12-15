@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="stylesheet" href="./styles.css?v=1" />
+  <link rel="stylesheet" href="./styles.css?v=2" />
 </head>
 <body>
   <header id="app-topbar" class="topbar">
@@ -25,6 +25,7 @@
 
       <nav class="main-nav" aria-label="Hauptnavigation">
         <button class="nav-pill active" data-view="discover">✨ Entdecken</button>
+        <button class="nav-pill" data-view="tp">🎲 Trivial Pursuit</button>
         <button class="nav-pill" data-view="stats">📊 Fortschritt</button>
       </nav>
 
@@ -52,6 +53,7 @@
           </p>
           <div class="hero-actions">
             <button id="btn-hero-primary" class="btn btn-primary btn-lg">⚡ Täglicher 8-Fragen-Mix</button>
+            <button id="btn-hero-tp" class="btn btn-secondary btn-lg">🎲 Trivial Pursuit Match</button>
             <button id="btn-hero-continue" class="btn btn-secondary hidden">▶ Weiterlernen</button>
             <button id="btn-hero-wrong" class="btn btn-ghost hidden">🎯 Fehler üben (<span id="hero-wrong-count">0</span>)</button>
             <button id="btn-hero-fav" class="btn btn-ghost hidden">⭐ Favoriten (<span id="hero-fav-count">0</span>)</button>
@@ -158,6 +160,41 @@
       </div>
     </section>
 
+    <!-- VIEW 3B: TRIVIAL PURSUIT TRAINER -->
+    <section id="view-tp" class="view">
+      <div class="hero-card tp-hero">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">BRETTSPIEL-VORBEREITUNG</div>
+          <h1>Trivial Pursuit — 6 Wissensecken</h1>
+          <p class="muted">
+            Trainiere genau nach den 6 klassischen Trivial-Pursuit-Farben (Erdkunde, Unterhaltung, Geschichte, Kunst &amp; Literatur, Wissenschaft &amp; Technik, Sport &amp; Vergnügen) – im kompletten 6-Wissensecken-Match plus Masterfrage oder gezielt pro Farbe.
+          </p>
+          <div class="hero-actions">
+            <button id="btn-tp-match" class="btn btn-primary btn-lg">🎲 6-Wissensecken-Match starten</button>
+            <button id="btn-tp-endless" class="btn btn-secondary btn-lg">⚡ Großes 18-Fragen-Turnier</button>
+          </div>
+        </div>
+        <div class="tp-wheel-box" aria-hidden="true">
+          <svg viewBox="0 0 220 220" width="170" height="170">
+            <circle cx="110" cy="110" r="102" fill="#0f172a" stroke="#27324a" stroke-width="4"/>
+            <path d="M110 110 L110 16 A94 94 0 0 1 191 63 Z" fill="#38bdf8"/>
+            <path d="M110 110 L191 63 A94 94 0 0 1 191 157 Z" fill="#ec4899"/>
+            <path d="M110 110 L191 157 A94 94 0 0 1 110 204 Z" fill="#facc15"/>
+            <path d="M110 110 L110 204 A94 94 0 0 1 29 157 Z" fill="#b45309"/>
+            <path d="M110 110 L29 157 A94 94 0 0 1 29 63 Z" fill="#22c55e"/>
+            <path d="M110 110 L29 63 A94 94 0 0 1 110 16 Z" fill="#f97316"/>
+            <circle cx="110" cy="110" r="26" fill="#0f172a"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h2>Gezielt nach Wissensecke trainieren</h2>
+        <span class="muted small">Alle 6 offiziellen Farben</span>
+      </div>
+      <div id="tp-categories-grid" class="tp-grid"></div>
+    </section>
+
     <!-- VIEW 4: FORTSCHRITT & BACKUP -->
     <section id="view-stats" class="view">
       <div class="stats-grid">
@@ -242,6 +279,6 @@
 
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script type="module" src="./js/main.js?v=1"></script>
+  <script type="module" src="./js/main.js?v=2"></script>
 </body>
 </html>

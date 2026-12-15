@@ -1,0 +1,185 @@
+{
+  "slug": "film-tv-popkultur",
+  "title": "Film, Serien & Oscars",
+  "subtitle": "Hollywood-Klassiker, Regie-Legenden, Kultserien & Oscar-Rekorde",
+  "category": "unterhaltung",
+  "tpCategory": "unterhaltung",
+  "accent": "#ec4899",
+  "image": "./assets/topics/film-tv-popkultur.svg",
+  "intro": "Die pinke Trivial-Pursuit-Wissensecke ‚Unterhaltung‘! Von ‚Citizen Kane‘ und Hitchcock über Spielberg, Pixar und die erfolgreichsten Oscar-Abräumer bis zu modernen Kultserien.",
+  "lessons": [
+    {
+      "id": "ft-1",
+      "title": "1. Filmgeschichte & Hollywood-Klassiker",
+      "subtitle": "Stummfilm, Citizen Kane, Casablanca und Alfred Hitchcock",
+      "durationMinutes": 4,
+      "takeaways": [
+        "1895 führten die Brüder Lumière in Paris erstmals öffentlich bewegte Filme vor.",
+        "‚The Jazz Singer‘ (1927) läutete die Tonfilm-Ära ein; ‚Citizen Kane‘ (1941) gilt als Meisterwerk der Erzähltechnik.",
+        "Alfred Hitchcock prägte als ‚Master of Suspense‘ den modernen Thriller (Psycho, Vertigo, Die Vögel)."
+      ],
+      "steps": [
+        {
+          "id": "ft-1-s1",
+          "type": "fact",
+          "eyebrow": "Pinke Wissensecke: Kino",
+          "title": "Von ‚Rosebud‘ bis zur Duschszene",
+          "body": "Bei Trivial Pursuit gehören Filmklassiker zum Pflichtprogramm: Orson Welles drehte mit erst 25 Jahren **Citizen Kane** (1941), in dem alles um das geheimnisvolle letzte Wort ‚**Rosebud**‘ kreist (den Kindheitsschlitten des Medientycoons). **Alfred Hitchcock** revolutionierte mit *Psycho* (1960) die Spannungskunst – und schlich sich in fast jeden seiner Filme für wenige Sekunden selbst als Statist (Cameo) hinein.",
+          "callout": "‚Casablanca‘ (1942) ist berühmt für das Zitat ‚Schau mir in die Augen, Kleines‘ – das angebliche Zitat ‚Play it again, Sam‘ fällt im englischen Original übrigens gar nicht wortwörtlich!"
+        },
+        {
+          "id": "ft-1-s2",
+          "type": "mc",
+          "question": "In welchem Filmklassiker von 1941 versucht ein Reporter, die Bedeutung des letzten Wortes ‚Rosebud‘ zu entschlüsseln?",
+          "options": [
+            "Casablanca",
+            "Citizen Kane",
+            "Vom Winde verweht",
+            "Der dritte Mann"
+          ],
+          "answer": 1,
+          "explanation": "Orson Welles’ ‚Citizen Kane‘ revolutionierte Kameraführung, Tiefenschärfe und nichtlineares Erzählen."
+        },
+        {
+          "id": "ft-1-s3",
+          "type": "cloze",
+          "prompt": "Der britische Regisseur {{Alfred Hitchcock}} war als ‚Master of Suspense‘ berühmt für Thriller wie ‚Psycho‘, ‚Vertigo‘ und ‚Das Fenster zum Hof‘.",
+          "answer": "Alfred Hitchcock",
+          "choices": ["Alfred Hitchcock", "Stanley Kubrick", "Billy Wilder", "Charlie Chaplin"],
+          "explanation": "Obwohl er fünfmal für die beste Regie nominiert war, gewann Hitchcock nie einen regulären Wettbewerbs-Oscar!"
+        },
+        {
+          "id": "ft-1-s4",
+          "type": "tf",
+          "statement": "Der Film ‚Der Pate‘ (1972) wurde von Francis Ford Coppola inszeniert und basiert auf dem Roman von Mario Puzo.",
+          "answer": true,
+          "explanation": "Richtig! Marlon Brando und Al Pacino schrieben darin Filmgeschichte."
+        },
+        {
+          "id": "ft-1-s5",
+          "type": "mc",
+          "question": "Welche beiden französischen Brüder gelten mit ihrer öffentlichen Filmvorführung 1895 in Paris als Pioniere des Kinos?",
+          "options": [
+            "Die Brüder Montgolfier",
+            "Die Brüder Lumière",
+            "Die Brüder Grimm",
+            "Die Brüder Wright"
+          ],
+          "answer": 1,
+          "explanation": "Auguste und Louis Lumière zeigten u. a. die berühmte Szene ‚Die Ankunft eines Zuges auf dem Bahnhof in La Ciotat‘."
+        }
+      ]
+    },
+    {
+      "id": "ft-2",
+      "title": "2. Oscar-Rekorde & Blockbuster-Ära",
+      "subtitle": "11 Oscars, Steven Spielberg, James Cameron & Parasite",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Genau drei Filme halten den Rekord von je 11 Oscars: Ben Hur (1959), Titanic (1997) und Der Herr der Ringe: Die Rückkehr des Königs (2003).",
+        "Walt Disney gewann 26 Oscars (inkl. Ehren-Oscars) – mehr als jeder andere Mensch.",
+        "‚Parasite‘ (2019, Südkorea) gewann als erster nicht-englischsprachiger Film den Oscar für den Besten Film."
+      ],
+      "steps": [
+        {
+          "id": "ft-2-s1",
+          "type": "fact",
+          "eyebrow": "Academy Awards",
+          "title": "Der Club der Elf und historische Meilensteine",
+          "body": "Seit **1929** verleiht die Academy in Hollywood die goldenen **Oscars**. Den ewigen Rekord von **11 Auszeichnungen** teilen sich genau drei Filme: *Ben Hur*, *Titanic* und *Die Rückkehr des Königs* (der sogar alle 11 Nominierungen abräumte!). Bei den Schauspielerinnen führt **Katharine Hepburn** mit 4 Oscars, bei den Schauspielern **Daniel Day-Lewis** mit 3 Hauptrollen-Oscars.",
+          "callout": "Steven Spielbergs ‚Der weiße Hai‘ (1975) erfand das moderne Sommer-Blockbuster-Kino – kurz danach folgten ‚Star Wars‘ (1977) und ‚Jurassic Park‘ (1993)."
+        },
+        {
+          "id": "ft-2-s2",
+          "type": "mc",
+          "question": "Welcher dieser Filme gehört NICHT zu den drei Rekordhaltern mit jeweils 11 Oscars?",
+          "options": [
+            "Titanic (1997)",
+            "Ben Hur (1959)",
+            "Der Herr der Ringe: Die Rückkehr des Königs (2003)",
+            "Avatar – Aufbruch nach Pandora (2009)"
+          ],
+          "answer": 3,
+          "explanation": "‚Avatar‘ ist zwar finanziell der erfolgreichste Film an den Kinokassen, gewann aber ‚nur‘ 3 Oscars (Kamera, Effekte, Szenenbild)."
+        },
+        {
+          "id": "ft-2-s3",
+          "type": "tf",
+          "statement": "Der südkoreanische Film ‚Parasite‘ von Bong Joon-ho war 2020 der erste nicht-englischsprachige Film, der den Oscar als ‚Bester Film‘ gewann.",
+          "answer": true,
+          "explanation": "Richtig! Er holte insgesamt vier Oscars (Film, Regie, Drehbuch, Internationaler Film)."
+        },
+        {
+          "id": "ft-2-s4",
+          "type": "cloze",
+          "prompt": "Der legendäre Filmkomponist {{John Williams}} schrieb die weltberühmten Melodien zu Star Wars, Indiana Jones, Jurassic Park und Harry Potter.",
+          "answer": "John Williams",
+          "choices": ["John Williams", "Hans Zimmer", "Ennio Morricone", "Howard Shore"],
+          "explanation": "Mit über 50 Oscar-Nominierungen ist John Williams die meistnominierte lebende Person der Oscar-Geschichte."
+        },
+        {
+          "id": "ft-2-s5",
+          "type": "mc",
+          "question": "Welcher Animationsfilm von Pixar (1995) war der erste vollständig computeranimierte Spielfilm der Kinogeschichte?",
+          "options": [
+            "Findet Nemo",
+            "Toy Story",
+            "Shrek",
+            "Der König der Löwen"
+          ],
+          "answer": 1,
+          "explanation": "‚Toy Story‘ (1995) veränderte die gesamte Animationsbranche nachhaltig."
+        }
+      ]
+    },
+    {
+      "id": "ft-3",
+      "title": "3. Kultserien, James Bond & TV-Geschichte",
+      "subtitle": "Von 007 und Die Simpsons bis Breaking Bad & Game of Thrones",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Sean Connery war 1962 in ‚James Bond jagt Dr. No‘ der erste Kino-007 (nach Romanen von Ian Fleming).",
+        "‚Die Simpsons‘ sind die am längsten laufende US-Primetime-Zeichentrickserie der Geschichte (seit 1989).",
+        "Serien wie Die Sopranos, Breaking Bad und Game of Thrones läuteten das ‚Goldene Zeitalter des Fernsehens‘ ein."
+      ],
+      "steps": [
+        {
+          "id": "ft-3-s1",
+          "type": "fact",
+          "eyebrow": "Serien & Filmreihen",
+          "title": "Lizenzen, Emmys und Kultzitate",
+          "body": "Das Fernsehen hat eigene Klassiker geschaffen: Während die **Emmys** die ‚Oscars des Fernsehens‘ sind, prägten Serien wie *Star Trek*, *Friends*, *Die Simpsons*, *Breaking Bad* und *Game of Thrones* ganze Generationen. Und im Kino hält **James Bond** (erfunden von **Ian Fleming**) den Rekord als eine der langlebigsten Filmreihen seit 1962.",
+          "callout": "Wie heißt der echte Name von Walter Whites Alter Ego in ‚Breaking Bad‘? **Heisenberg** – eine Anspielung auf den deutschen Quantenphysiker Werner Heisenberg!"
+        },
+        {
+          "id": "ft-3-s2",
+          "type": "mc",
+          "question": "Welcher Schauspieler verkörperte 1962 im allerersten Kinofilm ‚James Bond jagt Dr. No‘ den Geheimagenten 007?",
+          "options": [
+            "Roger Moore",
+            "Sean Connery",
+            "Pierce Brosnan",
+            "George Lazenby"
+          ],
+          "answer": 1,
+          "explanation": "Der Schotte Sean Connery spielte Bond in sechs offiziellen Eon-Filmen (plus ‚Sag niemals nie‘)."
+        },
+        {
+          "id": "ft-3-s3",
+          "type": "cloze",
+          "prompt": "Die fiktive Heimatstadt der gelben TV-Familie ‚Die Simpsons‘ heißt {{Springfield}}.",
+          "answer": "Springfield",
+          "choices": ["Springfield", "Quahog", "South Park", "Gotham"],
+          "explanation": "Erfinder Matt Groening wählte den Namen, weil es in Dutzenden US-Bundesstaaten ein Springfield gibt."
+        },
+        {
+          "id": "ft-3-s4",
+          "type": "tf",
+          "statement": "Der US-Fernsehpreis ‚Emmy‘ entspricht in seiner Bedeutung für TV-Serien etwa dem Oscar für Kinofilme.",
+          "answer": true,
+          "explanation": "Richtig! Wer alle vier großen US-Unterhaltungspreise gewinnt – Emmy, Grammy, Oscar und Tony – erreicht den seltenen ‚EGOT‘-Status."
+        }
+      ]
+    }
+  ]
+}

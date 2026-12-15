@@ -155,6 +155,67 @@
           "explanation": "Richtig! Ein Monopolist kann ohne Konkurrenz oft höhere Preise verlangen – deshalb wachen Kartellämter über fairen Wettbewerb."
         }
       ]
+    },
+    {
+      "id": "wf-4",
+      "title": "4. Wirtschaftsgeschichte: WÃ¤hrungen, Krisen & Firmen-Fakten",
+      "subtitle": "Bretton Woods, Goldstandard, Euro-EinfÃ¼hrung & Indizes",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Der Euro wurde 1999 als Buchgeld und am 1. Januar 2002 als Bargeld eingefÃ¼hrt.",
+        "Der DAX (Deutscher Aktienindex) umfasst seit 2021 die 40 grÃ¶ÃŸten bÃ¶rsennotierten deutschen Unternehmen.",
+        "Die Finanzkrise 2008 eskalierte mit der Insolvenz der US-Investmentbank Lehman Brothers."
+      ],
+      "steps": [
+        {
+          "id": "wf-4-s1",
+          "type": "fact",
+          "eyebrow": "Geldgeschichte im Quiz",
+          "title": "Vom Goldstandard zum Euro und DAX 40",
+          "body": "Bis 1971 war der US-Dollar Ã¼ber das **Bretton-Woods-System** an Gold gekoppelt. Heute nutzen fast alle Staaten sogenanntes **Fiat-Geld**, dessen Wert auf Vertrauen und Wirtschaftskraft beruht. In Europa ersetzte der **Euro** 2002 zwÃ¶lf nationale WÃ¤hrungen wie D-Mark, Schilling und Franc â€“ und der wichtigste deutsche BÃ¶rsenbarometer ist der **DAX 40**.",
+          "callout": "Wie heiÃŸt der weltweit Ã¤lteste noch aktive US-Aktienindex? Der **Dow Jones Industrial Average** (1896 gegrÃ¼ndet)!"
+        },
+        {
+          "id": "wf-4-s2",
+          "type": "mc",
+          "question": "In welchem Jahr wurden Euro-Banknoten und -MÃ¼nzen erstmals als Bargeld eingefÃ¼hrt?",
+          "options": [
+            "1995",
+            "1999",
+            "2002",
+            "2005"
+          ],
+          "answer": 2,
+          "explanation": "1999 startete der Euro als Buchgeld an den FinanzmÃ¤rkten, am 1. Januar 2002 kam das echte Bargeld in die GeldbÃ¶rsen."
+        },
+        {
+          "id": "wf-4-s3",
+          "type": "mc",
+          "question": "Wie viele Unternehmen umfasst der deutsche Leitindex DAX seit seiner Erweiterung im Jahr 2021?",
+          "options": [
+            "20",
+            "30",
+            "40",
+            "50"
+          ],
+          "answer": 2,
+          "explanation": "Von 1988 bis 2021 waren es 30 Unternehmen, seither sind es 40."
+        },
+        {
+          "id": "wf-4-s4",
+          "type": "cloze",
+          "prompt": "Die Pleite der US-Investmentbank {{Lehman Brothers}} im September 2008 markierte den HÃ¶hepunkt der globalen Finanzkrise.",
+          "answer": "Lehman Brothers",
+          "choices": [
+            "Lehman Brothers",
+            "Goldman Sachs",
+            "JP Morgan",
+            "Deutsche Bank"
+          ],
+          "explanation": "AuslÃ¶ser war das Platzen der US-Immobilienblase (Subprime-Kredite)."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "geschichte"
 }

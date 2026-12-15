@@ -180,6 +180,61 @@
           "explanation": "Richtig! 1900 nahmen Frauen erstmals in Paris teil (damals nur rund 2 %); 124 Jahre später schloss sich der Kreis genau dort mit voller Parität."
         }
       ]
+    },
+    {
+      "id": "oly-4",
+      "title": "4. Wintersport, Leichtathletik & Olympia-Spezial",
+      "subtitle": "Biathlon, Ski Alpin, Zehnkampf & GastgeberstÃ¤dte",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Nur drei StÃ¤dte richteten bislang dreimal Olympische Sommerspiele aus: London, Paris und (ab 2028) Los Angeles.",
+        "Der olympische Zehnkampf (MÃ¤nner) und Siebenkampf (Frauen) kÃ¼ren die â€šKÃ¶nige der Athletenâ€˜.",
+        "Norwegen fÃ¼hrt den ewigen Medaillenspiegel der Olympischen Winterspiele deutlich an."
+      ],
+      "steps": [
+        {
+          "id": "oly-4-s1",
+          "type": "fact",
+          "eyebrow": "Trivial Pursuit Sport",
+          "title": "Dreifache Gastgeber & Rekordnationen",
+          "body": "Im ewigen Sommer-Medaillenspiegel fÃ¼hren die **USA** klar, im Winter dominiert **Norwegen** (Langlauf, Biathlon, Skispringen). In Ã–sterreich und der Schweiz sind **Ski Alpin** (Abfahrt, Super-G, Riesenslalom, Slalom) die traditionellen Medaillen-Garanten. Bei den Sommerspielen gehÃ¶ren **London** (1908, 1948, 2012) und **Paris** (1900, 1924, 2024) zu den historischen Mehrfach-Gastgebern.",
+          "callout": "Wie schwer ist die Kugel beim olympischen KugelstoÃŸen der MÃ¤nner? Exakt **7,26 kg** (16 englische Pfund) â€“ bei den Frauen sind es 4 kg."
+        },
+        {
+          "id": "oly-4-s2",
+          "type": "mc",
+          "question": "Welche beiden Disziplinen werden beim olympischen Biathlon miteinander kombiniert?",
+          "options": [
+            "Skispringen und Skilanglauf",
+            "Skilanglauf und Kleinkaliber-SchieÃŸen",
+            "Abfahrtslauf und Slalom",
+            "Eisschnelllauf und BogenschieÃŸen"
+          ],
+          "answer": 1,
+          "explanation": "Skispringen + Langlauf ist dagegen die â€šNordische Kombinationâ€˜!"
+        },
+        {
+          "id": "oly-4-s3",
+          "type": "mc",
+          "question": "Welche Nation fÃ¼hrt den ewigen Medaillenspiegel der Olympischen Winterspiele an?",
+          "options": [
+            "Ã–sterreich",
+            "Norwegen",
+            "Kanada",
+            "USA"
+          ],
+          "answer": 1,
+          "explanation": "Norwegen hat bei Winterspielen mit groÃŸem Abstand die meisten Gold- und Gesamtmedaillen gesammelt."
+        },
+        {
+          "id": "oly-4-s4",
+          "type": "tf",
+          "statement": "Innsbruck war in seiner Geschichte bereits zweimal Austragungsort der Olympischen Winterspiele (1964 und 1976).",
+          "answer": true,
+          "explanation": "Richtig! 1976 sprang Innsbruck kurzfristig ein, nachdem die BÃ¼rger von Denver (USA) per Volksabstimmung gegen die Spiele gestimmt hatten."
+        }
+      ]
     }
-  ]
+  ],
+  "tpCategory": "sport-vergnuegen"
 }

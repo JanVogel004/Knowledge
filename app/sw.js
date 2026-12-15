@@ -1,15 +1,15 @@
-const CACHE = 'knowledge-v1';
+const CACHE = 'knowledge-v2';
 
 const APP_ASSETS = [
   './',
   './index.html',
-  './styles.css?v=1',
+  './styles.css?v=2',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './js/main.js?v=1',
+  './js/main.js?v=2',
   './js/catalog.js',
   './js/player.js',
   './js/storage.js',

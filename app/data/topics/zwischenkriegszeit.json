@@ -1,0 +1,218 @@
+{
+  "slug": "zwischenkriegszeit",
+  "title": "Zwischenkriegszeit (1918–1939)",
+  "subtitle": "Weimarer Republik, Goldene Zwanziger, Weltwirtschaftskrise & Weg in den Krieg",
+  "category": "geschichte",
+  "accent": "#d97706",
+  "tpCategory": "geschichte",
+  "image": "./assets/topics/zwischenkriegszeit.svg",
+  "intro": "Die dramatischen 21 Jahre zwischen zwei Weltkriegen: Warum scheiterte die junge Weimarer Demokratie, wie erschütterte der Börsencrash 1929 die ganze Welt, und wie konnten Diktaturen in Europa die Macht ergreifen?",
+  "lessons": [
+    {
+      "id": "zk-1",
+      "title": "1. Weimarer Republik & Goldene Zwanziger",
+      "subtitle": "Erste deutsche Demokratie, Hyperinflation 1923 & Bauhaus",
+      "durationMinutes": 5,
+      "takeaways": [
+        "1919 erhielt Deutschland mit der Weimarer Verfassung erstmals eine parlamentarische Demokratie inklusive Frauenwahlrecht.",
+        "1923 entwertete die Hyperinflation das Geld komplett – ein Brot kostete Milliarden Mark, bis die Rentenmark half.",
+        "Zwischen 1924 und 1929 brachten Stresemanns Außenpolitik, US-Kredite (Dawes-Plan) und Kultur (Bauhaus, Film) eine kurze Blüte."
+      ],
+      "steps": [
+        {
+          "id": "zk-1-s1",
+          "type": "fact",
+          "eyebrow": "1919–1929",
+          "title": "Zwischen Millionen-Scheinen und kultureller Explosion",
+          "body": "Die junge **Weimarer Republik** startete unter enormen Belastungen: Reparationen, Putschversuche von links und rechts und die **Hyperinflation 1923**, als Löhne in Waschkörben transportiert wurden. Erst die Einführung der **Rentenmark** und US-Kredite (**Dawes-Plan**) beruhigten die Lage. Danach erlebte Berlin die **Goldenen Zwanziger** mit Stummfilm-Klassikern (*Metropolis*), Jazz und dem **Bauhaus**.",
+          "callout": "Gustav Stresemann (Deutschland) und Aristide Briand (Frankreich) erhielten 1926 gemeinsam den Friedensnobelpreis für die Verträge von Locarno!"
+        },
+        {
+          "id": "zk-1-s2",
+          "type": "mc",
+          "question": "Warum tagte die verfassungsgebende Nationalversammlung 1919 ausgerechnet in Weimar statt in Berlin?",
+          "options": [
+            "Weil Berlin im 1. Weltkrieg komplett zerstört worden war",
+            "Wegen blutiger Straßenkämpfe und Unruhen in Berlin – und als Symbol für das humanistische Erbe Goethes & Schillers",
+            "Weil Weimar damals die größte Stadt Deutschlands war",
+            "Auf ausdrücklichen Befehl des französischen Präsidenten"
+          ],
+          "answer": 1,
+          "explanation": "Im ruhigeren thüringischen Weimar tagte das Parlament im Deutschen Nationaltheater und wollte bewusst ein kulturelles Gegenbild zum preußischen Militarismus setzen."
+        },
+        {
+          "id": "zk-1-s3",
+          "type": "cloze",
+          "prompt": "Die weltberühmte deutsche Hochschule für Architektur und Design der 1920er-Jahre, gegründet von Walter Gropius, hieß {{Bauhaus}}.",
+          "answer": "Bauhaus",
+          "choices": ["Bauhaus", "Werkbund", "Jugendstil", "Secession"],
+          "explanation": "Von Weimar über Dessau bis Berlin revolutionierte das Bauhaus modernes Design (‚Form follows function‘)."
+        },
+        {
+          "id": "zk-1-s4",
+          "type": "tf",
+          "statement": "Mit dem Artikel 48 der Weimarer Verfassung konnte der Reichspräsident in Notlagen per Notverordnung am Parlament vorbei regieren.",
+          "answer": true,
+          "explanation": "Richtig! Dieser ‚Notverordnungsartikel‘ war als Schutz gedacht, höhlte ab 1930 aber das Parlament aus und ebnete dem Ende der Demokratie den Weg."
+        },
+        {
+          "id": "zk-1-s5",
+          "type": "mc",
+          "question": "Mit welcher neuen Währung wurde im November 1923 die deutsche Hyperinflation gestoppt?",
+          "options": [
+            "Deutsche Mark",
+            "Rentenmark",
+            "Goldfranc",
+            "Reichstaler"
+          ],
+          "answer": 1,
+          "explanation": "1 Rentenmark entsprach einer Billion alter Papiermark – das Vertrauen in die Währung kehrte überraschend schnell zurück."
+        }
+      ]
+    },
+    {
+      "id": "zk-2",
+      "title": "2. Weltwirtschaftskrise 1929 & Diktaturen",
+      "subtitle": "Wall-Street-Crash, New Deal, Faschismus & Stalinismus",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Der New Yorker Börsencrash im Oktober 1929 löste eine globale Wirtschaftskrise mit Massenarbeitslosigkeit aus.",
+        "US-Präsident Franklin D. Roosevelt bekämpfte die Krise demokratisch mit dem ‚New Deal‘.",
+        "In Italien (Mussolini), der UdSSR (Stalin) und Deutschland (Hitler) verdrängten totalitäre Diktaturen Demokratie und Freiheit."
+      ],
+      "steps": [
+        {
+          "id": "zk-2-s1",
+          "type": "fact",
+          "eyebrow": "Oktober 1929",
+          "title": "Wenn New York niest, bekommt die Welt Lungenentzündung",
+          "body": "Am **24. Oktober 1929** (‚Schwarzer Donnerstag‘ in den USA, wegen Zeitverschiebung in Europa oft ‚**Schwarzer Freitag**‘ genannt) brachen die Kurse an der Wall Street ein. US-Banken zogen blitzartig ihre Kredite aus Europa ab. In Deutschland stieg die Arbeitslosigkeit auf über **6 Millionen** – Millionen Menschen verloren das Vertrauen in demokratische Parteien.",
+          "callout": "Während die USA unter Franklin D. Roosevelt mit staatlichen Arbeitsprogrammen (‚New Deal‘) demokratisch blieben, radikalisierten sich große Teile Europas."
+        },
+        {
+          "id": "zk-2-s2",
+          "type": "mc",
+          "question": "Wie hieß das große Reform- und Konjunkturprogramm von US-Präsident Franklin D. Roosevelt ab 1933 gegen die Weltwirtschaftskrise?",
+          "options": [
+            "Marshallplan",
+            "New Deal",
+            "Fair Trade Act",
+            "Dawes-Plan"
+          ],
+          "answer": 1,
+          "explanation": "Der ‚New Deal‘ schuf Sozialversicherungen, Bankenaufsicht und riesige Infrastrukturprojekte (wie Staudämme und Straßen)."
+        },
+        {
+          "id": "zk-2-s3",
+          "type": "tf",
+          "statement": "Benito Mussolini kam in Italien bereits 1922 – also elf Jahre vor Adolf Hitler in Deutschland – an die Macht.",
+          "answer": true,
+          "explanation": "Richtig! Nach dem ‚Marsch auf Rom‘ im Oktober 1922 errichtete Mussolini die erste faschistische Diktatur Europas."
+        },
+        {
+          "id": "zk-2-s4",
+          "type": "cloze",
+          "prompt": "In der Sowjetunion setzte Josef Stalin ab 1928 gewaltsam die Zwangskollektivierung der Landwirtschaft und {{Fünfjahrespläne}} zur Schwerindustrialisierung durch.",
+          "answer": "Fünfjahrespläne",
+          "choices": ["Fünfjahrespläne", "Freihandelszonen", "Bodenreformen", "Gewerkschaften"],
+          "explanation": "Die Zwangskollektivierung löste 1932/33 u. a. in der Ukraine eine verheerende Hungersnot (Holodomor) mit Millionen Toten aus."
+        },
+        {
+          "id": "zk-2-s5",
+          "type": "mc",
+          "question": "Was geschah während der ‚Prohibition‘ in den USA (1920–1933)?",
+          "options": [
+            "Ein landesweites Verbot von Herstellung, Transport und Verkauf von Alkohol",
+            "Ein Verbot von privatem Autoverkehr in Großstädten",
+            "Die Schließung der New Yorker Börse",
+            "Die Abschaffung der Einkommensteuer"
+          ],
+          "answer": 0,
+          "explanation": "Typischer Trivial-Pursuit-Klassiker! Die Prohibition führte ungewollt zum Aufblühen illegaler Bars (Speakeasies) und des organisierten Verbrechens (Al Capone)."
+        }
+      ]
+    },
+    {
+      "id": "wk-3",
+      "title": "3. NS-Machtübernahme, Appeasement & 1939",
+      "subtitle": "1933 bis zum Hitler-Stalin-Pakt und Überfall auf Polen",
+      "durationMinutes": 5,
+      "takeaways": [
+        "Nach dem Reichstagsbrand und dem Ermächtigungsgesetz 1933 schalteten die Nationalsozialisten alle Parteien und Medien gleich.",
+        "Die Appeasement-Politik Westeuropas (Münchner Abkommen 1938) konnte Hitlers Expansionskurs nicht stoppen.",
+        "Mit dem geheimen Hitler-Stalin-Pakt und dem Überfall auf Polen am 1. September 1939 begann der 2. Weltkrieg."
+      ],
+      "steps": [
+        {
+          "id": "wk-3-s1",
+          "type": "fact",
+          "eyebrow": "Die Zwischenkriegszeit endet",
+          "title": "Scheitern der Beschwichtigung",
+          "body": "Nach der **Machtübernahme der Nationalsozialisten 1933** rüstete Deutschland massiv auf. Westmächte wie Großbritannien und Frankreich versuchten zunächst mit **Appeasement** (Zugeständnissen), einen neuen großen Krieg zu verhindern – etwa im **Münchner Abkommen 1938**, das die Zerschlagung der Tschechoslowakei ermöglichte.",
+          "callout": "Am 23. August 1939 schockierten Hitler und Stalin die Welt mit dem geheimen Hitler-Stalin-Pakt – darin teilten sie Osteuropa in Interessensphären auf."
+        },
+        {
+          "id": "wk-3-s2",
+          "type": "mc",
+          "question": "Mit welchem Ereignis begann am 1. September 1939 der Zweite Weltkrieg in Europa?",
+          "options": [
+            "Dem Angriff Japans auf Pearl Harbor",
+            "Dem deutschen Überfall auf Polen",
+            "Der Besetzung von Paris",
+            "Der Luftschlacht um England"
+          ],
+          "answer": 1,
+          "explanation": "Am 1. September 1939 griff die Wehrmacht Polen an. Zwei Tage später erklärten Großbritannien und Frankreich Deutschland den Krieg."
+        },
+        {
+          "id": "wk-3-s3",
+          "type": "fact",
+          "eyebrow": "Generalprobe in Spanien",
+          "title": "Spanischer Bürgerkrieg (1936–1939)",
+          "body": "Schon drei Jahre vor 1939 prallten die Ideologien Europas im **Spanischen Bürgerkrieg** aufeinander: Faschistische Putschisten unter General **Francisco Franco** erhielten Militärhilfe von Hitler (Legion Condor) und Mussolini, während die spanische Republik von der Sowjetunion und Internationalen Brigaden unterstützt wurde.",
+          "callout": "Die Bombardierung der baskischen Stadt Guernica (1937) inspirierte Pablo Picasso zu seinem berühmtesten Gemälde."
+        },
+        {
+          "id": "wk-3-s4",
+          "type": "tf",
+          "statement": "Großbritannien kapitulierte im Sommer 1940 kurz nach der Niederlage Frankreichs.",
+          "answer": false,
+          "explanation": "Falsch! Unter Winston Churchill lehnte Großbritannien jedes Friedensangebot ab und wehrte die Angriffe der deutschen Luftwaffe mithilfe von Radar und der Royal Air Force ab."
+        },
+        {
+          "id": "wk-3-s5",
+          "type": "order",
+          "question": "Ordne diese Eskalationsschritte bis 1941 chronologisch:",
+          "items": [
+            "Münchner Abkommen (1938)",
+            "Überfall auf Polen (Sept. 1939)",
+            "Deutscher Angriff auf die Sowjetunion (Juni 1941)",
+            "Japanischer Angriff auf Pearl Harbor (Dez. 1941)"
+          ],
+          "explanation": "Zwischen dem Münchner Abkommen und dem globalen Kriegseintritt der USA Ende 1941 lagen gut drei Jahre."
+        },
+        {
+          "id": "wk-3-s6",
+          "type": "cloze",
+          "prompt": "Das Bündnis aus Deutschland, Italien und Japan wurde im Zweiten Weltkrieg als die {{Achsenmächte}} bezeichnet.",
+          "answer": "Achsenmächte",
+          "choices": ["Achsenmächte", "Entente", "Alliierten", "Mittelmächte"],
+          "explanation": "Ihnen gegenüber stand die Anti-Hitler-Koalition der Alliierten, angeführt von Großbritannien, der Sowjetunion und den USA."
+        },
+        {
+          "id": "zk-3-s7",
+          "type": "mc",
+          "question": "Welcher britische Premierminister kehrte 1938 nach dem Münchner Abkommen mit dem berühmten Satz ‚Peace for our time‘ nach London zurück?",
+          "options": [
+            "Winston Churchill",
+            "Neville Chamberlain",
+            "Clement Attlee",
+            "David Lloyd George"
+          ],
+          "answer": 1,
+          "explanation": "Neville Chamberlain war das Gesicht der Appeasement-Politik; im Mai 1940 löste ihn Winston Churchill ab."
+        }
+      ]
+    }
+  ]
+}

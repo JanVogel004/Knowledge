@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ProgressStore } from '../app/js/storage.js';
+import { ProgressStore, normalizeState } from '../app/js/storage.js';
 import { computeStreak, computeTopicProgress, computeGlobalStats } from '../app/js/stats.js';
+import { buildTrivialPursuitMatch } from '../app/js/catalog.js';
 
 function makeMemoryStorage() {
   const map = new Map();
@@ -84,4 +85,55 @@ test('Stats: Streak und 7-Tage-Aktivität werden korrekt berechnet', () => {
   assert.equal(gStats.streak, 3);
   assert.equal(gStats.todayCount, 5);
   assert.equal(gStats.last7Days.length, 7);
+});
+
+test('Migration: Alter Weltkriege-Lernstand bleibt beim Split auf 3 Themen erhalten', () => {
+  const legacy = normalizeState({
+    xp: 120,
+    lastTopicSlug: 'weltkriege',
+    lastLessonId: 'wk-3',
+    completedLessons: {
+      'wk-1': { topicSlug: 'weltkriege', bestAccuracy: 100, completions: 1 },
+      'wk-3': { topicSlug: 'weltkriege', bestAccuracy: 80, completions: 1 },
+      'wk-4': { topicSlug: 'weltkriege', bestAccuracy: 90, completions: 1 },
+    },
+    answeredSteps: {
+      'wk-1-s2': { topicSlug: 'weltkriege', lessonId: 'wk-1', correct: true, attempts: 1, correctCount: 1 },
+      'wk-4-s2': { topicSlug: 'weltkriege', lessonId: 'wk-4', correct: true, attempts: 1, correctCount: 1 },
+    },
+  });
+
+  assert.equal(legacy.xp, 120);
+  assert.equal(legacy.lastTopicSlug, 'zwischenkriegszeit');
+  assert.equal(legacy.completedLessons['wk-1'].topicSlug, 'erster-weltkrieg');
+  assert.equal(legacy.completedLessons['wk-3'].topicSlug, 'zwischenkriegszeit');
+  assert.equal(legacy.completedLessons['wk-4'].topicSlug, 'zweiter-weltkrieg');
+  assert.equal(legacy.answeredSteps['wk-1-s2'].topicSlug, 'erster-weltkrieg');
+  assert.equal(legacy.answeredSteps['wk-4-s2'].topicSlug, 'zweiter-weltkrieg');
+});
+
+test('Trivial Pursuit Match: zieht 1 Frage je Wissensecke plus Masterfrage', () => {
+  const tpCats = [
+    { id: 'erdkunde', label: 'Erdkunde', color: '#38bdf8', icon: '🩵' },
+    { id: 'geschichte', label: 'Geschichte', color: '#facc15', icon: '💛' },
+  ];
+  const topics = [
+    {
+      slug: 't1',
+      title: 'Geo',
+      tpCategory: 'erdkunde',
+      lessons: [{ id: 'l1', title: 'L1', steps: [{ id: 'q1', type: 'mc' }, { id: 'q2', type: 'tf' }] }],
+    },
+    {
+      slug: 't2',
+      title: 'Hist',
+      tpCategory: 'geschichte',
+      lessons: [{ id: 'l2', title: 'L2', steps: [{ id: 'q3', type: 'mc' }, { id: 'q4', type: 'cloze' }] }],
+    },
+  ];
+  const match = buildTrivialPursuitMatch(topics, tpCats);
+  assert.equal(match.length, 3);
+  assert.equal(match[0]._tpMeta.id, 'erdkunde');
+  assert.equal(match[1]._tpMeta.id, 'geschichte');
+  assert.equal(match[2]._tpMeta.id, 'master');
 });

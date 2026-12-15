@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="ft-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="55%" stop-color="#831843"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    </defs>
+  
+    <rect width="800" height="450" fill="url(#ft-bg)"/>
+    <!-- Cinema spotlight beams -->
+    <polygon points="400,450 180,0 320,0" fill="#fde047" opacity="0.14"/>
+    <polygon points="400,450 480,0 620,0" fill="#fde047" opacity="0.14"/>
+    <!-- Clapperboard -->
+    <g transform="translate(270 245) rotate(-6)">
+      <rect x="-110" y="-65" width="220" height="145" rx="14" fill="#0f172a" stroke="#f8fafc" stroke-width="4"/>
+      <rect x="-110" y="-95" width="220" height="34" rx="6" fill="#f8fafc"/>
+      <polygon points="-85,-95 -55,-95 -75,-61 -105,-61" fill="#0f172a"/>
+      <polygon points="-25,-95 5,-95 -15,-61 -45,-61" fill="#0f172a"/>
+      <polygon points="35,-95 65,-95 45,-61 15,-61" fill="#0f172a"/>
+      <polygon points="-22,-15 36,16 -22,47" fill="#f43f5e"/>
+    </g>
+    <!-- Golden Award Star -->
+    <g transform="translate(560 225)">
+      <circle r="86" fill="#fde047" opacity="0.18"/>
+      <polygon points="0,-68 19,-22 68,-18 30,14 42,64 0,37 -42,64 -30,14 -68,-18 -19,-22" fill="#facc15"/>
+    </g>
+    
+</svg>

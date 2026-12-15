@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="zwk-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#1e1b2e"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="zwk-beam" x1="0" y1="1" x2="0.4" y2="0">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+    </linearGradient>
+    </defs>
+  
+    <rect width="800" height="450" fill="url(#zwk-bg)"/>
+    <polygon points="100,450 280,0 365,0 160,450" fill="url(#zwk-beam)"/>
+    <polygon points="645,450 455,0 530,0 715,450" fill="url(#zwk-beam)"/>
+    <!-- Radar & Enigma rotor rings -->
+    <g transform="translate(220 185)" stroke="#38bdf8" fill="none" opacity="0.55">
+      <circle r="78" stroke-width="3"/>
+      <circle r="52" stroke-width="2" stroke-dasharray="7 5"/>
+      <circle r="24" stroke-width="2"/>
+      <line x1="0" y1="0" x2="58" y2="-48" stroke="#fde047" stroke-width="3"/>
+    </g>
+    <!-- Stylized naval horizon & peace globe silhouette -->
+    <g transform="translate(560 185)" stroke="#f8fafc" stroke-width="2.5" fill="none" opacity="0.72">
+      <circle r="76"/>
+      <ellipse rx="38" ry="76"/>
+      <line x1="-76" y1="0" x2="76" y2="0"/>
+      <line x1="-66" y1="-38" x2="66" y2="-38"/>
+      <line x1="-66" y1="38" x2="66" y2="38"/>
+    </g>
+    <!-- Ocean & coastal silhouette -->
+    <path d="M0 335 Q160 315 320 335 T640 335 T800 335 L800 450 L0 450 Z" fill="#1e293b"/>
+    <path d="M0 380 L800 380 L800 450 L0 450 Z" fill="#0f172a"/>
+    
+</svg>
