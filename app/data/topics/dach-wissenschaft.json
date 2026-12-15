@@ -1,0 +1,146 @@
+{
+  "slug": "dach-wissenschaft",
+  "title": "DACH-Erfinder & Forschung",
+  "subtitle": "Röntgen, Konrad Zuse, Benz, Diesel, Lise Meitner & Hedy Lamarr",
+  "category": "natur-technik",
+  "tpCategory": "wissenschaft-technik",
+  "accent": "#22c55e",
+  "image": "./assets/topics/dach-wissenschaft.svg",
+  "intro": "Die grüne Trivial-Pursuit-Kategorie mit DACH-Fokus (💚 Wissenschaft & Technik): Wer baute 1941 den ersten funktionsfähigen Computer, wer erhielt den allerersten Physik-Nobelpreis, und welche Hollywood-Diva aus Wien legte Grundlagen für WLAN?",
+  "lessons": [
+    {
+      "id": "de-wis-1",
+      "title": "1. Nobelpreise & Physik-Pioniere",
+      "subtitle": "Wilhelm Conrad Röntgen, Max Planck, Lise Meitner & Otto Hahn",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Wilhelm Conrad Röntgen entdeckte 1895 die Röntgenstrahlen und erhielt 1901 den allerersten Nobelpreis für Physik.",
+        "Max Planck begründete 1900 die Quantenphysik (Plancksches Wirkungsquantum).",
+        "Otto Hahn und Fritz Straßmann entdeckten 1938 die Kernspaltung – Lise Meitner lieferte die physikalische Erklärung."
+      ],
+      "steps": [
+        {
+          "id": "de-wis-1-s1",
+          "type": "fact",
+          "eyebrow": "Trivial Pursuit Grün (DACH)",
+          "title": "Der allererste Physik-Nobelpreis ging nach Würzburg",
+          "body": "Am 8. November **1895** entdeckte **Wilhelm Conrad Röntgen** in Würzburg unsichtbare Strahlen, die Gewebe durchdrangen und Knochen auf Fotoplatten zeigten – er verzichtete bewusst auf ein Patent, damit die ganze Welt sie nutzen konnte, und erhielt **1901** den allerersten **Physik-Nobelpreis**. 1938 gelang **Otto Hahn** und **Fritz Straßmann** in Berlin die erste **Kernspaltung**, die ihre emigrierte Kollegin **Lise Meitner** theoretisch erklärte.",
+          "callout": "Nach Lise Meitner wurde 1997 sogar das chemische Element 109 benannt: **Meitnerium (Mt)**!"
+        },
+        {
+          "id": "de-wis-1-s2",
+          "type": "mc",
+          "question": "Wer erhielt im Jahr 1901 den allerersten Nobelpreis für Physik?",
+          "options": ["Albert Einstein", "Wilhelm Conrad Röntgen", "Max Planck", "Werner Heisenberg"],
+          "answer": 1,
+          "explanation": "Röntgen entdeckte die nach ihm benannten X-Strahlen (Röntgenstrahlen). Einstein erhielt den Nobelpreis 1921 (für den photoelektrischen Effekt)."
+        },
+        {
+          "id": "de-wis-1-s3",
+          "type": "cloze",
+          "prompt": "Die österreichisch-schwedische Physikerin {{Lise Meitner}} lieferte 1938/39 zusammen mit Otto Frisch die erste physikalische Erklärung der Kernspaltung.",
+          "answer": "Lise Meitner",
+          "choices": ["Lise Meitner", "Marie Curie", "Emmy Noether", "Rosalind Franklin"],
+          "explanation": "Obwohl sie 48-mal für den Nobelpreis nominiert wurde, erhielt ihn 1944 allein Otto Hahn – heute gilt das als eines der größten Versäumnisse des Komitees."
+        },
+        {
+          "id": "de-wis-1-s4",
+          "type": "mc",
+          "question": "Welcher deutsche Mediziner entdeckte 1882 den Erreger der Tuberkulose und gilt als Mitbegründer der modernen Bakteriologie?",
+          "options": ["Robert Koch", "Sigmund Freud", "Paul Ehrlich", "Emil von Behring"],
+          "answer": 0,
+          "explanation": "Nach ihm ist heute das Robert Koch-Institut (RKI) in Berlin benannt; 1905 erhielt er den Medizin-Nobelpreis."
+        }
+      ]
+    },
+    {
+      "id": "de-wis-2",
+      "title": "2. Auto, Computer & Geniestreiche",
+      "subtitle": "Carl Benz 1886, Rudolf Diesel, Konrad Zuse Z3 & Hedy Lamarr",
+      "durationMinutes": 5,
+      "takeaways": [
+        "1886 meldete Carl Benz den ersten praxistauglichen Motorwagen zum Patent an; seine Frau Bertha Benz unternahm 1888 die erste Fernfahrt.",
+        "Konrad Zuse stellte 1941 in Berlin mit der Z3 den ersten vollautomatischen, frei programmierbaren binären Rechner der Welt fertig.",
+        "Die Wiener Schauspielerin Hedy Lamarr entwickelte 1942 ein Frequenzsprungverfahren – ein Grundprinzip für Bluetooth & WLAN!"
+      ],
+      "steps": [
+        {
+          "id": "de-wis-2-s1",
+          "type": "fact",
+          "eyebrow": "Meilensteine der Technik",
+          "title": "Bertha Benz, der Z3-Rechner und eine Hollywood-Erfinderin",
+          "body": "Ohne **Bertha Benz** hätte kaum jemand an das Auto geglaubt: 1888 fuhr sie heimlich mit ihren Söhnen 106 km von Mannheim nach Pforzheim – die erste Überlandfahrt der Geschichte (und kaufte unterwegs Benzin in der Apotheke!). 1941 baute **Konrad Zuse** in Berlin den Computer **Z3**. Und die aus Wien stammende Hollywood-Schauspielerin **Hedy Lamarr** patentierte 1942 ein abhörsicheres **Frequenzsprungverfahren**, auf dem später Funktechniken wie Bluetooth und WLAN aufbauten.",
+          "callout": "Auch **Aspirin** (Acetylsalicylsäure) wurde 1897 im deutschen Labor bei Bayer (Felix Hoffmann / Arthur Eichengrün) erstmals rein synthetisiert!"
+        },
+        {
+          "id": "de-wis-2-s2",
+          "type": "mc",
+          "question": "Welcher deutsche Bauingenieur stellte 1941 in Berlin mit der ‚Z3‘ den ersten funktionsfähigen, vollautomatisch programmierbaren Computer der Welt vor?",
+          "options": ["Werner von Siemens", "Konrad Zuse", "Heinz Nixdorf", "Wernher von Braun"],
+          "answer": 1,
+          "explanation": "Die Z3 arbeitete bereits im Binärsystem mit rund 2.600 Telefonrelais."
+        },
+        {
+          "id": "de-wis-2-s3",
+          "type": "mc",
+          "question": "Welche in Wien geborene Hollywood-Schauspielerin entwickelte 1942 das Frequenzsprungverfahren mit, das als Vorläufer moderner Funktechnik (WLAN/Bluetooth) gilt?",
+          "options": ["Marlene Dietrich", "Romy Schneider", "Hedy Lamarr", "Senta Berger"],
+          "answer": 2,
+          "explanation": "Zusammen mit dem Komponisten George Antheil entwarf sie das System ursprünglich zur abhörsicheren Funksteuerung von Torpedos."
+        },
+        {
+          "id": "de-wis-2-s4",
+          "type": "cloze",
+          "prompt": "Der deutsche Ingenieur {{Rudolf Diesel}} patentierte 1892 den nach ihm benannten Selbstzündungsmotor.",
+          "answer": "Rudolf Diesel",
+          "choices": ["Rudolf Diesel", "Nicolaus Otto", "Gottlieb Daimler", "Felix Wankel"],
+          "explanation": "Nicolaus Otto entwickelte den Viertakt-Ottomotor (Benziner), Felix Wankel den Kreiskolbenmotor."
+        }
+      ]
+    },
+    {
+      "id": "de-wis-3",
+      "title": "3. Entdecker & Alltagserfindungen aus DACH",
+      "subtitle": "Alexander von Humboldt, Johannes Kepler, Kaffeefilter & Buchdruck",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Johannes Kepler entdeckte um 1609 die drei Gesetze der elliptischen Planetenbahnen.",
+        "Alexander von Humboldt begründete die moderne Klimatologie und Ökologie auf seinen Forschungsreisen durch Südamerika.",
+        "Melitta Bentz erfand 1908 in Dresden den Papier-Kaffeefilter; die Schweizer Firma Victorinox das weltbekannte Taschenmesser."
+      ],
+      "steps": [
+        {
+          "id": "de-wis-3-s1",
+          "type": "fact",
+          "eyebrow": "Geniale Ideen für die Welt",
+          "title": "Von den Planetenbahnen bis zum Kaffeefilter",
+          "body": "Der Astronom **Johannes Kepler** bewies, dass Planeten keine perfekten Kreise, sondern **Ellipsen** um die Sonne ziehen. **Alexander von Humboldt** war im 19. Jahrhundert der berühmteste Naturforscher der Welt – nach ihm sind Meeresströmungen, Pinguine und Universitäten benannt. Und im Alltag erfand **Melitta Bentz** 1908 mit einem Löschblatt aus dem Schulheft ihres Sohnes den **Papier-Kaffeefilter**!",
+          "callout": "Auch der **Klettverschluss** (Velcro) ist eine DACH-Erfindung: Der Schweizer Ingenieur **George de Mestral** schaute sich 1941 nach einem Spaziergang Kletten im Fell seines Hundes unter dem Mikroskop an!"
+        },
+        {
+          "id": "de-wis-3-s2",
+          "type": "mc",
+          "question": "Welche berühmte Alltagserfindung inspirierte 1941 den Schweizer Ingenieur George de Mestral, nachdem er Kletten aus dem Fell seines Hundes untersuchte?",
+          "options": ["Der Reißverschluss", "Der Klettverschluss", "Das Schweizer Taschenmesser", "Das Tesafilm"],
+          "answer": 1,
+          "explanation": "Ein Paradebeispiel für ‚Bionik‘ – das Abschauen genialer Lösungen aus der Natur."
+        },
+        {
+          "id": "de-wis-3-s3",
+          "type": "cloze",
+          "prompt": "Der Astronom {{Johannes Kepler}} entdeckte Anfang des 17. Jahrhunderts, dass sich Planeten auf elliptischen Bahnen um die Sonne bewegen.",
+          "answer": "Johannes Kepler",
+          "choices": ["Johannes Kepler", "Galileo Galilei", "Tycho Brahe", "Isaac Newton"],
+          "explanation": "Die drei Keplerschen Gesetze gelten bis heute in der Raumfahrt."
+        },
+        {
+          "id": "de-wis-3-s4",
+          "type": "tf",
+          "statement": "Der kalte ‚Humboldtstrom‘ vor der Westküste Südamerikas ist nach dem deutschen Naturforscher Alexander von Humboldt benannt.",
+          "answer": true,
+          "explanation": "Richtig! Humboldt erforschte ab 1799 fünf Jahre lang Süd- und Mittelamerika."
+        }
+      ]
+    }
+  ]
+}

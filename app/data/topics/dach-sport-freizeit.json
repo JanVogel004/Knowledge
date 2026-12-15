@@ -1,0 +1,155 @@
+{
+  "slug": "dach-sport-freizeit",
+  "title": "DACH-Sport, Ski & Kultspiele",
+  "subtitle": "Bundesliga 1963, Vierschanzentournee, Streif, Skat, Reinheitsgebot & Sachertorte",
+  "category": "sport",
+  "tpCategory": "sport-vergnuegen",
+  "accent": "#ea580c",
+  "image": "./assets/topics/dach-sport-freizeit.svg",
+  "intro": "Die orange Trivial-Pursuit-Kategorie für Deutschland, Österreich & Schweiz (🧡 Sport & Vergnügen): Wer wurde erster Bundesliga-Meister, welche 4 Orte bilden die Vierschanzentournee, und wer erfand ‚Mensch ärgere Dich nicht‘?",
+  "lessons": [
+    {
+      "id": "de-sp-1",
+      "title": "1. Fußball-Klassiker im DACH-Raum",
+      "subtitle": "Bundesliga 1963, Cordoba 1978, Gerd Müller & Rekorde",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die deutsche Fußball-Bundesliga startete 1963 – erster Meister wurde der 1. FC Köln (1964).",
+        "Bei der WM 1978 besiegte Österreich Deutschland im legendären ‚Wunder von Cordoba‘ mit 3:2 (Hans Krankl).",
+        "Robert Lewandowski brach 2021 Gerd Müllers jahrzehntelangen 40-Tore-Saisonrekord (41 Tore)."
+      ],
+      "steps": [
+        {
+          "id": "de-sp-1-s1",
+          "type": "fact",
+          "eyebrow": "Trivial Pursuit Orange (DACH)",
+          "title": "1963, Cordoba und ‚I wer narrisch!‘",
+          "body": "Als **1963** die deutsche **Fußball-Bundesliga** startete, war der FC Bayern München kurioserweise noch gar nicht dabei – erster Meister 1964 wurde der **1. FC Köln**. In Österreich kennt jedes Kind den 21. Juni **1978**: Bei der WM in Argentinien schoss **Hans Krankl** das 3:2 gegen Deutschland (‚**Wunder von Cordoba**‘), kommentiert von Edi Finger mit dem legendären Ausruf *‚I wer narrisch!‘*.",
+          "callout": "Wer ist Rekordmeister in Österreich? Der **SK Rapid Wien** (32 Titel). In der Schweiz führt der **Grasshopper Club Zürich** (27 Titel)."
+        },
+        {
+          "id": "de-sp-1-s2",
+          "type": "mc",
+          "question": "Welcher Verein gewann 1964 die allererste Saison der neu gegründeten deutschen Fußball-Bundesliga?",
+          "options": ["FC Bayern München", "1. FC Köln", "Hamburger SV", "Borussia Dortmund"],
+          "answer": 1,
+          "explanation": "Der 1. FC Köln wurde mit sechs Punkten Vorsprung erster Bundesliga-Meister; der FC Bayern stieg erst 1965 auf."
+        },
+        {
+          "id": "de-sp-1-s3",
+          "type": "cloze",
+          "prompt": "Beim legendären 3:2-Sieg Österreichs über Deutschland bei der WM 1978 (‚Wunder von {{Cordoba}}‘) erzielte Hans Krankl den Siegtreffer.",
+          "answer": "Cordoba",
+          "choices": ["Cordoba", "Bern", "Wien", "Basel"],
+          "explanation": "Es war der erste Pflichtspielsieg Österreichs gegen Deutschland seit 47 Jahren."
+        },
+        {
+          "id": "de-sp-1-s4",
+          "type": "mc",
+          "question": "Welcher deutsche Basketballer führte 2011 die Dallas Mavericks zur NBA-Meisterschaft und wurde Finals-MVP?",
+          "options": ["Detlef Schrempf", "Dirk Nowitzki", "Dennis Schröder", "Franz Wagner"],
+          "answer": 1,
+          "explanation": "2023 führte dann Dennis Schröder Deutschland als Kapitän zum ersten Basketball-Weltmeistertitel!"
+        }
+      ]
+    },
+    {
+      "id": "de-sp-2",
+      "title": "2. Wintersport-Legenden: Vierschanzentournee & Streif",
+      "subtitle": "Oberstdorf bis Bischofshofen, Kitzbühel, Niki Lauda & Boris Becker",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die vier Stationen der Vierschanzentournee sind: Oberstdorf, Garmisch-Partenkirchen, Innsbruck (Bergisel) und Bischofshofen.",
+        "Die ‚Streif‘ am Hahnenkamm in Kitzbühel (Tirol) gilt als schwierigste Skiabfahrt der Welt.",
+        "Boris Becker gewann 1985 mit erst 17 Jahren als jüngster Spieler aller Zeiten Wimbledon."
+      ],
+      "steps": [
+        {
+          "id": "de-sp-2-s1",
+          "type": "fact",
+          "eyebrow": "Alpen- & Sportgeschichte",
+          "title": "Vier Schanzen, eine legendäre Abfahrt & ein 17-Jähriger in Wimbledon",
+          "body": "Zwischen Weihnachten und Dreikönig blickt der ganze DACH-Raum auf die **Vierschanzentournee**: **Oberstdorf → Garmisch-Partenkirchen → Innsbruck → Bischofshofen**. Nur drei Springer gewannen bislang alle vier Springen einer Tournee (Sven Hannawald, Kamil Stoch, Ryōyū Kobayashi). Auf Alpinski ist die **Streif in Kitzbühel** (mit der ‚Mausefalle‘, bis 85 % Gefälle!) das härteste Rennen der Welt.",
+          "callout": "Auf der Rennstrecke holte der Österreicher **Niki Lauda** drei Formel-1-WM-Titel (1975, 1977, 1984) – inklusive eines unglaublichen Comebacks nur 42 Tage nach seinem schweren Feuerunfall am Nürburgring 1976!"
+        },
+        {
+          "id": "de-sp-2-s2",
+          "type": "order",
+          "question": "Bringe die vier Austragungsorte der Vierschanzentournee in die traditionelle Reihenfolge:",
+          "items": [
+            "Oberstdorf (Auftakt)",
+            "Garmisch-Partenkirchen (Neujahrsspringen)",
+            "Innsbruck / Bergisel",
+            "Bischofshofen (Dreikönigsfinale)"
+          ],
+          "explanation": "Zwei Stationen in Bayern, zwei in Österreich (Tirol und Salzburg)."
+        },
+        {
+          "id": "de-sp-2-s3",
+          "type": "mc",
+          "question": "Wie heißt die weltberühmte, extrem steile Skiabfahrt am Hahnenkamm in Kitzbühel?",
+          "options": ["Lauberhorn", "Streif", "Kandahar", "Saslong"],
+          "answer": 1,
+          "explanation": "Das Lauberhorn liegt in Wengen (Schweiz), die Kandahar in Garmisch-Partenkirchen und die Saslong in Gröden (Südtirol)."
+        },
+        {
+          "id": "de-sp-2-s4",
+          "type": "tf",
+          "statement": "Boris Becker gewann 1985 im Alter von 17 Jahren als erster Deutscher und jüngster Spieler überhaupt das Herreneinzel in Wimbledon.",
+          "answer": true,
+          "explanation": "Richtig! Ein unvergessener Meilenstein der deutschen Sportgeschichte."
+        }
+      ]
+    },
+    {
+      "id": "de-sp-3",
+      "title": "3. Vergnügen DACH: Kultspiele, Bier & Kulinarik",
+      "subtitle": "Mensch ärgere Dich nicht, Skat, Reinheitsgebot 1516 & Sachertorte",
+      "durationMinutes": 4,
+      "takeaways": [
+        "‚Mensch ärgere Dich nicht‘ wurde 1907/08 von Josef Friedrich Schmidt in München entwickelt (über 100 Mio. Mal verkauft).",
+        "Im deutschen Kartenspiel Skat wird mit 32 Karten (7 bis Ass) gespielt – die vier Buben sind die höchsten Trümpfe.",
+        "Das bayerische Reinheitsgebot von 1516 erlaubte ursprünglich nur Wasser, Gerste und Hopfen (Hefe war biologisch noch unbekannt)."
+      ],
+      "steps": [
+        {
+          "id": "de-sp-3-s1",
+          "type": "fact",
+          "eyebrow": "Spiel, Genuss & Tradition",
+          "title": "32 Skatkarten, 1516 und Marillenmarmelade",
+          "body": "Trivial Pursuit ‚Vergnügen‘ liebt Traditionen: Das **bayerische Reinheitsgebot** wurde am **23. April 1516** in Ingolstadt erlassen (Wasser, Gerste, Hopfen – Hefe kam erst nach ihrer Entdeckung hinzu). Die berühmte Wiener **Sachertorte** (erfunden 1832 vom erst 16-jährigen Lehrling Franz Sacher) wird klassisch mit **Marillenmarmelade** (Aprikose) bestrichen. Und das klassische **Skatblatt** zählt genau **32 Karten**.",
+          "callout": "Welcher Bube ist beim Skat die allerhöchste Karte? Der **Kreuz-Bube** (im deutschen Blatt: Eichel-Unter)!"
+        },
+        {
+          "id": "de-sp-3-s2",
+          "type": "mc",
+          "question": "Welche drei Zutaten nannte das bayerische Reinheitsgebot für Bier aus dem Jahr 1516 ursprünglich?",
+          "options": [
+            "Wasser, Weizen und Hefe",
+            "Wasser, Gerste und Hopfen",
+            "Wasser, Malz und Zucker",
+            "Wasser, Roggen und Kräuter"
+          ],
+          "answer": 1,
+          "explanation": "Die Rolle der Hefe bei der Gärung entdeckte erst Louis Pasteur über 300 Jahre später!"
+        },
+        {
+          "id": "de-sp-3-s3",
+          "type": "mc",
+          "question": "Mit welcher Marmelade wird die echte Wiener Sachertorte traditionell bestrichen?",
+          "options": ["Erdbeermarmelade", "Marillenmarmelade (Aprikose)", "Himbeermarmelade", "Kirschmarmelade"],
+          "answer": 1,
+          "explanation": "Franz Sacher kreierte die Torte 1832 für Fürst Metternich, als der Chefkoch krank war."
+        },
+        {
+          "id": "de-sp-3-s4",
+          "type": "cloze",
+          "prompt": "Das klassische deutsche Kartenspiel {{Skat}} entstand um 1820 im thüringischen Altenburg und wird zu dritt mit 32 Karten gespielt.",
+          "answer": "Skat",
+          "choices": ["Skat", "Bridge", "Rommé", "Canasta"],
+          "explanation": "Die zwei verdeckten Karten in der Mitte heißen ‚der Skat‘ – nach ihnen ist das ganze Spiel benannt."
+        }
+      ]
+    }
+  ]
+}

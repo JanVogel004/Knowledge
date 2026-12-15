@@ -783,7 +783,9 @@ function renderPlayerSummary() {
   `;
 
   if (p.mode === 'tp-match') {
-    $('#sum-tp-again').addEventListener('click', startTrivialPursuitMatch);
+    $('#sum-tp-again').addEventListener('click', () =>
+      startTrivialPursuitMatch(p.title.includes('DACH'))
+    );
   }
 
   if (nextLesson) {
@@ -798,10 +800,15 @@ function renderPlayerSummary() {
   });
 }
 
-function startTrivialPursuitMatch() {
-  const questions = buildTrivialPursuitMatch(appState.topics, appState.catalog?.tpCategories || []);
+function startTrivialPursuitMatch(dachOnly = false) {
+  const pool = dachOnly
+    ? appState.topics.filter((t) => t.slug.startsWith('dach-'))
+    : appState.topics;
+  const questions = buildTrivialPursuitMatch(pool, appState.catalog?.tpCategories || []);
   startQuizSession({
-    title: 'Trivial Pursuit — 6 Wissensecken + Masterfrage',
+    title: dachOnly
+      ? 'Trivial Pursuit DACH — 6 Wissensecken + Masterfrage'
+      : 'Trivial Pursuit — 6 Wissensecken + Masterfrage',
     questions,
     isTpMatch: true,
   });
@@ -923,7 +930,8 @@ function bindEvents() {
     switchView('tp');
   });
 
-  $('#btn-tp-match').addEventListener('click', startTrivialPursuitMatch);
+  $('#btn-tp-match').addEventListener('click', () => startTrivialPursuitMatch(false));
+  $('#btn-tp-dach').addEventListener('click', () => startTrivialPursuitMatch(true));
 
   $('#btn-tp-endless').addEventListener('click', () => {
     startQuizSession({

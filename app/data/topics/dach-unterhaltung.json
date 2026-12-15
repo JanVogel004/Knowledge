@@ -1,0 +1,150 @@
+{
+  "slug": "dach-unterhaltung",
+  "title": "DACH-Film, TV & Musik",
+  "subtitle": "Tatort, Loriot, Falco, Nena, Christoph Waltz & deutsche Oscars",
+  "category": "unterhaltung",
+  "tpCategory": "unterhaltung",
+  "accent": "#ec4899",
+  "image": "./assets/topics/dach-unterhaltung.svg",
+  "intro": "Die pinke Trivial-Pursuit-Kategorie auf Deutsch (🩷 Unterhaltung): Wer landete den einzigen deutschsprachigen Nr.-1-Hit in den USA, welche deutschen Filme holten den Oscar, und wer erfand die ‚Steinlaus‘?",
+  "lessons": [
+    {
+      "id": "de-unt-1",
+      "title": "1. Deutschsprachige Musik-Ikonen",
+      "subtitle": "Falco, Nena, Kraftwerk, Grönemeyer & Udo Jürgens",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Falcos ‚Rock Me Amadeus‘ (1986) ist bis heute der einzige deutschsprachige Song auf Platz 1 der US Billboard Hot 100.",
+        "Nenas ‚99 Luftballons‘ erreichte 1984 Platz 2 der US-Charts und wurde zum weltweiten Symbol des Kalten Krieges.",
+        "Die Düsseldorfer Band ‚Kraftwerk‘ gilt weltweit als Urvater der elektronischen Popmusik."
+      ],
+      "steps": [
+        {
+          "id": "de-unt-1-s1",
+          "type": "fact",
+          "eyebrow": "Trivial Pursuit Pink (DACH)",
+          "title": "Von Wien an die Spitze der US-Charts",
+          "body": "Im März **1986** schaffte der Wiener Musiker **Falco** (Johann Hölzel) das schier Unmögliche: Mit **‚Rock Me Amadeus‘** eroberte er Platz 1 der US-amerikanischen Billboard Hot 100 – als bislang einziger deutschsprachiger Song aller Zeiten! Zwei Jahre zuvor hatte **Nena** mit *‚99 Luftballons‘* bereits Platz 2 in den USA erreicht.",
+          "callout": "Die deutsche Band **Kraftwerk** beeinflusste mit Synthesizern und Drumcomputern Hip-Hop, Techno und Synthie-Pop weltweit – und erhielt 2014 den Grammy für ihr Lebenswerk."
+        },
+        {
+          "id": "de-unt-1-s2",
+          "type": "mc",
+          "question": "Welchem österreichischen Musiker gelang 1986 mit ‚Rock Me Amadeus‘ der bislang einzige deutschsprachige Nummer-1-Hit in den US-Billboard-Charts?",
+          "options": ["Udo Jürgens", "Falco", "Rainhard Fendrich", "DJ Ötzi"],
+          "answer": 1,
+          "explanation": "Falcos bürgerlicher Name war Johann ‚Hans‘ Hölzel; sein Künstlername leitete sich vom DDR-Skispringer Falko Weißpflog ab!"
+        },
+        {
+          "id": "de-unt-1-s3",
+          "type": "cloze",
+          "prompt": "Das 1984 erschienene Erfolgsalbum ‚4630 {{Bochum}}‘ machte Herbert Grönemeyer zu einem der erfolgreichsten Musiker Deutschlands.",
+          "answer": "Bochum",
+          "choices": ["Bochum", "Dortmund", "Essen", "Düsseldorf"],
+          "explanation": "4630 war damals die vierstellige Postleitzahl von Bochum."
+        },
+        {
+          "id": "de-unt-1-s4",
+          "type": "tf",
+          "statement": "Udo Jürgens gewann 1966 mit ‚Merci, Chérie‘ als erster Österreicher den Eurovision Song Contest.",
+          "answer": true,
+          "explanation": "Richtig! Erst 2014 holte Conchita Wurst (‚Rise Like a Phoenix‘) den zweiten ESC-Sieg für Österreich."
+        }
+      ]
+    },
+    {
+      "id": "de-unt-2",
+      "title": "2. Deutschsprachige Filmgeschichte & Oscars",
+      "subtitle": "Fritz Lang, Romy Schneider, Christoph Waltz & Oscar-Gewinner",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Fritz Langs ‚Metropolis‘ (1927) gilt als einer der einflussreichsten Science-Fiction-Filme aller Zeiten.",
+        "Der Österreicher Christoph Waltz gewann zwei Oscars (‚Inglourious Basterds‘ & ‚Django Unchained‘ unter Quentin Tarantino).",
+        "Deutsche Oscar-Gewinner für den Besten Internationalen Film sind u. a. ‚Die Blechtrommel‘, ‚Das Leben der Anderen‘ und ‚Im Westen nichts Neues‘ (2023)."
+      ],
+      "steps": [
+        {
+          "id": "de-unt-2-s1",
+          "type": "fact",
+          "eyebrow": "Kino aus DACH",
+          "title": "Von ‚Metropolis‘ bis zu vier Oscars für ‚Im Westen nichts Neues‘",
+          "body": "Schon in der Stummfilmzeit setzte der in Wien geborene Regisseur **Fritz Lang** mit **Metropolis** (1927) Maßstäbe fürs Weltkino. Nach 1945 prägten **Romy Schneider** (*Sissi*), Wolfgang Petersen (*Das Boot*), Michael Haneke (*Liebe*, Oscar 2013) und **Christoph Waltz** die Filmwelt. 2023 gewann Edward Bergers **Im Westen nichts Neues** gleich vier Oscars!",
+          "callout": "Auch der deutsche Filmkomponist **Hans Zimmer** (*Der König der Löwen*, *Gladiator*, *Inception*, *Dune*) gewann bereits zwei Oscars."
+        },
+        {
+          "id": "de-unt-2-s2",
+          "type": "mc",
+          "question": "Für welche beiden Filme von Quentin Tarantino gewann der Österreicher Christoph Waltz jeweils den Oscar als Bester Nebendarsteller?",
+          "options": [
+            "Pulp Fiction und Kill Bill",
+            "Inglourious Basterds und Django Unchained",
+            "The Hateful Eight und Reservoir Dogs",
+            "Das Leben der Anderen und Spectre"
+          ],
+          "answer": 1,
+          "explanation": "2010 als SS-Oberst Hans Landa und 2013 als Kopfgeldjäger Dr. King Schultz."
+        },
+        {
+          "id": "de-unt-2-s3",
+          "type": "cloze",
+          "prompt": "Das 2007 mit dem Auslands-Oscar ausgezeichnete Stasi-Drama von Florian Henckel von Donnersmarck heißt ‚Das Leben der {{Anderen}}‘.",
+          "answer": "Anderen",
+          "choices": ["Anderen", "Fremden", "Bürger", "Nachbarn"],
+          "explanation": "Ulrich Mühe spielte darin unvergesslich den Stasi-Hauptmann Gerd Wiesler."
+        },
+        {
+          "id": "de-unt-2-s4",
+          "type": "mc",
+          "question": "Welcher deutsche Regisseur inszenierte 1981 den weltbekannten U-Boot-Film ‚Das Boot‘?",
+          "options": ["Wim Wenders", "Wolfgang Petersen", "Roland Emmerich", "Werner Herzog"],
+          "answer": 1,
+          "explanation": "‚Das Boot‘ wurde für sechs Oscars nominiert und öffnete Petersen die Türen nach Hollywood."
+        }
+      ]
+    },
+    {
+      "id": "de-unt-3",
+      "title": "3. TV-Kult, Humor & Kinderklassiker",
+      "subtitle": "Tatort, Loriot, Wetten dass..?, Sendung mit der Maus & Pumuckl",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Der ‚Tatort‘ läuft seit 1970 (erste Folge: ‚Taxi nach Leipzig‘) als Gemeinschaftsproduktion von ARD, ORF und SRF.",
+        "Loriot (Vicco von Bülow) prägte mit Sketchen (‚Das Ei ist hart‘, ‚Steinlaus‘) und Filmen (‚Ödipussi‘, ‚Pappa ante portas‘) den deutschen Humor.",
+        "‚Wetten, dass..?‘ wurde 1981 von Frank Elstner erfunden und jahrzehntelang von Thomas Gottschalk moderiert."
+      ],
+      "steps": [
+        {
+          "id": "de-unt-3-s1",
+          "type": "fact",
+          "eyebrow": "Fernsehgeschichte",
+          "title": "Von der Steinlaus bis zur blauen Maus",
+          "body": "Kaum ein Medium verbindet Deutschland, Österreich und die Schweiz so stark wie TV-Klassiker: Seit **1970** ermitteln am Sonntagabend die **Tatort**-Kommissare (mit dem weltbekannten Fadenkreuz-Vorspann). Seit **1971** erklärt **Die Sendung mit der Maus** (mit Armin Maiwald) Kindern und Erwachsenen die Welt. Und **Loriot** (Vicco von Bülow) schmuggelte sogar seine erfundene **Steinlaus** (*Petrophaga lorioti*) ins medizinische Lexikon ‚Pschyrembel‘!",
+          "callout": "Wie heißt der legendäre Sketch, der im deutschsprachigen Fernsehen jeden Silvesterabend seit 1963 läuft – obwohl er in England kaum jemand kennt? **‚Dinner for One‘**!"
+        },
+        {
+          "id": "de-unt-3-s2",
+          "type": "mc",
+          "question": "Wie hieß der bürgerliche Name des berühmten deutschen Humoristen ‚Loriot‘?",
+          "options": ["Heinz Erhardt", "Vicco von Bülow", "Otto Waalkes", "Dieter Hallervorden"],
+          "answer": 1,
+          "explanation": "‚Loriot‘ ist das französische Wort für den Vogel Pirol – das Wappentier der Familie von Bülow."
+        },
+        {
+          "id": "de-unt-3-s3",
+          "type": "cloze",
+          "prompt": "Der britische Kult-Sketch ‚{{Dinner for One}}‘ mit Miss Sophie und Butler James läuft in Deutschland, Österreich und der Schweiz seit Jahrzehnten traditionell an Silvester.",
+          "answer": "Dinner for One",
+          "choices": ["Dinner for One", "Monty Python", "Mr. Bean", "Fawlty Towers"],
+          "explanation": "Aufgezeichnet wurde er 1963 beim NDR in Hamburg – ‚The same procedure as every year, James!‘"
+        },
+        {
+          "id": "de-unt-3-s4",
+          "type": "tf",
+          "statement": "Die TV-Show ‚Wetten, dass..?‘ wurde 1981 ursprünglich von Thomas Gottschalk erfunden.",
+          "answer": false,
+          "explanation": "Falsch! Erfunden und von 1981 bis 1987 moderiert wurde sie von **Frank Elstner**; Thomas Gottschalk übernahm erst 1987."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "dach-kunst-literatur",
+  "title": "DACH-Literatur, Kunst & Klassik",
+  "subtitle": "Kafka, Thomas Mann, Dürrenmatt, Klimt, Caspar David Friedrich & Strauß",
+  "category": "kultur-denken",
+  "tpCategory": "kunst-literatur",
+  "accent": "#b45309",
+  "image": "./assets/topics/dach-kunst-literatur.svg",
+  "intro": "Die braune Trivial-Pursuit-Kategorie auf Deutsch (🤎 Kunst & Literatur): Welche Figur erwacht bei Kafka als Käfer, wer malte ‚Der Kuss‘, und welche deutschsprachigen Autoren erhielten den Literaturnobelpreis?",
+  "lessons": [
+    {
+      "id": "de-kl-1",
+      "title": "1. Große deutschsprachige Literatur",
+      "subtitle": "Kafka, Thomas Mann, Hermann Hesse, Brecht & Dürrenmatt",
+      "durationMinutes": 4,
+      "takeaways": [
+        "In Franz Kafkas ‚Die Verwandlung‘ erwacht der Handelsreisende Gregor Samsa eines Morgens als riesiges Ungeziefer.",
+        "Thomas Mann (1929), Hermann Hesse (1946), Heinrich Böll (1972), Günter Grass (1999) und Elfriede Jelinek (2004) gewannen den Literaturnobelpreis.",
+        "Die Schweizer Friedrich Dürrenmatt (‚Die Physiker‘) und Max Frisch (‚Homo faber‘) prägten das moderne Drama."
+      ],
+      "steps": [
+        {
+          "id": "de-kl-1-s1",
+          "type": "fact",
+          "eyebrow": "Trivial Pursuit Braun (DACH)",
+          "title": "Von den Buddenbrooks bis zu Gregor Samsa",
+          "body": "Einige der berühmtesten ersten Sätze der Weltliteratur stammen aus dem deutschsprachigen Raum: **Franz Kafka** (Prag) lässt Gregor Samsa in *Die Verwandlung* als Käfer erwachen. **Thomas Mann** schilderte in *Buddenbrooks* den Niedergang einer Lübecker Kaufmannsfamilie, **Bertolt Brecht** erfand das ‚epische Theater‘ (*Die Dreigroschenoper*), und **Friedrich Dürrenmatt** schrieb mit *Die Physiker* eine zeitlose Satire über Verantwortung in der Wissenschaft.",
+          "callout": "Die **Brüder Grimm** (Jacob & Wilhelm) sammelten nicht nur weltberühmte Märchen (*Hänsel und Gretel*, *Rotkäppchen*), sondern begannen auch das größte deutsche Wörterbuch!"
+        },
+        {
+          "id": "de-kl-1-s2",
+          "type": "mc",
+          "question": "Wer schrieb die weltberühmte Erzählung ‚Die Verwandlung‘, in der Gregor Samsa als Ungeziefer erwacht?",
+          "options": ["Thomas Mann", "Franz Kafka", "Hermann Hesse", "Stefan Zweig"],
+          "answer": 1,
+          "explanation": "Kafkas Werk prägte sogar das internationale Adjektiv ‚kafkaesk‘ für absurde, undurchschaubare Bürokratie."
+        },
+        {
+          "id": "de-kl-1-s3",
+          "type": "mc",
+          "question": "Welcher Schweizer Autor verfasste die berühmten Theaterstücke ‚Die Physiker‘ und ‚Der Besuch der alten Dame‘?",
+          "options": ["Max Frisch", "Friedrich Dürrenmatt", "Gottfried Keller", "Robert Walser"],
+          "answer": 1,
+          "explanation": "Max Frisch schrieb dagegen Klassiker wie ‚Homo faber‘, ‚Andorra‘ und ‚Biedermann und die Brandstifter‘."
+        },
+        {
+          "id": "de-kl-1-s4",
+          "type": "cloze",
+          "prompt": "Der berühmte Roman ‚Die {{Blechtrommel}}‘ (1959) über den kleinen Oskar Matzerath brachte Günter Grass 1999 den Literaturnobelpreis.",
+          "answer": "Blechtrommel",
+          "choices": ["Blechtrommel", "Schachnovelle", "Zauberberg", "Steppenwolf"],
+          "explanation": "Die ‚Schachnovelle‘ stammt von Stefan Zweig, ‚Der Zauberberg‘ von Thomas Mann und ‚Der Steppenwolf‘ von Hermann Hesse."
+        }
+      ]
+    },
+    {
+      "id": "de-kl-2",
+      "title": "2. Maler, Bildhauer & Architektur im DACH-Raum",
+      "subtitle": "Albrecht Dürer, Caspar David Friedrich, Gustav Klimt & Hundertwasser",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Albrecht Dürer (Nürnberg) war der bedeutendste Maler und Grafiker der deutschen Renaissance (‚Feldhase‘, ‚Betende Hände‘).",
+        "Caspar David Friedrich schuf mit ‚Der Wanderer über dem Nebelmeer‘ (1818) das Schlüsselbild der deutschen Romantik.",
+        "Gustav Klimts goldenes Gemälde ‚Der Kuss‘ (1907/08, Wiener Jugendstil/Secession) hängt im Schloss Belvedere in Wien."
+      ],
+      "steps": [
+        {
+          "id": "de-kl-2-s1",
+          "type": "fact",
+          "eyebrow": "Meisterwerke aus Nürnberg, Dresden & Wien",
+          "title": "Feldhase, Nebelmeer und Blattgold",
+          "body": "Drei Gemälde sollte man für jedes Quiz kennen: **Albrecht Dürers ‚Feldhase‘** (1502, hängt in der Wiener Albertina), **Caspar David Friedrichs ‚Wanderer über dem Nebelmeer‘** (Romantik, Hamburger Kunsthalle) und **Gustav Klimts ‚Der Kuss‘** (Wiener Jugendstil mit echtem Blattgold, Schloss Belvedere). In München gründeten **Wassily Kandinsky und Franz Marc** zudem die Expressionisten-Gruppe **‚Der Blaue Reiter‘**.",
+          "callout": "Die farbenfrohen Gebäude ohne gerade Linien und mit Bäumen auf dem Dach stammen vom Wiener Künstler **Friedensreich Hundertwasser**!"
+        },
+        {
+          "id": "de-kl-2-s2",
+          "type": "mc",
+          "question": "Welcher österreichische Jugendstil-Maler schuf das weltberühmte Blattgold-Gemälde ‚Der Kuss‘?",
+          "options": ["Egon Schiele", "Gustav Klimt", "Oskar Kokoschka", "Friedensreich Hundertwasser"],
+          "answer": 1,
+          "explanation": "Klimt war Mitbegründer der ‚Wiener Secession‘ und prägte die Kunst um 1900 wie kein Zweiter."
+        },
+        {
+          "id": "de-kl-2-s3",
+          "type": "cloze",
+          "prompt": "Das berühmteste Gemälde der deutschen Romantik, ‚Der Wanderer über dem Nebelmeer‘, stammt von {{Caspar David Friedrich}}.",
+          "answer": "Caspar David Friedrich",
+          "choices": ["Caspar David Friedrich", "Albrecht Dürer", "Franz Marc", "Gerhard Richter"],
+          "explanation": "Auch die ‚Kreidefelsen auf Rügen‘ sind eines seiner ikonischen Werke."
+        },
+        {
+          "id": "de-kl-2-s4",
+          "type": "tf",
+          "statement": "Das berühmte Aquarell ‚Feldhase‘ (1502) wurde von Albrecht Dürer gemalt.",
+          "answer": true,
+          "explanation": "Richtig! Das Original ist so lichtempfindlich, dass es in der Wiener Albertina nur selten ausgestellt wird."
+        }
+      ]
+    },
+    {
+      "id": "de-kl-3",
+      "title": "3. Wiener Walzer, Oper & Hymnen",
+      "subtitle": "Johann Strauß, Joseph Haydn, Richard Wagner & Salzburger Festspiele",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Johann Strauß (Sohn) komponierte als ‚Walzerkönig‘ den Donauwalzer (‚An der schönen blauen Donau‘) und ‚Die Fledermaus‘.",
+        "Die Melodie der deutschen Nationalhymne stammt aus Joseph Haydns ‚Kaiserquartett‘ (1797).",
+        "Richard Wagner baute eigens für seine Opern (‚Der Ring des Nibelungen‘) das Festspielhaus in Bayreuth."
+      ],
+      "steps": [
+        {
+          "id": "de-kl-3-s1",
+          "type": "fact",
+          "eyebrow": "Musikmetropolen",
+          "title": "Neujahrskonzert, Bayreuth und die Melodie von Haydn",
+          "body": "Jedes Jahr am 1. Januar verfolgen Millionen Menschen weltweit das **Neujahrskonzert der Wiener Philharmoniker** – fester Abschluss sind der **Donauwalzer** (Johann Strauß Sohn) und der **Radetzkymarsch** (Johann Strauß Vater). Ein weiterer Quiz-Klassiker: Der Text der deutschen Nationalhymne (‚Das Lied der Deutschen‘) stammt von **Hoffmann von Fallersleben** (1841 auf Helgoland), die Melodie aber vom Österreicher **Joseph Haydn**!",
+          "callout": "Auf dem Grünen Hügel in **Bayreuth** verdeckte Richard Wagner das Orchester unter einer Haube, damit das Publikum nur die Bühne sieht."
+        },
+        {
+          "id": "de-kl-3-s2",
+          "type": "mc",
+          "question": "Wer komponierte die Melodie der deutschen Nationalhymne (ursprünglich als ‚Kaiserhymne‘ 1797)?",
+          "options": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Joseph Haydn", "Franz Schubert"],
+          "answer": 2,
+          "explanation": "Haydn schrieb sie ursprünglich als Hymne für den habsburgischen Kaiser Franz II."
+        },
+        {
+          "id": "de-kl-3-s3",
+          "type": "mc",
+          "question": "In welcher bayerischen Stadt finden jeden Sommer die berühmten Richard-Wagner-Festspiele statt?",
+          "options": ["Salzburg", "Bayreuth", "Bamberg", "Würzburg"],
+          "answer": 1,
+          "explanation": "In Salzburg finden die Salzburger Festspiele (u. a. ‚Jedermann‘) statt, in Bayreuth die Richard-Wagner-Festspiele."
+        },
+        {
+          "id": "de-kl-3-s4",
+          "type": "cloze",
+          "prompt": "Der weltbekannte Walzer ‚An der schönen blauen {{Donau}}‘ von Johann Strauß (Sohn) gilt als inoffizielle Hymne Österreichs.",
+          "answer": "Donau",
+          "choices": ["Donau", "Elbe", "Isar", "Salzach"],
+          "explanation": "Kurios: Bei der Uraufführung 1867 fiel er beim Publikum zunächst durch – erst in Paris wurde er zum Welthit!"
+        }
+      ]
+    }
+  ]
+}

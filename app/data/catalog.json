@@ -1,22 +1,84 @@
 {
   "appTitle": "Knowledge",
   "tpCategories": [
-    { "id": "erdkunde", "label": "Erdkunde", "color": "#38bdf8", "icon": "🩵" },
-    { "id": "unterhaltung", "label": "Unterhaltung", "color": "#ec4899", "icon": "🩷" },
-    { "id": "geschichte", "label": "Geschichte", "color": "#facc15", "icon": "💛" },
-    { "id": "kunst-literatur", "label": "Kunst & Literatur", "color": "#b45309", "icon": "🤎" },
-    { "id": "wissenschaft-technik", "label": "Wissenschaft & Technik", "color": "#22c55e", "icon": "💚" },
-    { "id": "sport-vergnuegen", "label": "Sport & Vergnügen", "color": "#f97316", "icon": "🧡" }
+    {
+      "id": "erdkunde",
+      "label": "Erdkunde",
+      "color": "#38bdf8",
+      "icon": "🩵"
+    },
+    {
+      "id": "unterhaltung",
+      "label": "Unterhaltung",
+      "color": "#ec4899",
+      "icon": "🩷"
+    },
+    {
+      "id": "geschichte",
+      "label": "Geschichte",
+      "color": "#facc15",
+      "icon": "💛"
+    },
+    {
+      "id": "kunst-literatur",
+      "label": "Kunst & Literatur",
+      "color": "#b45309",
+      "icon": "🤎"
+    },
+    {
+      "id": "wissenschaft-technik",
+      "label": "Wissenschaft & Technik",
+      "color": "#22c55e",
+      "icon": "💚"
+    },
+    {
+      "id": "sport-vergnuegen",
+      "label": "Sport & Vergnügen",
+      "color": "#f97316",
+      "icon": "🧡"
+    }
   ],
   "categories": [
-    { "id": "all", "label": "Alle Themen", "icon": "✨" },
-    { "id": "geschichte", "label": "Geschichte & Hochkulturen", "icon": "🏛️" },
-    { "id": "unterhaltung", "label": "Unterhaltung & Popkultur", "icon": "🎬" },
-    { "id": "sport", "label": "Sport & Vergnügen", "icon": "🏆" },
-    { "id": "natur-technik", "label": "Wissenschaft & Technik", "icon": "🔬" },
-    { "id": "geografie", "label": "Erdkunde & Welt", "icon": "🌍" },
-    { "id": "kultur-denken", "label": "Kunst, Literatur & Denken", "icon": "🎨" },
-    { "id": "wirtschaft", "label": "Wirtschaft & Gesellschaft", "icon": "📈" }
+    {
+      "id": "all",
+      "label": "Alle Themen",
+      "icon": "✨"
+    },
+    {
+      "id": "geschichte",
+      "label": "Geschichte & Hochkulturen",
+      "icon": "🏛️"
+    },
+    {
+      "id": "unterhaltung",
+      "label": "Unterhaltung & Popkultur",
+      "icon": "🎬"
+    },
+    {
+      "id": "sport",
+      "label": "Sport & Vergnügen",
+      "icon": "🏆"
+    },
+    {
+      "id": "natur-technik",
+      "label": "Wissenschaft & Technik",
+      "icon": "🔬"
+    },
+    {
+      "id": "geografie",
+      "label": "Erdkunde & Welt",
+      "icon": "🌍"
+    },
+    {
+      "id": "kultur-denken",
+      "label": "Kunst, Literatur & Denken",
+      "icon": "🎨"
+    },
+    {
+      "id": "wirtschaft",
+      "label": "Wirtschaft & Gesellschaft",
+      "icon": "📈"
+    }
   ],
   "topics": [
     {
@@ -282,6 +344,78 @@
       "image": "./assets/topics/weltpolitik-demokratie.svg",
       "estimatedMinutes": 18,
       "difficulty": "Basis bis Vertieft"
+    },
+    {
+      "slug": "dach-erdkunde",
+      "title": "DACH-Erdkunde (DE, AT & CH)",
+      "subtitle": "Bundesländer, Hauptstädte, Donau & Rhein, Alpengipfel & Inseln",
+      "category": "geografie",
+      "tpCategory": "erdkunde",
+      "region": "dach",
+      "accent": "#0284c7",
+      "image": "./assets/topics/dach-erdkunde.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit DACH"
+    },
+    {
+      "slug": "dach-unterhaltung",
+      "title": "DACH-Film, TV & Musik",
+      "subtitle": "Tatort, Loriot, Falco, Nena, Christoph Waltz & deutsche Oscars",
+      "category": "unterhaltung",
+      "tpCategory": "unterhaltung",
+      "region": "dach",
+      "accent": "#ec4899",
+      "image": "./assets/topics/dach-unterhaltung.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit DACH"
+    },
+    {
+      "slug": "dach-geschichte",
+      "title": "DACH-Geschichte (DE, AT & CH)",
+      "subtitle": "Karl der Große, Habsburger, 1848, Bismarck, Grundgesetz & Staatsvertrag 1955",
+      "category": "geschichte",
+      "tpCategory": "geschichte",
+      "region": "dach",
+      "accent": "#eab308",
+      "image": "./assets/topics/dach-geschichte.svg",
+      "estimatedMinutes": 15,
+      "difficulty": "Trivial Pursuit DACH"
+    },
+    {
+      "slug": "dach-kunst-literatur",
+      "title": "DACH-Literatur, Kunst & Klassik",
+      "subtitle": "Kafka, Thomas Mann, Dürrenmatt, Klimt, Caspar David Friedrich & Strauß",
+      "category": "kultur-denken",
+      "tpCategory": "kunst-literatur",
+      "region": "dach",
+      "accent": "#b45309",
+      "image": "./assets/topics/dach-kunst-literatur.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit DACH"
+    },
+    {
+      "slug": "dach-wissenschaft",
+      "title": "DACH-Erfinder & Forschung",
+      "subtitle": "Röntgen, Konrad Zuse, Benz, Diesel, Lise Meitner & Hedy Lamarr",
+      "category": "natur-technik",
+      "tpCategory": "wissenschaft-technik",
+      "region": "dach",
+      "accent": "#22c55e",
+      "image": "./assets/topics/dach-wissenschaft.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit DACH"
+    },
+    {
+      "slug": "dach-sport-freizeit",
+      "title": "DACH-Sport, Ski & Kultspiele",
+      "subtitle": "Bundesliga 1963, Vierschanzentournee, Streif, Skat, Reinheitsgebot & Sachertorte",
+      "category": "sport",
+      "tpCategory": "sport-vergnuegen",
+      "region": "dach",
+      "accent": "#ea580c",
+      "image": "./assets/topics/dach-sport-freizeit.svg",
+      "estimatedMinutes": 14,
+      "difficulty": "Trivial Pursuit DACH"
     }
   ]
 }

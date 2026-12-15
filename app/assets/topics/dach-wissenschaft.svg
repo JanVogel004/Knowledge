@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="de-w" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#052e16"/><stop offset="55%" stop-color="#15803d"/><stop offset="100%" stop-color="#0d9488"/></linearGradient></defs>
+  
+    <rect width="800" height="450" fill="url(#de-w)"/>
+    <!-- Gearwheel (Benz/Diesel/Zuse) -->
+    <g transform="translate(260 225)" fill="#dcfce7" opacity="0.9">
+      <circle r="86" fill="none" stroke="#86efac" stroke-width="26" stroke-dasharray="28 17"/>
+      <circle r="54" fill="#052e16"/>
+      <circle r="22" fill="#4ade80"/>
+    </g>
+    <!-- X-Ray / Atom wave rings (Röntgen / Meitner / Lamarr) -->
+    <g transform="translate(535 225)" stroke="#fde047" stroke-width="5" fill="none">
+      <ellipse rx="125" ry="46" transform="rotate(28)"/>
+      <ellipse rx="125" ry="46" transform="rotate(-28)"/>
+      <ellipse rx="125" ry="46" transform="rotate(90)"/>
+      <circle r="20" fill="#fde047" stroke="none"/>
+    </g>
+    
+</svg>

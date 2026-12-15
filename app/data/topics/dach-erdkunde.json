@@ -1,0 +1,164 @@
+{
+  "slug": "dach-erdkunde",
+  "title": "DACH-Erdkunde (DE, AT & CH)",
+  "subtitle": "Bundesländer, Hauptstädte, Donau & Rhein, Alpengipfel & Inseln",
+  "category": "geografie",
+  "tpCategory": "erdkunde",
+  "accent": "#0284c7",
+  "image": "./assets/topics/dach-erdkunde.svg",
+  "intro": "Der Klassiker in jeder deutschsprachigen Trivial-Pursuit-Edition (🩵 Blau): Kennst du alle Landeshauptstädte von Schwerin bis Eisenstadt, den Verlauf der Donau und die höchsten Gipfel der Alpen?",
+  "lessons": [
+    {
+      "id": "de-geo-1",
+      "title": "1. Bundesländer, Kantone & Hauptstadt-Fallen",
+      "subtitle": "Schwerin, Wiesbaden, St. Pölten, Eisenstadt & Bern",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Deutschland hat 16 Bundesländer (inkl. 3 Stadtstaaten: Berlin, Hamburg, Bremen), Österreich 9 Bundesländer, die Schweiz 26 Kantone.",
+        "Typische Quiz-Fallen: Hauptstadt von Hessen ist Wiesbaden (nicht Frankfurt), von Mecklenburg-Vorpommern Schwerin (nicht Rostock), von Niederösterreich St. Pölten.",
+        "Die Schweiz hat juristisch keine ‚Hauptstadt‘, sondern die ‚Bundesstadt‘ Bern."
+      ],
+      "steps": [
+        {
+          "id": "de-geo-1-s1",
+          "type": "fact",
+          "eyebrow": "Trivial Pursuit Blau (DACH)",
+          "title": "Nicht immer ist die größte Stadt die Hauptstadt",
+          "body": "In deutschsprachigen Quizspielen sind **Landeshauptstädte** echte Stolpersteine: In **Hessen** regiert man in **Wiesbaden** (nicht Frankfurt), in **Rheinland-Pfalz** in **Mainz**, in **Mecklenburg-Vorpommern** in **Schwerin** (nicht Rostock). In Österreich ist **St. Pölten** seit 1986 Hauptstadt Niederösterreichs, **Eisenstadt** die des Burgenlands und **Bregenz** die Vorarlbergs.",
+          "callout": "Welche 3 deutschen Bundesländer sind sogenannte ‚Stadtstaaten‘? Berlin, Hamburg und Bremen (letzteres besteht genau genommen aus den beiden Städten Bremen und Bremerhaven)."
+        },
+        {
+          "id": "de-geo-1-s2",
+          "type": "mc",
+          "question": "Wie heißt die Landeshauptstadt des deutschen Bundeslandes Mecklenburg-Vorpommern?",
+          "options": ["Rostock", "Schwerin", "Stralsund", "Greifswald"],
+          "answer": 1,
+          "explanation": "Rostock ist zwar die größte Stadt des Landes, Hauptstadt ist aber Schwerin mit seinem berühmten Schloss."
+        },
+        {
+          "id": "de-geo-1-s3",
+          "type": "mc",
+          "question": "Wie heißt die Hauptstadt des österreichischen Bundeslandes Burgenland?",
+          "options": ["Bregenz", "St. Pölten", "Eisenstadt", "Klagenfurt"],
+          "answer": 2,
+          "explanation": "Eisenstadt ist mit rund 16.000 Einwohnern die kleinste Landeshauptstadt Österreichs – berühmt für Schloss Esterházy und Joseph Haydn."
+        },
+        {
+          "id": "de-geo-1-s4",
+          "type": "cloze",
+          "prompt": "Die Schweizerische Eidgenossenschaft gliedert sich in genau {{26}} Kantone.",
+          "answer": "26",
+          "choices": ["26", "16", "9", "20"],
+          "explanation": "Der jüngste Kanton ist der Kanton Jura, der erst 1979 durch Abspaltung vom Kanton Bern entstand."
+        },
+        {
+          "id": "de-geo-1-s5",
+          "type": "tf",
+          "statement": "Frankfurt am Main ist die Landeshauptstadt von Hessen.",
+          "answer": false,
+          "explanation": "Falsch! Ein absoluter Trivial-Pursuit-Klassiker: Die Landeshauptstadt von Hessen ist **Wiesbaden**."
+        }
+      ]
+    },
+    {
+      "id": "de-geo-2",
+      "title": "2. Flüsse, Seen & der Weg der Donau",
+      "subtitle": "Donau-Hauptstädte, Rhein, Elbe, Bodensee & Neusiedler See",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die Donau fließt durch 10 Länder (Weltrekord!) und durch 4 Hauptstädte: Wien, Bratislava, Budapest und Belgrad – NICHT Prag!",
+        "Der Rhein entspringt in den Schweizer Alpen (Graubünden) und mündet in den Niederlanden in die Nordsee.",
+        "Der Bodensee ist ein Dreiländersee (DE, AT, CH); der größte See rein innerhalb Deutschlands ist die Müritz."
+      ],
+      "steps": [
+        {
+          "id": "de-geo-2-s1",
+          "type": "fact",
+          "eyebrow": "Flüsse Europas",
+          "title": "‚Brigach und Breg bringen die Donau zuweg‘",
+          "body": "Kein anderer Fluss der Erde berührt so viele Staaten wie die **Donau** (10 Länder!) – sie fließt durch **Wien, Bratislava, Budapest und Belgrad** bis ins Schwarze Meer. Wichtigste Quiz-Falle: Durch **Prag** fließt nicht die Donau, sondern die **Moldau** (die später in die Elbe mündet)!",
+          "callout": "Und in Passau fließen gleich drei Flüsse zusammen: die **Donau**, der alpengrüne **Inn** und die dunkle **Ilz** (‚Dreiflüssestadt‘)."
+        },
+        {
+          "id": "de-geo-2-s2",
+          "type": "mc",
+          "question": "Durch welche dieser vier Hauptstädte fließt die Donau NICHT?",
+          "options": ["Wien", "Budapest", "Prag", "Belgrad"],
+          "answer": 2,
+          "explanation": "Durch Prag fließt die Moldau – die Donau fließt überhaupt nicht durch Tschechien."
+        },
+        {
+          "id": "de-geo-2-s3",
+          "type": "mc",
+          "question": "Welcher ist der flächenmäßig größte See, der vollständig innerhalb Deutschlands liegt?",
+          "options": ["Bodensee", "Chiemsee", "Müritz", "Starnberger See"],
+          "answer": 2,
+          "explanation": "Der Bodensee ist zwar insgesamt größer, teilt sich aber auf Deutschland, Österreich und die Schweiz auf; die Müritz (Mecklenburg-Vorpommern) liegt komplett in Deutschland."
+        },
+        {
+          "id": "de-geo-2-s4",
+          "type": "cloze",
+          "prompt": "Der Steppensee {{Neusiedler See}} an der Grenze zwischen Österreich (Burgenland) und Ungarn ist im Schnitt nur rund einen Meter tief.",
+          "answer": "Neusiedler See",
+          "choices": ["Neusiedler See", "Attersee", "Wörthersee", "Genfersee"],
+          "explanation": "Er ist der größte See Österreichs (inkl. ungarischem Teil) und UNESCO-Welterbe."
+        },
+        {
+          "id": "de-geo-2-s5",
+          "type": "tf",
+          "statement": "Der Rhein ist länger als die Donau.",
+          "answer": false,
+          "explanation": "Falsch! Die Donau misst rund 2.850 km (zweiclängster Fluss Europas nach der Wolga), der Rhein rund 1.233 km."
+        }
+      ]
+    },
+    {
+      "id": "de-geo-3",
+      "title": "3. Gipfel, Inseln & Nachbarstaaten",
+      "subtitle": "Zugspitze, Großglockner, Dufourspitze, Rügen & 9 Nachbarn",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Höchste Berge: Zugspitze (DE, 2.962 m), Großglockner (AT, 3.798 m), Dufourspitze im Monte-Rosa-Massiv (CH, 4.634 m – NICHT das Matterhorn!).",
+        "Rügen ist die größte Insel Deutschlands (Ostsee), Sylt die größte deutsche Nordseeinsel.",
+        "Deutschland hat 9 Nachbarstaaten, Österreich 8, die Schweiz 5."
+      ],
+      "steps": [
+        {
+          "id": "de-geo-3-s1",
+          "type": "fact",
+          "eyebrow": "Gipfel-Falle im Quiz",
+          "title": "Warum das Matterhorn nicht der höchste Berg der Schweiz ist",
+          "body": "Das **Matterhorn** (4.478 m) ist zwar der berühmteste Berg der Schweiz, aber erst auf Platz 6! Der höchste Gipfel der Schweiz ist die **Dufourspitze** (4.634 m) im Monte-Rosa-Massiv. In Österreich thront der **Großglockner** (3.798 m), in Deutschland die **Zugspitze** (2.962 m) im Wettersteingebirge.",
+          "callout": "Auf der Nordsee-Insel **Sylt** liegt bei List der nördlichste Punkt Deutschlands; der südlichste liegt am Haldenwanger Eck im Allgäu."
+        },
+        {
+          "id": "de-geo-3-s2",
+          "type": "mc",
+          "question": "Welcher ist der höchste Berg der Schweiz?",
+          "options": ["Matterhorn", "Eiger", "Dufourspitze", "Jungfrau"],
+          "answer": 2,
+          "explanation": "Die Dufourspitze (4.634 m) ist zugleich der zweithöchste Berg der gesamten Alpen nach dem Mont Blanc (4.805 m)."
+        },
+        {
+          "id": "de-geo-3-s3",
+          "type": "order",
+          "question": "Ordne die drei höchsten Landesgipfel der DACH-Länder nach ihrer Höhe (höchster zuerst):",
+          "items": [
+            "Dufourspitze / Schweiz (4.634 m)",
+            "Großglockner / Österreich (3.798 m)",
+            "Zugspitze / Deutschland (2.962 m)"
+          ],
+          "explanation": "Zwischen Dufourspitze und Zugspitze liegen fast 1.700 Höhenmeter Unterschied."
+        },
+        {
+          "id": "de-geo-3-s4",
+          "type": "mc",
+          "question": "Welche ist die flächenmäßig größte Insel Deutschlands?",
+          "options": ["Sylt", "Usedom", "Rügen", "Fehmarn"],
+          "answer": 2,
+          "explanation": "Rügen (926 km²) in der Ostsee ist berühmt für seine weißen Kreidefelsen im Nationalpark Jasmund."
+        }
+      ]
+    }
+  ]
+}

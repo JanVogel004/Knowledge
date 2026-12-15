@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="de-s" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#431407"/><stop offset="55%" stop-color="#c2410c"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient></defs>
+  
+    <rect width="800" height="450" fill="url(#de-s)"/>
+    <!-- Ski jump ramp silhouette (Vierschanzentournee) -->
+    <path d="M70 110 C150 260 270 300 410 295 L410 330 C250 335 125 290 45 125 Z" fill="#f8fafc"/>
+    <path d="M0 365 L800 325 L800 450 L0 450 Z" fill="#1e293b"/>
+    <!-- Game pawns (Mensch ärgere Dich nicht!) -->
+    <g transform="translate(555 245)">
+      <path d="M-80 85 L-56 -20 L-32 85 Z" fill="#ef4444"/>
+      <circle cx="-56" cy="-34" r="22" fill="#ef4444"/>
+      <path d="M-24 85 L0 -32 L24 85 Z" fill="#facc15"/>
+      <circle cx="0" cy="-46" r="24" fill="#facc15"/>
+      <path d="M36 85 L60 -20 L84 85 Z" fill="#38bdf8"/>
+      <circle cx="60" cy="-34" r="22" fill="#38bdf8"/>
+    </g>
+    
+</svg>
