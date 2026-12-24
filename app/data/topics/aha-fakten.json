@@ -1,0 +1,252 @@
+{
+  "slug": "aha-fakten",
+  "title": "Oha! Verblüffende Fakten & Irrtümer",
+  "subtitle": "Verrückte Zeitlinien, Natur-Wunder, Karten-Illusionen & entlarvte Mythen",
+  "category": "natur-technik",
+  "tpCategory": "wissenschaft-technik",
+  "accent": "#f59e0b",
+  "image": "./assets/topics/aha-fakten.svg",
+  "intro": "Haie sind älter als Bäume, Oxford ist älter als das Aztekenreich und Erdbeeren sind gar keine Beeren: Vier kompakte Lektionen voller wissenschaftlich belegter ‚Oha!‘-Momente, die dein Weltbild auf den Kopf stellen.",
+  "lessons": [
+    {
+      "id": "aha-1",
+      "title": "1. Verrückte Zeitreisen der Geschichte",
+      "subtitle": "Haie vs. Bäume, Oxford vs. Azteken & Faxgeräte bei den Samurai",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Haie (~400 Mio. Jahre) schwammen schon durch die Meere, bevor es Bäume (~350 Mio. Jahre) oder die Ringe des Saturn gab.",
+        "Die Universität Oxford (Lehrbetrieb ab ca. 1096) ist über 200 Jahre älter als das Aztekenreich (1325).",
+        "Das erste Faxgerät wurde bereits 1843 patentiert – Jahrzehnte vor dem Ende der Samurai in Japan."
+      ],
+      "steps": [
+        {
+          "id": "aha-1-s1",
+          "type": "fact",
+          "eyebrow": "Oha-Effekt: Zeitgefühl",
+          "title": "Haie sind älter als Bäume – und Oxford älter als die Azteken",
+          "body": "Unser Gehirn sortiert Geschichte oft in völlig falsche Schubladen: Die ersten **Haie** gab es schon vor über **400 Millionen Jahren** – die ersten **Bäume** entstanden erst rund 50 Millionen Jahre später (und sogar die Ringe des Saturn sind wahrscheinlich jünger!). Und in der Menschheitsgeschichte unterrichtete die **Universität Oxford** schon ab ca. **1096**, über 200 Jahre bevor die **Azteken** 1325 Tenochtitlán gründeten.",
+          "callout": "Noch ein Kopfverdreher: Das erste **Faxgerät** wurde 1843 patentiert (von Alexander Bain), als es in Japan noch echte **Samurai** gab – und **Nintendo** wurde 1889 als Spielkartenfirma gegründet, im selben Jahr wie der **Eiffelturm** eröffnet wurde!"
+        },
+        {
+          "id": "aha-1-s2",
+          "type": "tf",
+          "statement": "Haie existierten auf der Erde bereits Millionen Jahre, bevor die ersten Bäume entstanden.",
+          "answer": true,
+          "explanation": "Richtig! Haie tauchten vor rund 400–420 Mio. Jahren auf, die ersten echten Bäume erst vor ca. 350 Mio. Jahren."
+        },
+        {
+          "id": "aha-1-s3",
+          "type": "mc",
+          "question": "Was ist historisch ÄLTER?",
+          "options": [
+            "Das Aztekenreich in Mexiko",
+            "Die Universität Oxford in England",
+            "Das Reich der Inka in Peru",
+            "Die Entdeckung Amerikas durch Kolumbus"
+          ],
+          "answer": 1,
+          "explanation": "In Oxford ist Lehrbetrieb ab 1096 belegt; das Aztekenreich (Tenochtitlán) entstand erst 1325, das große Inkareich ab 1438."
+        },
+        {
+          "id": "aha-1-s4",
+          "type": "order",
+          "question": "Bringe diese vier Dinge in die richtige historische Reihenfolge (ältestes zuerst):",
+          "items": [
+            "Bau der Cheops-Pyramide in Ägypten",
+            "Lehrbeginn an der Universität Oxford",
+            "Patent auf das erste Faxgerät",
+            "Gründung von Nintendo (als Spielkartenfirma)"
+          ],
+          "explanation": "Chronologie: Cheops-Pyramide (~2560 v. Chr.) → Universität Oxford (ca. 1096) → erstes Fax-Patent (1843) → Gründung Nintendo (1889)."
+        },
+        {
+          "id": "aha-1-s5",
+          "type": "tf",
+          "statement": "Die ägyptische Königin Kleopatra lebte zeitlich näher an der Mondlandung (1969) als am Bau der Cheops-Pyramide.",
+          "answer": true,
+          "explanation": "Richtig! Zwischen Pyramiden (~2560 v. Chr.) und Kleopatra (gest. 30 v. Chr.) lagen ~2.530 Jahre – zwischen Kleopatra und der Mondlandung nur knapp 2.000 Jahre."
+        }
+      ]
+    },
+    {
+      "id": "aha-2",
+      "title": "2. Natur & Tiere, die dein Weltbild sprengen",
+      "subtitle": "3 Billionen Bäume, Beeren-Paradox, Pilz-DNA & Oktopus-Herzen",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Auf der Erde stehen ca. 3 Billionen Bäume – rund zehnmal mehr als Sterne in unserer gesamten Milchstraße (~100–400 Mrd.).",
+        "Botanisch sind Bananen, Wassermelonen und Avocados Beeren – Erdbeeren dagegen sind Sammelnussfrüchte!",
+        "Pilze sind genetisch näher mit Menschen und Tieren verwandt als mit Pflanzen; Oktopusse haben 3 Herzen und blaues Blut."
+      ],
+      "steps": [
+        {
+          "id": "aha-2-s1",
+          "type": "fact",
+          "eyebrow": "Oha-Effekt: Natur",
+          "title": "Mehr Bäume auf der Erde als Sterne in der Milchstraße",
+          "body": "Schätzungen der NASA zählen in unserer gesamten **Milchstraße** rund **100 bis 400 Milliarden Sterne**. Eine weltweite Studie im Fachjournal *Nature* kam dagegen auf rund **3 Billionen Bäume** auf der Erde – fast zehnmal so viele! Und im Tierreich schlägt der **Oktopus** jede Science-Fiction: Er besitzt **drei Herzen**, **blaues Blut** (auf Kupfer- statt Eisenbasis) und verteilt rund zwei Drittel seiner Nervenzellen direkt in seine acht Arme.",
+          "callout": "Flamingos kommen übrigens gar nicht rosa auf die Welt, sondern grau-weiß – erst Carotinoid-Farbstoffe aus Algen und winzigen Krebsen färben ihr Gefieder!"
+        },
+        {
+          "id": "aha-2-s2",
+          "type": "mc",
+          "question": "Welche dieser Früchte ist BOTANISCH gesehen tatsächlich eine Beere?",
+          "options": [
+            "Erdbeere",
+            "Himbeere",
+            "Banane",
+            "Brombeere"
+          ],
+          "answer": 2,
+          "explanation": "Verrückt, aber wahr: Bananen, Wassermelonen, Tomaten und Avocados sind botanisch Beeren – Erdbeeren sind Sammelnussfrüchte (die kleinen gelben Pünktchen außen sind die eigentlichen Nüsschen)!"
+        },
+        {
+          "id": "aha-2-s3",
+          "type": "tf",
+          "statement": "Pilze sind genetisch näher mit uns Menschen verwandt als mit grünen Pflanzen.",
+          "answer": true,
+          "explanation": "Richtig! Pilze betreiben keine Photosynthese, bestehen aus Chitin (wie Insektenpanzer), atmen Sauerstoff und spalteten sich in der Evolution später von den Tieren ab als von den Pflanzen."
+        },
+        {
+          "id": "aha-2-s4",
+          "type": "cloze",
+          "prompt": "Ein Oktopus besitzt genau {{drei}} Herzen: zwei pumpen Blut durch die Kiemen, das dritte versorgt den restlichen Körper.",
+          "answer": "drei",
+          "choices": ["drei", "zwei", "acht", "eines"],
+          "explanation": "Kurios: Beim schnellen Schwimmen bleibt das Hauptherz sogar kurz stehen – weshalb Oktopusse lieber über den Meeresboden krabbeln!"
+        },
+        {
+          "id": "aha-2-s5",
+          "type": "mc",
+          "question": "Wovon gibt es nach aktuellen wissenschaftlichen Schätzungen mehr?",
+          "options": [
+            "Sterne in unserer Milchstraße",
+            "Bäume auf der Erde",
+            "Planeten in unserem Sonnensystem",
+            "Beide sind exakt gleich viele"
+          ],
+          "answer": 1,
+          "explanation": "Rund 3 Billionen Bäume auf der Erde gegenüber etwa 100–400 Milliarden Sternen in der Milchstraße."
+        }
+      ]
+    },
+    {
+      "id": "aha-3",
+      "title": "3. Weltkarten-Lügen & Geografie-Paradoxa",
+      "subtitle": "Afrika vs. Grönland, Wüstensand-Import & Chinesische Mauer",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Durch die Mercator-Projektion wirkt Grönland so groß wie Afrika – in echt ist Afrika 14-mal so groß!",
+        "Wüstenstaaten wie Dubai importieren Sand (z. B. aus Australien), weil runder Wüstensand nicht für Beton taugt.",
+        "Die Chinesische Mauer ist vom Weltall aus mit bloßem Auge NICHT sichtbar."
+      ],
+      "steps": [
+        {
+          "id": "aha-3-s1",
+          "type": "fact",
+          "eyebrow": "Oha-Effekt: Weltkarte",
+          "title": "Wie uns die klassische Weltkarte täuscht",
+          "body": "Wer eine kugelrunde Erde flach auf Papier drückt (**Mercator-Projektion**), verzerrt die Gebiete nahe den Polen extrem: **Grönland** wirkt fast so riesig wie **Afrika**. In Wahrheit ist Afrika **14-mal so groß** – die USA, China, Indien, Japan und fast ganz Europa passen problemlos *gleichzeitig* in Afrika hinein!",
+          "callout": "Und das Sand-Paradox: Obwohl Wüsten voller Sand sind, importieren Metropolen wie Dubai Bausand aus Australien – Wüstensand wurde vom Wind zu glatten Kugeln geschliffen und verzahnt sich im Beton nicht!"
+        },
+        {
+          "id": "aha-3-s2",
+          "type": "tf",
+          "statement": "Die Chinesische Mauer ist das einzige menschengemachte Bauwerk, das Astronauten aus dem Weltall problemlos mit bloßem Auge sehen können.",
+          "answer": false,
+          "explanation": "Falsch! Ein extrem hartnäckiger Mythos (entstand schon im 18. Jh., lange vor der Raumfahrt). Sie ist nur wenige Meter breit und hat dieselbe Farbe wie die Landschaft – Astronauten sehen sie ohne Teleobjektiv nicht."
+        },
+        {
+          "id": "aha-3-s3",
+          "type": "mc",
+          "question": "Ungefähr wie viel Mal größer ist der Kontinent Afrika in Wirklichkeit als Grönland?",
+          "options": [
+            "Etwa gleich groß (1,2-mal)",
+            "Etwa 3-mal so groß",
+            "Etwa 14-mal so groß",
+            "Grönland ist tatsächlich größer als Afrika"
+          ],
+          "answer": 2,
+          "explanation": "Afrika hat rund 30,3 Mio. km², Grönland rund 2,16 Mio. km² – also etwa ein Vierzehntel."
+        },
+        {
+          "id": "aha-3-s4",
+          "type": "mc",
+          "question": "Warum müssen manche Wüstenstaaten (z. B. für Wolkenkratzer in Dubai) trotz endloser Sanddünen Bausand aus dem Ausland importieren?",
+          "options": [
+            "Weil Wüstensand gesetzlich geschützt ist",
+            "Weil Wüstensand vom Wind zu glatt/rund geschliffen ist und im Beton nicht stabil bindet",
+            "Weil Wüstensand sich in Wasser sofort auflöst",
+            "Weil er zu schwer für Lastwagen ist"
+          ],
+          "answer": 1,
+          "explanation": "Für stabilen Beton braucht man kantigen Fluss- oder Meeressand, dessen Körner sich ineinander verhaken."
+        },
+        {
+          "id": "aha-3-s5",
+          "type": "cloze",
+          "prompt": "Weil sich seine Aleuten-Inseln über den 180. Längengrad erstrecken, ist {{Alaska}} gleichzeitig der nördlichste, westlichste UND östlichste Bundesstaat der USA.",
+          "answer": "Alaska",
+          "choices": ["Alaska", "Hawaii", "Kalifornien", "Maine"],
+          "explanation": "Die westlichsten Inseln Alaskas liegen geografisch bereits auf der östlichen Erdhalbkugel!"
+        }
+      ]
+    },
+    {
+      "id": "aha-4",
+      "title": "4. Körper, Physik & entlarvte Alltagsmythen",
+      "subtitle": "Zungenkarte, GPS & Einstein, Diamanten und 3.000 Jahre alter Honig",
+      "durationMinutes": 4,
+      "takeaways": [
+        "Die ‚Zungenkarte‘ (süß vorne, bitter hinten) ist falsch – alle Geschmacksknospen erkennen alle Grundgeschmäcker.",
+        "Ohne Einsteins Relativitätstheorie im GPS-Code läge dein Handy-Navi schon nach einem Tag über 10 Kilometer daneben!",
+        "Echter Honig verdirbt praktisch nie; Diamanten entstehen nicht aus Kohle, sondern meist tief im Erdmantel aus Uralt-Kohlenstoff."
+      ],
+      "steps": [
+        {
+          "id": "aha-4-s1",
+          "type": "fact",
+          "eyebrow": "Oha-Effekt: Physik im Handy",
+          "title": "Ohne Albert Einstein fände dein Navi nicht mal deine Straße",
+          "body": "Laut **Einsteins Relativitätstheorie** vergeht Zeit im schwächeren Schwerefeld weit oben im All minimal schneller als unten auf der Erde. Die Atomuhren in **GPS-Satelliten** gehen pro Tag rund **38 Mikrosekunden** schneller als Uhren am Boden. Würde man das nicht permanent herausrechnen, würde sich dein Handy-Standort jeden einzelnen Tag um über **10 Kilometer** verschieben!",
+          "callout": "Und in der Küche? **Echter, trocken gelagerter Honig** verdirbt praktisch nie – wegen seines geringen Wassergehalts und natürlichem Wasserstoffperoxid fanden Archäologen in ägyptischen Gräbern über 3.000 Jahre alten, noch essbaren Honig!"
+        },
+        {
+          "id": "aha-4-s2",
+          "type": "tf",
+          "statement": "Auf der menschlichen Zunge schmeckt man ‚süß‘ ausschließlich an der Zungenspitze und ‚bitter‘ nur ganz hinten.",
+          "answer": false,
+          "explanation": "Falsch! Diese berühmte ‚Zungenkarte‘ entstand durch eine Fehlinterpretation einer deutschen Studie von 1901. Tatsächlich sitzen Rezeptoren für alle Grundgeschmäcker überall auf der Zunge."
+        },
+        {
+          "id": "aha-4-s3",
+          "type": "tf",
+          "statement": "Natürliche Diamanten entstehen in der Regel aus zusammengepresster Steinkohle.",
+          "answer": false,
+          "explanation": "Falsch! Die meisten natürlichen Diamanten entstanden vor 1 bis 3 Milliarden Jahren tief im Erdmantel – lange bevor es überhaupt Landpflanzen (und damit Kohle) auf der Erde gab!"
+        },
+        {
+          "id": "aha-4-s4",
+          "type": "mc",
+          "question": "Was würde mit der GPS-Navigation auf deinem Smartphone passieren, wenn die Satelliten Einsteins Relativitätstheorie (Zeitdilatation) nicht korrigieren würden?",
+          "options": [
+            "Nichts – der Effekt wäre erst nach 1.000 Jahren messbar",
+            "Die Positionsangabe läge schon nach einem einzigen Tag um über 10 Kilometer daneben",
+            "GPS würde nur noch nachts funktionieren",
+            "Die Satelliten würden abstürzen"
+          ],
+          "answer": 1,
+          "explanation": "Da Licht (Funksignale) ~300.000 km pro Sekunde zurücklegt, entsprechen 38 Mikrosekunden Zeitfehler pro Tag über 11 km Abweichung!"
+        },
+        {
+          "id": "aha-4-s5",
+          "type": "cloze",
+          "prompt": "Durch ständigen Umbau der Knochenzellen erneuert der menschliche Körper sein gesamtes Skelett etwa alle {{7 bis 10}} Jahre.",
+          "answer": "7 bis 10",
+          "choices": ["7 bis 10", "1 bis 2", "30 bis 40", "nie nach dem 18. Lebensjahr"],
+          "explanation": "Knochen sind kein totes Gerüst, sondern hochaktives, lebendiges Gewebe!"
+        }
+      ]
+    }
+  ]
+}

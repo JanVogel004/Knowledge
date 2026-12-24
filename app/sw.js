@@ -1,4 +1,4 @@
-const CACHE = 'knowledge-v4';
+const CACHE = 'knowledge-v5';
 
 const APP_ASSETS = [
   './',

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="aha-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="52%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="aha-glow" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#aha-bg)"/>
+  <circle cx="400" cy="205" r="220" fill="url(#aha-glow)"/>
+  <!-- Orbit rings & sparks -->
+  <g transform="translate(400 205)" stroke="#fde68a" fill="none" opacity="0.35">
+    <ellipse rx="230" ry="72" transform="rotate(-16)" stroke-width="3" stroke-dasharray="10 8"/>
+    <ellipse rx="180" ry="56" transform="rotate(18)" stroke-width="2"/>
+  </g>
+  <!-- Big glowing lightbulb / mind-blown core -->
+  <g transform="translate(400 205)">
+    <path d="M0 -110 C-62 -110 -106 -64 -106 -4 C-106 34 -85 68 -54 88 C-46 93 -42 102 -42 112 L-42 128 C-42 140 -32 150 -20 150 L20 150 C32 150 42 140 42 128 L42 112 C42 102 46 93 54 88 C85 68 106 34 106 -4 C106 -64 62 -110 0 -110 Z" fill="#fef08a"/>
+    <rect x="-34" y="158" width="68" height="18" rx="9" fill="#f59e0b"/>
+    <rect x="-24" y="182" width="48" height="14" rx="7" fill="#fbbf24"/>
+    <!-- Lightning / sparkle inside bulb -->
+    <polygon points="8,-62 -28,6 4,6 -12,64 34,-12 2,-12" fill="#4f46e5"/>
+  </g>
+  <!-- 4-point sparkles -->
+  <g fill="#ffffff">
+    <polygon points="180,105 188,125 208,133 188,141 180,161 172,141 152,133 172,125"/>
+    <polygon points="625,95 631,111 647,117 631,123 625,139 619,123 603,117 619,111" fill="#fde047"/>
+    <polygon points="650,285 656,299 670,305 656,311 650,325 644,311 630,305 644,299" fill="#38bdf8"/>
+    <polygon points="155,300 160,312 172,317 160,322 155,334 150,322 138,317 150,312" fill="#f472b6"/>
+  </g>
+</svg>

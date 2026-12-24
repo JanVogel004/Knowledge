@@ -82,6 +82,17 @@
   ],
   "topics": [
     {
+      "slug": "aha-fakten",
+      "title": "Oha! Verblüffende Fakten & Irrtümer",
+      "subtitle": "Verrückte Zeitlinien, Natur-Wunder, Karten-Illusionen & entlarvte Mythen",
+      "category": "natur-technik",
+      "tpCategory": "wissenschaft-technik",
+      "accent": "#f59e0b",
+      "image": "./assets/topics/aha-fakten.svg",
+      "estimatedMinutes": 16,
+      "difficulty": "Oha-Effekt"
+    },
+    {
       "slug": "erster-weltkrieg",
       "title": "Der Erste Weltkrieg (1914–1918)",
       "subtitle": "Julikrise, Stellungskrieg, Fronten weltweit & Zusammenbruch der Kaiserreiche",
