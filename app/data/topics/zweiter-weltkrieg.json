@@ -45,7 +45,12 @@
           "type": "cloze",
           "prompt": "In der geheimen britischen Entschlüsselungszentrale {{Bletchley Park}} knackten Mathematiker wie Alan Turing den deutschen Funkcode ‚Enigma‘.",
           "answer": "Bletchley Park",
-          "choices": ["Bletchley Park", "Los Alamos", "Peenemünde", "Scapa Flow"],
+          "choices": [
+            "Bletchley Park",
+            "Los Alamos",
+            "Peenemünde",
+            "Scapa Flow"
+          ],
           "explanation": "Wichtige Vorarbeit hatten bereits polnische Kryptoanalytiker (Marian Rejewski u. a.) vor 1939 geleistet."
         },
         {
@@ -107,7 +112,12 @@
           "type": "cloze",
           "prompt": "Die studentische Widerstandsgruppe in München um Hans und Sophie Scholl verteilte Flugblätter gegen das NS-Regime unter dem Namen {{Weiße Rose}}.",
           "answer": "Weiße Rose",
-          "choices": ["Weiße Rose", "Edelweißpiraten", "Rote Kapelle", "Kreisauer Kreis"],
+          "choices": [
+            "Weiße Rose",
+            "Edelweißpiraten",
+            "Rote Kapelle",
+            "Kreisauer Kreis"
+          ],
           "explanation": "Hans und Sophie Scholl sowie Christoph Probst wurden im Februar 1943 verhaftet und hingerichtet."
         },
         {
@@ -169,12 +179,12 @@
           "type": "order",
           "question": "Ordne diese Ereignisse des Pazifikkriegs zeitlich:",
           "items": [
-            "Japanischer Angriff auf Pearl Harbor (Dez. 1941)",
-            "Seeschlacht bei Midway (Juni 1942)",
-            "Schlacht um Iwo Jima (Feb./März 1945)",
-            "Kapitulation Japans an Bord der USS Missouri (Sept. 1945)"
+            "Japanischer Angriff auf Pearl Harbor",
+            "Seeschlacht bei Midway",
+            "Schlacht um Iwo Jima",
+            "Kapitulation Japans an Bord der USS Missouri"
           ],
-          "explanation": "Nach den Atombombenabwürfen im August 1945 erfolgte die formelle Unterzeichnung am 2. September 1945 in der Bucht von Tokio."
+          "explanation": "Chronologie: Pearl Harbor (Dez. 1941) → Midway (Juni 1942) → Iwo Jima (Feb./März 1945) → Kapitulation (2. Sept. 1945)."
         },
         {
           "id": "wk2-3-s4",
@@ -237,7 +247,12 @@
           "type": "cloze",
           "prompt": "Auf der Konferenz von {{Potsdam}} im Sommer 1945 berieten Truman, Churchill/Attlee und Stalin über die Nachkriegsordnung in Europa.",
           "answer": "Potsdam",
-          "choices": ["Potsdam", "Versailles", "Genf", "München"],
+          "choices": [
+            "Potsdam",
+            "Versailles",
+            "Genf",
+            "München"
+          ],
           "explanation": "Im Schloss Cecilienhof in Potsdam einigten sich die Alliierten auf Prinzipien wie Entnazifizierung, Demilitarisierung und Reparationen."
         },
         {

@@ -175,9 +175,9 @@
       "subtitle": "Erste E-Mail, HTML, Linux, iPhone 2007 & QR-Codes",
       "durationMinutes": 4,
       "takeaways": [
-        "1971 verschickte Ray Tomlinson die erste E-Mail und wÃ¤hlte dafÃ¼r das @-Zeichen.",
+        "1971 verschickte Ray Tomlinson die erste E-Mail und wählte dafür das @-Zeichen.",
         "Der QR-Code wurde 1994 in Japan von Denso Wave erfunden, um Autoteile schneller zu scannen.",
-        "Linus Torvalds verÃ¶ffentlichte 1991 den Open-Source-Kernel Linux; 2007 stellte Steve Jobs das erste iPhone vor."
+        "Linus Torvalds veröffentlichte 1991 den Open-Source-Kernel Linux; 2007 stellte Steve Jobs das erste iPhone vor."
       ],
       "steps": [
         {
@@ -185,26 +185,26 @@
           "type": "fact",
           "eyebrow": "Alltagstechnik mit Geschichte",
           "title": "Woher @-Zeichen, Bluetooth und QR-Code kommen",
-          "body": "Viele Technik-Namen haben geniale UrsprÃ¼nge: **Bluetooth** heiÃŸt nach dem dÃ¤nischen WikingerkÃ¶nig **Harald Blauzahn** (der StÃ¤mme vereinte â€“ das Logo kombiniert seine Runen H und B!). Der **QR-Code** (â€šQuick Responseâ€˜) entstand 1994 beim Toyota-Zulieferer Denso Wave in Japan. Und das **@-Zeichen** wÃ¤hlte Ray Tomlinson 1971 fÃ¼r die erste E-Mail (â€šuser at hostâ€˜).",
-          "callout": "Das Wort â€š**Bug**â€˜ fÃ¼r einen Computerfehler wurde 1947 weltberÃ¼hmt, als das Team um Pionierin **Grace Hopper** buchstÃ¤blich eine tote Motte aus einem Relais-Rechner zog und ins Logbuch klebte!"
+          "body": "Viele Technik-Namen haben geniale Ursprünge: **Bluetooth** heißt nach dem dänischen Wikingerkönig **Harald Blauzahn** (der Stämme vereinte – das Logo kombiniert seine Runen H und B!). Der **QR-Code** (‚Quick Response‘) entstand 1994 beim Toyota-Zulieferer Denso Wave in Japan. Und das **@-Zeichen** wählte Ray Tomlinson 1971 für die erste E-Mail (‚user at host‘).",
+          "callout": "Das Wort ‚**Bug**‘ für einen Computerfehler wurde 1947 weltberühmt, als das Team um Pionierin **Grace Hopper** buchstäblich eine tote Motte aus einem Relais-Rechner zog und ins Logbuch klebte!"
         },
         {
           "id": "ki-4-s2",
           "type": "mc",
-          "question": "Nach welcher historischen PersÃ¶nlichkeit ist der Funkstandard â€šBluetoothâ€˜ benannt?",
+          "question": "Nach welcher historischen Persönlichkeit ist der Funkstandard ‚Bluetooth‘ benannt?",
           "options": [
             "Nach dem schwedischen Erfinder Alfred Nobel",
-            "Nach dem dÃ¤nischen WikingerkÃ¶nig Harald Blauzahn",
+            "Nach dem dänischen Wikingerkönig Harald Blauzahn",
             "Nach einem britischen Admiral",
-            "Nach einem rÃ¶mischen Kaiser"
+            "Nach einem römischen Kaiser"
           ],
           "answer": 1,
-          "explanation": "Harald â€šBlÃ¥tandâ€˜ vereinigte DÃ¤nemark und Norwegen â€“ genau wie Bluetooth verschiedene GerÃ¤te drahtlos verbindet."
+          "explanation": "Harald ‚Blåtand‘ vereinigte Dänemark und Norwegen – genau wie Bluetooth verschiedene Geräte drahtlos verbindet."
         },
         {
           "id": "ki-4-s3",
           "type": "cloze",
-          "prompt": "Das freie Betriebssystem-Kernprojekt {{Linux}} wurde 1991 vom finnischen Studenten Linus Torvalds gestartet und lÃ¤uft heute auf fast allen Webservern und Android-Handys.",
+          "prompt": "Das freie Betriebssystem-Kernprojekt {{Linux}} wurde 1991 vom finnischen Studenten Linus Torvalds gestartet und läuft heute auf fast allen Webservern und Android-Handys.",
           "answer": "Linux",
           "choices": [
             "Linux",
@@ -212,14 +212,14 @@
             "MS-DOS",
             "Symbian"
           ],
-          "explanation": "Sein Maskottchen ist der berÃ¼hmte Pinguin â€šTuxâ€˜."
+          "explanation": "Sein Maskottchen ist der berühmte Pinguin ‚Tux‘."
         },
         {
           "id": "ki-4-s4",
           "type": "tf",
-          "statement": "Der QR-Code (â€šQuick Responseâ€˜) wurde ursprÃ¼nglich in den 1990er-Jahren in Japan fÃ¼r die Automobilindustrie entwickelt.",
+          "statement": "Der QR-Code (‚Quick Response‘) wurde ursprünglich in den 1990er-Jahren in Japan für die Automobilindustrie entwickelt.",
           "answer": true,
-          "explanation": "Richtig! Denso Wave machte das Patent Ã¶ffentlich nutzbar, weshalb QR-Codes sich weltweit durchsetzten."
+          "explanation": "Richtig! Denso Wave machte das Patent öffentlich nutzbar, weshalb QR-Codes sich weltweit durchsetzten."
         }
       ]
     }

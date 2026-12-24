@@ -31,7 +31,12 @@
           "id": "de-his-1-s2",
           "type": "mc",
           "question": "In welcher Stadt befand sich die berühmte Kaiserpfalz und der Dom mit dem Thron Karls des Großen?",
-          "options": ["Köln", "Aachen", "Nürnberg", "Wien"],
+          "options": [
+            "Köln",
+            "Aachen",
+            "Nürnberg",
+            "Wien"
+          ],
           "answer": 1,
           "explanation": "Der Aachener Dom war 1978 das allererste deutsche Bauwerk auf der UNESCO-Welterbeliste."
         },
@@ -40,7 +45,12 @@
           "type": "cloze",
           "prompt": "Die habsburgische Herrscherin {{Maria Theresia}} führte 1774 in den österreichischen Erblanden die allgemeine Schulpflicht ein.",
           "answer": "Maria Theresia",
-          "choices": ["Maria Theresia", "Kaiserin Sisi", "Katharina die Große", "Queen Victoria"],
+          "choices": [
+            "Maria Theresia",
+            "Kaiserin Sisi",
+            "Katharina die Große",
+            "Queen Victoria"
+          ],
           "explanation": "Sie hatte übrigens 16 Kinder – darunter die spätere französische Königin Marie Antoinette!"
         },
         {
@@ -75,7 +85,12 @@
           "id": "de-his-2-s2",
           "type": "mc",
           "question": "In welchem Gebäude tagte 1848/49 die erste frei gewählte deutsche Nationalversammlung?",
-          "options": ["Im Berliner Reichstag", "In der Frankfurter Paulskirche", "Im Wiener Stephansdom", "Im Schloss Neuschwanstein"],
+          "options": [
+            "Im Berliner Reichstag",
+            "In der Frankfurter Paulskirche",
+            "Im Wiener Stephansdom",
+            "Im Schloss Neuschwanstein"
+          ],
           "answer": 1,
           "explanation": "Die Farben Schwarz-Rot-Gold setzten sich damals als Symbol für Einheit und Freiheit durch."
         },
@@ -84,19 +99,24 @@
           "type": "order",
           "question": "Ordne diese Ereignisse des 19. Jahrhunderts chronologisch:",
           "items": [
-            "Wiener Kongress (1814/15)",
-            "Märzrevolution & Frankfurter Paulskirche (1848)",
-            "Ausgleich: Gründung von Österreich-Ungarn (1867)",
-            "Gründung des Deutschen Kaiserreichs in Versailles (1871)"
+            "Wiener Kongress",
+            "Märzrevolution & Frankfurter Paulskirche",
+            "Ausgleich: Gründung von Österreich-Ungarn",
+            "Gründung des Deutschen Kaiserreichs in Versailles"
           ],
-          "explanation": "Zwischen Wiener Kongress und Reichsgründung lagen gut 55 Jahre voller Umbrüche."
+          "explanation": "Chronologie: Wiener Kongress (1814/15) → Paulskirche (1848) → Österreich-Ungarn (1867) → Deutsches Kaiserreich (1871)."
         },
         {
           "id": "de-his-2-s4",
           "type": "cloze",
           "prompt": "Der preußische Staatsmann {{Otto von Bismarck}} war von 1871 bis 1890 der erste Reichskanzler des Deutschen Kaiserreichs.",
           "answer": "Otto von Bismarck",
-          "choices": ["Otto von Bismarck", "Klemens von Metternich", "Konrad Adenauer", "Friedrich Ebert"],
+          "choices": [
+            "Otto von Bismarck",
+            "Klemens von Metternich",
+            "Konrad Adenauer",
+            "Friedrich Ebert"
+          ],
           "explanation": "Er erhielt wegen seiner Politik den Beinamen ‚der Eiserne Kanzler‘."
         }
       ]
@@ -124,7 +144,12 @@
           "id": "de-his-3-s2",
           "type": "mc",
           "question": "Wer war von 1949 bis 1963 der erste Bundeskanzler der Bundesrepublik Deutschland?",
-          "options": ["Ludwig Erhard", "Konrad Adenauer", "Willy Brandt", "Helmut Schmidt"],
+          "options": [
+            "Ludwig Erhard",
+            "Konrad Adenauer",
+            "Willy Brandt",
+            "Helmut Schmidt"
+          ],
           "answer": 1,
           "explanation": "Adenauer war bei Amtsantritt bereits 73 Jahre alt und setzte auf Westbindung und deutsch-französische Freundschaft (Élysée-Vertrag 1963)."
         },
@@ -132,7 +157,12 @@
           "id": "de-his-3-s3",
           "type": "mc",
           "question": "Welcher österreichische Außenminister verkündete am 15. Mai 1955 vom Balkon des Schlosses Belvedere den Satz ‚Österreich ist frei!‘?",
-          "options": ["Bruno Kreisky", "Leopold Figl", "Karl Renner", "Julius Raab"],
+          "options": [
+            "Bruno Kreisky",
+            "Leopold Figl",
+            "Karl Renner",
+            "Julius Raab"
+          ],
           "answer": 1,
           "explanation": "Dies war der historische Moment der Unterzeichnung des Österreichischen Staatsvertrags."
         },
@@ -141,7 +171,12 @@
           "type": "cloze",
           "prompt": "Der Artikel 1 Absatz 1 des deutschen Grundgesetzes lautet: ‚Die {{Würde}} des Menschen ist unantastbar.‘",
           "answer": "Würde",
-          "choices": ["Würde", "Freiheit", "Meinung", "Gleichheit"],
+          "choices": [
+            "Würde",
+            "Freiheit",
+            "Meinung",
+            "Gleichheit"
+          ],
           "explanation": "Dieser Satz steht unter der ‚Ewigkeitsgarantie‘ (Art. 79 Abs. 3) und darf niemals abgeschafft werden."
         }
       ]

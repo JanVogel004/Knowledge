@@ -175,23 +175,23 @@
       "subtitle": "206 Knochen, Blutgruppen, Vitamine & Tierrekorde",
       "durationMinutes": 4,
       "takeaways": [
-        "Ein erwachsener Mensch besitzt 206 Knochen; der grÃ¶ÃŸte ist der Oberschenkelknochen (Femur), der kleinste der SteigbÃ¼gel im Ohr.",
+        "Ein erwachsener Mensch besitzt 206 Knochen; der größte ist der Oberschenkelknochen (Femur), der kleinste der Steigbügel im Ohr.",
         "Karl Landsteiner entdeckte 1901 das AB0-Blutgruppensystem (0 negativ = Universalspender bei Erythrozyten).",
-        "Das grÃ¶ÃŸte Organ des Menschen ist die Haut (~1,5â€“2 mÂ²); das grÃ¶ÃŸte Tier aller Zeiten ist der Blauwal."
+        "Das größte Organ des Menschen ist die Haut (~1,5–2 m²); das größte Tier aller Zeiten ist der Blauwal."
       ],
       "steps": [
         {
           "id": "kb-4-s1",
           "type": "fact",
-          "eyebrow": "Anatomie-Fakten fÃ¼r Quizze",
-          "title": "206 Knochen, 3 Millimeter SteigbÃ¼gel und AB0",
-          "body": "Babys kommen mit rund 300 weichen Knochen zur Welt, die bis zum Erwachsenenalter zu **206 Knochen** zusammenwachsen. Der kleinste Knochen ist der winzige **SteigbÃ¼gel** im Mittelohr (ca. 3 mm), der lÃ¤ngste der **Oberschenkelknochen**. Und fÃ¼r den Blutdruck misst der Arzt mit einem **Sphygmomanometer**!",
-          "callout": "Vitamin-Klassiker: Mangel an **Vitamin C** verursachte bei Seefahrern frÃ¼her **Skorbut** â€“ britische Matrosen bekamen deshalb Zitronen- bzw. Limettensaft an Bord!"
+          "eyebrow": "Anatomie-Fakten für Quizze",
+          "title": "206 Knochen, 3 Millimeter Steigbügel und AB0",
+          "body": "Babys kommen mit rund 300 weichen Knochen zur Welt, die bis zum Erwachsenenalter zu **206 Knochen** zusammenwachsen. Der kleinste Knochen ist der winzige **Steigbügel** im Mittelohr (ca. 3 mm), der längste der **Oberschenkelknochen**. Und für den Blutdruck misst der Arzt mit einem **Sphygmomanometer**!",
+          "callout": "Vitamin-Klassiker: Mangel an **Vitamin C** verursachte bei Seefahrern früher **Skorbut** – britische Matrosen bekamen deshalb Zitronen- bzw. Limettensaft an Bord!"
         },
         {
           "id": "kb-4-s2",
           "type": "mc",
-          "question": "Wo im menschlichen KÃ¶rper befindet sich der kleinste Knochen (der SteigbÃ¼gel)?",
+          "question": "Wo im menschlichen Körper befindet sich der kleinste Knochen (der Steigbügel)?",
           "options": [
             "Im kleinen Zeh",
             "Im Mittelohr",
@@ -199,12 +199,12 @@
             "Im kleinen Finger"
           ],
           "answer": 1,
-          "explanation": "Zusammen mit Hammer und Amboss Ã¼bertrÃ¤gt der SteigbÃ¼gel Schallschwingungen aufs Innenohr."
+          "explanation": "Zusammen mit Hammer und Amboss überträgt der Steigbügel Schallschwingungen aufs Innenohr."
         },
         {
           "id": "kb-4-s3",
           "type": "mc",
-          "question": "Welche Mangelkrankheit befiel frÃ¼her Seeleute auf langen Schiffsreisen, wenn ihnen Vitamin C fehlte?",
+          "question": "Welche Mangelkrankheit befiel früher Seeleute auf langen Schiffsreisen, wenn ihnen Vitamin C fehlte?",
           "options": [
             "Rachitis",
             "Skorbut",
@@ -212,12 +212,12 @@
             "Beriberi"
           ],
           "answer": 1,
-          "explanation": "Vitamin-D-Mangel lÃ¶st dagegen Rachitis aus; Vitamin-B1-Mangel verursacht Beriberi."
+          "explanation": "Vitamin-D-Mangel löst dagegen Rachitis aus; Vitamin-B1-Mangel verursacht Beriberi."
         },
         {
           "id": "kb-4-s4",
           "type": "cloze",
-          "prompt": "Der Ã¶sterreichische Mediziner {{Karl Landsteiner}} entdeckte 1901 das AB0-Blutgruppensystem und erhielt dafÃ¼r den Nobelpreis.",
+          "prompt": "Der österreichische Mediziner {{Karl Landsteiner}} entdeckte 1901 das AB0-Blutgruppensystem und erhielt dafür den Nobelpreis.",
           "answer": "Karl Landsteiner",
           "choices": [
             "Karl Landsteiner",

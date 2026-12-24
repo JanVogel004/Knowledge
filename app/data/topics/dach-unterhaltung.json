@@ -31,7 +31,12 @@
           "id": "de-unt-1-s2",
           "type": "mc",
           "question": "Welchem österreichischen Musiker gelang 1986 mit ‚Rock Me Amadeus‘ der bislang einzige deutschsprachige Nummer-1-Hit in den US-Billboard-Charts?",
-          "options": ["Udo Jürgens", "Falco", "Rainhard Fendrich", "DJ Ötzi"],
+          "options": [
+            "Udo Jürgens",
+            "Falco",
+            "Rainhard Fendrich",
+            "DJ Ötzi"
+          ],
           "answer": 1,
           "explanation": "Falcos bürgerlicher Name war Johann ‚Hans‘ Hölzel; sein Künstlername leitete sich vom DDR-Skispringer Falko Weißpflog ab!"
         },
@@ -40,7 +45,12 @@
           "type": "cloze",
           "prompt": "Das 1984 erschienene Erfolgsalbum ‚4630 {{Bochum}}‘ machte Herbert Grönemeyer zu einem der erfolgreichsten Musiker Deutschlands.",
           "answer": "Bochum",
-          "choices": ["Bochum", "Dortmund", "Essen", "Düsseldorf"],
+          "choices": [
+            "Bochum",
+            "Dortmund",
+            "Essen",
+            "Düsseldorf"
+          ],
           "explanation": "4630 war damals die vierstellige Postleitzahl von Bochum."
         },
         {
@@ -89,14 +99,24 @@
           "type": "cloze",
           "prompt": "Das 2007 mit dem Auslands-Oscar ausgezeichnete Stasi-Drama von Florian Henckel von Donnersmarck heißt ‚Das Leben der {{Anderen}}‘.",
           "answer": "Anderen",
-          "choices": ["Anderen", "Fremden", "Bürger", "Nachbarn"],
+          "choices": [
+            "Anderen",
+            "Fremden",
+            "Bürger",
+            "Nachbarn"
+          ],
           "explanation": "Ulrich Mühe spielte darin unvergesslich den Stasi-Hauptmann Gerd Wiesler."
         },
         {
           "id": "de-unt-2-s4",
           "type": "mc",
           "question": "Welcher deutsche Regisseur inszenierte 1981 den weltbekannten U-Boot-Film ‚Das Boot‘?",
-          "options": ["Wim Wenders", "Wolfgang Petersen", "Roland Emmerich", "Werner Herzog"],
+          "options": [
+            "Wim Wenders",
+            "Wolfgang Petersen",
+            "Roland Emmerich",
+            "Werner Herzog"
+          ],
           "answer": 1,
           "explanation": "‚Das Boot‘ wurde für sechs Oscars nominiert und öffnete Petersen die Türen nach Hollywood."
         }
@@ -125,7 +145,12 @@
           "id": "de-unt-3-s2",
           "type": "mc",
           "question": "Wie hieß der bürgerliche Name des berühmten deutschen Humoristen ‚Loriot‘?",
-          "options": ["Heinz Erhardt", "Vicco von Bülow", "Otto Waalkes", "Dieter Hallervorden"],
+          "options": [
+            "Heinz Erhardt",
+            "Vicco von Bülow",
+            "Otto Waalkes",
+            "Dieter Hallervorden"
+          ],
           "answer": 1,
           "explanation": "‚Loriot‘ ist das französische Wort für den Vogel Pirol – das Wappentier der Familie von Bülow."
         },
@@ -134,7 +159,12 @@
           "type": "cloze",
           "prompt": "Der britische Kult-Sketch ‚{{Dinner for One}}‘ mit Miss Sophie und Butler James läuft in Deutschland, Österreich und der Schweiz seit Jahrzehnten traditionell an Silvester.",
           "answer": "Dinner for One",
-          "choices": ["Dinner for One", "Monty Python", "Mr. Bean", "Fawlty Towers"],
+          "choices": [
+            "Dinner for One",
+            "Monty Python",
+            "Mr. Bean",
+            "Fawlty Towers"
+          ],
           "explanation": "Aufgezeichnet wurde er 1963 beim NDR in Hamburg – ‚The same procedure as every year, James!‘"
         },
         {

@@ -139,12 +139,12 @@
           "type": "order",
           "question": "Bringe diese bahnbrechenden Erfindungen in die richtige zeitliche Reihenfolge:",
           "items": [
-            "Verbesserte Dampfmaschine durch James Watt (~1776)",
-            "Erste brauchbare Glühlampe / Stromnetze (~1879)",
-            "Entdeckung des Penicillins (1928)",
-            "Erfindung des Transistors (1947)"
+            "Verbesserte Dampfmaschine durch James Watt",
+            "Erste praxistaugliche Glühlampe & Stromnetze",
+            "Entdeckung des Penicillins",
+            "Erfindung des Transistors"
           ],
-          "explanation": "Mechanische Energie, Elektrifizierung, moderne Medizin und Mikroelektronik bauten in knapp 170 Jahren aufeinander auf."
+          "explanation": "Chronologie: Dampfmaschine (~1776) → Glühlampe (~1879) → Penicillin (1928) → Transistor (1947)."
         },
         {
           "id": "pe-3-s3",
@@ -170,27 +170,27 @@
     },
     {
       "id": "pe-4",
-      "title": "4. Chemische Symbole, Mohs-HÃ¤rte & MaÃŸeinheiten",
+      "title": "4. Chemische Symbole, Mohs-Härte & Maßeinheiten",
       "subtitle": "Au, Ag, Hg, Diamant vs. Korund & Celsius bis Kelvin",
       "durationMinutes": 4,
       "takeaways": [
         "Viele Elementsymbole stammen aus dem Lateinischen: Au (Gold/Aurum), Ag (Silber/Argentum), Fe (Eisen/Ferrum), Hg (Quecksilber).",
-        "Auf der Mohs-HÃ¤rteskala (1â€“10) hat Talk 1, Quarz 7, Korund (Rubin/Saphir) 9 und Diamant 10.",
-        "Der absolute Nullpunkt liegt bei 0 Kelvin = -273,15 Â°C."
+        "Auf der Mohs-Härteskala (1–10) hat Talk 1, Quarz 7, Korund (Rubin/Saphir) 9 und Diamant 10.",
+        "Der absolute Nullpunkt liegt bei 0 Kelvin = -273,15 °C."
       ],
       "steps": [
         {
           "id": "pe-4-s1",
           "type": "fact",
           "eyebrow": "Trivial-Pursuit-Klassiker Chemie",
-          "title": "Warum Gold â€šAuâ€˜ und Quecksilber â€šHgâ€˜ heiÃŸt",
-          "body": "Im Periodensystem Ã¼berraschen oft lateinische oder griechische KÃ¼rzel: **Au** (*Aurum* = Gold), **Ag** (*Argentum* = Silber), **Fe** (*Ferrum* = Eisen), **Pb** (*Plumbum* = Blei), **Na** (Natrium) und **Hg** (*Hydrargyrum* = â€šflÃ¼ssiges Silberâ€˜ = **Quecksilber** â€“ das einzige bei Raumtemperatur flÃ¼ssige Metall!).",
-          "callout": "Auf der **Mohs-HÃ¤rteskala** fÃ¼r Mineralien liegt direkt unter dem Diamanten (HÃ¤rte 10) auf Stufe 9 der **Korund** â€“ dazu gehÃ¶ren sowohl Rubine als auch Saphire!"
+          "title": "Warum Gold ‚Au‘ und Quecksilber ‚Hg‘ heißt",
+          "body": "Im Periodensystem überraschen oft lateinische oder griechische Kürzel: **Au** (*Aurum* = Gold), **Ag** (*Argentum* = Silber), **Fe** (*Ferrum* = Eisen), **Pb** (*Plumbum* = Blei), **Na** (Natrium) und **Hg** (*Hydrargyrum* = ‚flüssiges Silber‘ = **Quecksilber** – das einzige bei Raumtemperatur flüssige Metall!).",
+          "callout": "Auf der **Mohs-Härteskala** für Mineralien liegt direkt unter dem Diamanten (Härte 10) auf Stufe 9 der **Korund** – dazu gehören sowohl Rubine als auch Saphire!"
         },
         {
           "id": "pe-4-s2",
           "type": "mc",
-          "question": "Welches Element verbirgt sich hinter dem chemischen Symbol â€šHgâ€˜?",
+          "question": "Welches Element verbirgt sich hinter dem chemischen Symbol ‚Hg‘?",
           "options": [
             "Helium",
             "Quecksilber",
@@ -198,12 +198,12 @@
             "Wasserstoff"
           ],
           "answer": 1,
-          "explanation": "Von griechisch â€šhydrargyrosâ€˜ (Wassersilber). Bei -39 Â°C gefriert es, bei Raumtemperatur ist es flÃ¼ssig."
+          "explanation": "Von griechisch ‚hydrargyros‘ (Wassersilber). Bei -39 °C gefriert es, bei Raumtemperatur ist es flüssig."
         },
         {
           "id": "pe-4-s3",
           "type": "mc",
-          "question": "Welches Mineral liegt auf der Mohs-HÃ¤rteskala auf Stufe 9 â€“ direkt unter dem Diamanten (Stufe 10)?",
+          "question": "Welches Mineral liegt auf der Mohs-Härteskala auf Stufe 9 – direkt unter dem Diamanten (Stufe 10)?",
           "options": [
             "Quarz",
             "Korund (z. B. Rubin & Saphir)",
@@ -216,15 +216,15 @@
         {
           "id": "pe-4-s4",
           "type": "cloze",
-          "prompt": "Die tiefstmÃ¶gliche Temperatur im Universum â€“ der absolute Nullpunkt (0 Kelvin) â€“ liegt bei rund {{-273,15 Â°C}}.",
-          "answer": "-273,15 Â°C",
+          "prompt": "Die tiefstmögliche Temperatur im Universum – der absolute Nullpunkt (0 Kelvin) – liegt bei rund {{-273,15 °C}}.",
+          "answer": "-273,15 °C",
           "choices": [
-            "-273,15 Â°C",
-            "-100 Â°C",
-            "-459 Â°C",
-            "-180 Â°C"
+            "-273,15 °C",
+            "-100 °C",
+            "-459 °C",
+            "-180 °C"
           ],
-          "explanation": "(-459,67 ist derselbe absolute Nullpunkt â€“ allerdings in Grad Fahrenheit!)"
+          "explanation": "(-459,67 ist derselbe absolute Nullpunkt – allerdings in Grad Fahrenheit!)"
         }
       ]
     }

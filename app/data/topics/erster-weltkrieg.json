@@ -60,7 +60,12 @@
           "type": "cloze",
           "prompt": "Nach dem Scheitern des schnellen Vormarschs an der {{Marne}} erstarrte die Westfront Ende 1914 im monate- und jahrelangen Stellungskrieg.",
           "answer": "Marne",
-          "choices": ["Marne", "Elbe", "Themse", "Donau"],
+          "choices": [
+            "Marne",
+            "Elbe",
+            "Themse",
+            "Donau"
+          ],
           "explanation": "In der Ersten Marneschlacht im September 1914 stoppten französische und britische Truppen den deutschen Vormarsch rund 40 km vor Paris."
         },
         {
@@ -68,12 +73,12 @@
           "type": "order",
           "question": "Bringe die Ereignisse des Jahres 1914 in die richtige Reihenfolge:",
           "items": [
-            "Attentat von Sarajevo (28. Juni)",
-            "Kriegserklärung Österreich-Ungarns an Serbien (28. Juli)",
-            "Deutscher Einmarsch in Belgien (4. August)",
-            "Erste Marneschlacht & Beginn des Stellungskriegs (September)"
+            "Attentat von Sarajevo",
+            "Kriegserklärung Österreich-Ungarns an Serbien",
+            "Deutscher Einmarsch in Belgien",
+            "Erste Marneschlacht & Beginn des Stellungskriegs"
           ],
-          "explanation": "Zwischen dem Attentat und dem Festfahren der Westfront lagen nur knapp drei Monate."
+          "explanation": "Chronologie 1914: Sarajevo (28. Juni) → Kriegserklärung (28. Juli) → Einmarsch in Belgien (4. August) → Marneschlacht (September)."
         },
         {
           "id": "wk-1-s7",
@@ -155,7 +160,12 @@
           "type": "cloze",
           "prompt": "Im {{Versailler Vertrag}} von 1919 musste Deutschland Gebiete abtreten, seine Armee auf 100.000 Mann begrenzen und hohe Reparationen zusagen.",
           "answer": "Versailler Vertrag",
-          "choices": ["Versailler Vertrag", "Wiener Kongress", "Potsdamer Abkommen", "Westfälischer Frieden"],
+          "choices": [
+            "Versailler Vertrag",
+            "Wiener Kongress",
+            "Potsdamer Abkommen",
+            "Westfälischer Frieden"
+          ],
           "explanation": "Der Friedensvertrag wurde im Spiegelsaal von Versailles unterzeichnet – genau dort, wo 1871 das Deutsche Kaiserreich ausgerufen worden war."
         },
         {
@@ -217,7 +227,12 @@
           "type": "cloze",
           "prompt": "Der berühmte britische Luxusdampfer {{RMS Lusitania}} wurde im Mai 1915 vor Irland von einem deutschen U-Boot versenkt, was die US-Öffentlichkeit empörte.",
           "answer": "RMS Lusitania",
-          "choices": ["RMS Lusitania", "RMS Titanic", "SMS Bismarck", "USS Arizona"],
+          "choices": [
+            "RMS Lusitania",
+            "RMS Titanic",
+            "SMS Bismarck",
+            "USS Arizona"
+          ],
           "explanation": "Unter den knapp 1.200 Opfern waren 128 US-Bürger; das Schiff hatte allerdings auch heimlich Munition an Bord."
         },
         {
@@ -272,7 +287,12 @@
           "type": "cloze",
           "prompt": "Das Friedensprogramm von US-Präsident Woodrow Wilson für eine neue Weltordnung nach dem Krieg hieß die {{14 Punkte}}.",
           "answer": "14 Punkte",
-          "choices": ["14 Punkte", "10 Gebote", "95 Thesen", "5 Säulen"],
+          "choices": [
+            "14 Punkte",
+            "10 Gebote",
+            "95 Thesen",
+            "5 Säulen"
+          ],
           "explanation": "Sie forderten u. a. Selbstbestimmungsrecht der Völker, Abschaffung geheimer Diplomatie und Gründung eines Völkerbundes."
         },
         {

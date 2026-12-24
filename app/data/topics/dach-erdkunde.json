@@ -31,7 +31,12 @@
           "id": "de-geo-1-s2",
           "type": "mc",
           "question": "Wie heißt die Landeshauptstadt des deutschen Bundeslandes Mecklenburg-Vorpommern?",
-          "options": ["Rostock", "Schwerin", "Stralsund", "Greifswald"],
+          "options": [
+            "Rostock",
+            "Schwerin",
+            "Stralsund",
+            "Greifswald"
+          ],
           "answer": 1,
           "explanation": "Rostock ist zwar die größte Stadt des Landes, Hauptstadt ist aber Schwerin mit seinem berühmten Schloss."
         },
@@ -39,7 +44,12 @@
           "id": "de-geo-1-s3",
           "type": "mc",
           "question": "Wie heißt die Hauptstadt des österreichischen Bundeslandes Burgenland?",
-          "options": ["Bregenz", "St. Pölten", "Eisenstadt", "Klagenfurt"],
+          "options": [
+            "Bregenz",
+            "St. Pölten",
+            "Eisenstadt",
+            "Klagenfurt"
+          ],
           "answer": 2,
           "explanation": "Eisenstadt ist mit rund 16.000 Einwohnern die kleinste Landeshauptstadt Österreichs – berühmt für Schloss Esterházy und Joseph Haydn."
         },
@@ -48,7 +58,12 @@
           "type": "cloze",
           "prompt": "Die Schweizerische Eidgenossenschaft gliedert sich in genau {{26}} Kantone.",
           "answer": "26",
-          "choices": ["26", "16", "9", "20"],
+          "choices": [
+            "26",
+            "16",
+            "9",
+            "20"
+          ],
           "explanation": "Der jüngste Kanton ist der Kanton Jura, der erst 1979 durch Abspaltung vom Kanton Bern entstand."
         },
         {
@@ -83,7 +98,12 @@
           "id": "de-geo-2-s2",
           "type": "mc",
           "question": "Durch welche dieser vier Hauptstädte fließt die Donau NICHT?",
-          "options": ["Wien", "Budapest", "Prag", "Belgrad"],
+          "options": [
+            "Wien",
+            "Budapest",
+            "Prag",
+            "Belgrad"
+          ],
           "answer": 2,
           "explanation": "Durch Prag fließt die Moldau – die Donau fließt überhaupt nicht durch Tschechien."
         },
@@ -91,7 +111,12 @@
           "id": "de-geo-2-s3",
           "type": "mc",
           "question": "Welcher ist der flächenmäßig größte See, der vollständig innerhalb Deutschlands liegt?",
-          "options": ["Bodensee", "Chiemsee", "Müritz", "Starnberger See"],
+          "options": [
+            "Bodensee",
+            "Chiemsee",
+            "Müritz",
+            "Starnberger See"
+          ],
           "answer": 2,
           "explanation": "Der Bodensee ist zwar insgesamt größer, teilt sich aber auf Deutschland, Österreich und die Schweiz auf; die Müritz (Mecklenburg-Vorpommern) liegt komplett in Deutschland."
         },
@@ -100,7 +125,12 @@
           "type": "cloze",
           "prompt": "Der Steppensee {{Neusiedler See}} an der Grenze zwischen Österreich (Burgenland) und Ungarn ist im Schnitt nur rund einen Meter tief.",
           "answer": "Neusiedler See",
-          "choices": ["Neusiedler See", "Attersee", "Wörthersee", "Genfersee"],
+          "choices": [
+            "Neusiedler See",
+            "Attersee",
+            "Wörthersee",
+            "Genfersee"
+          ],
           "explanation": "Er ist der größte See Österreichs (inkl. ungarischem Teil) und UNESCO-Welterbe."
         },
         {
@@ -135,7 +165,12 @@
           "id": "de-geo-3-s2",
           "type": "mc",
           "question": "Welcher ist der höchste Berg der Schweiz?",
-          "options": ["Matterhorn", "Eiger", "Dufourspitze", "Jungfrau"],
+          "options": [
+            "Matterhorn",
+            "Eiger",
+            "Dufourspitze",
+            "Jungfrau"
+          ],
           "answer": 2,
           "explanation": "Die Dufourspitze (4.634 m) ist zugleich der zweithöchste Berg der gesamten Alpen nach dem Mont Blanc (4.805 m)."
         },
@@ -144,17 +179,22 @@
           "type": "order",
           "question": "Ordne die drei höchsten Landesgipfel der DACH-Länder nach ihrer Höhe (höchster zuerst):",
           "items": [
-            "Dufourspitze / Schweiz (4.634 m)",
-            "Großglockner / Österreich (3.798 m)",
-            "Zugspitze / Deutschland (2.962 m)"
+            "Dufourspitze (Schweiz)",
+            "Großglockner (Österreich)",
+            "Zugspitze (Deutschland)"
           ],
-          "explanation": "Zwischen Dufourspitze und Zugspitze liegen fast 1.700 Höhenmeter Unterschied."
+          "explanation": "Höhen: Dufourspitze 4.634 m → Großglockner 3.798 m → Zugspitze 2.962 m (knapp 1.700 Höhenmeter Unterschied)."
         },
         {
           "id": "de-geo-3-s4",
           "type": "mc",
           "question": "Welche ist die flächenmäßig größte Insel Deutschlands?",
-          "options": ["Sylt", "Usedom", "Rügen", "Fehmarn"],
+          "options": [
+            "Sylt",
+            "Usedom",
+            "Rügen",
+            "Fehmarn"
+          ],
           "answer": 2,
           "explanation": "Rügen (926 km²) in der Ostsee ist berühmt für seine weißen Kreidefelsen im Nationalpark Jasmund."
         }

@@ -45,7 +45,12 @@
           "type": "cloze",
           "prompt": "Der berühmte Kriegshammer des nordischen Donnergottes Thor heißt {{Mjölnir}}.",
           "answer": "Mjölnir",
-          "choices": ["Mjölnir", "Excalibur", "Gungnir", "Dreizack"],
+          "choices": [
+            "Mjölnir",
+            "Excalibur",
+            "Gungnir",
+            "Dreizack"
+          ],
           "explanation": "Geschmiedet wurde Mjölnir von den Zwergen Brokk und Sindri; Gungnir war Odins Speer."
         },
         {
@@ -107,7 +112,12 @@
           "type": "cloze",
           "prompt": "Das berühmte weiße Marmor-Mausoleum {{Taj Mahal}} in Indien ließ Großmogul Shah Jahan im 17. Jahrhundert für seine verstorbene Frau erbauen.",
           "answer": "Taj Mahal",
-          "choices": ["Taj Mahal", "Angkor Wat", "Alhambra", "Hagia Sophia"],
+          "choices": [
+            "Taj Mahal",
+            "Angkor Wat",
+            "Alhambra",
+            "Hagia Sophia"
+          ],
           "explanation": "Es steht in der Stadt Agra und gehört zu den ‚Neuen 7 Weltwundern‘."
         },
         {
@@ -162,7 +172,12 @@
           "type": "cloze",
           "prompt": "Die heilige Schrift des Islam, die nach islamischem Glauben dem Propheten Mohammed offenbart wurde, heißt {{Koran}}.",
           "answer": "Koran",
-          "choices": ["Koran", "Tora", "Veden", "Talmud"],
+          "choices": [
+            "Koran",
+            "Tora",
+            "Veden",
+            "Talmud"
+          ],
           "explanation": "Der Koran umfasst 114 Suren (Kapitel)."
         },
         {

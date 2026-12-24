@@ -31,7 +31,12 @@
           "id": "de-wis-1-s2",
           "type": "mc",
           "question": "Wer erhielt im Jahr 1901 den allerersten Nobelpreis für Physik?",
-          "options": ["Albert Einstein", "Wilhelm Conrad Röntgen", "Max Planck", "Werner Heisenberg"],
+          "options": [
+            "Albert Einstein",
+            "Wilhelm Conrad Röntgen",
+            "Max Planck",
+            "Werner Heisenberg"
+          ],
           "answer": 1,
           "explanation": "Röntgen entdeckte die nach ihm benannten X-Strahlen (Röntgenstrahlen). Einstein erhielt den Nobelpreis 1921 (für den photoelektrischen Effekt)."
         },
@@ -40,14 +45,24 @@
           "type": "cloze",
           "prompt": "Die österreichisch-schwedische Physikerin {{Lise Meitner}} lieferte 1938/39 zusammen mit Otto Frisch die erste physikalische Erklärung der Kernspaltung.",
           "answer": "Lise Meitner",
-          "choices": ["Lise Meitner", "Marie Curie", "Emmy Noether", "Rosalind Franklin"],
+          "choices": [
+            "Lise Meitner",
+            "Marie Curie",
+            "Emmy Noether",
+            "Rosalind Franklin"
+          ],
           "explanation": "Obwohl sie 48-mal für den Nobelpreis nominiert wurde, erhielt ihn 1944 allein Otto Hahn – heute gilt das als eines der größten Versäumnisse des Komitees."
         },
         {
           "id": "de-wis-1-s4",
           "type": "mc",
           "question": "Welcher deutsche Mediziner entdeckte 1882 den Erreger der Tuberkulose und gilt als Mitbegründer der modernen Bakteriologie?",
-          "options": ["Robert Koch", "Sigmund Freud", "Paul Ehrlich", "Emil von Behring"],
+          "options": [
+            "Robert Koch",
+            "Sigmund Freud",
+            "Paul Ehrlich",
+            "Emil von Behring"
+          ],
           "answer": 0,
           "explanation": "Nach ihm ist heute das Robert Koch-Institut (RKI) in Berlin benannt; 1905 erhielt er den Medizin-Nobelpreis."
         }
@@ -76,7 +91,12 @@
           "id": "de-wis-2-s2",
           "type": "mc",
           "question": "Welcher deutsche Bauingenieur stellte 1941 in Berlin mit der ‚Z3‘ den ersten funktionsfähigen, vollautomatisch programmierbaren Computer der Welt vor?",
-          "options": ["Werner von Siemens", "Konrad Zuse", "Heinz Nixdorf", "Wernher von Braun"],
+          "options": [
+            "Werner von Siemens",
+            "Konrad Zuse",
+            "Heinz Nixdorf",
+            "Wernher von Braun"
+          ],
           "answer": 1,
           "explanation": "Die Z3 arbeitete bereits im Binärsystem mit rund 2.600 Telefonrelais."
         },
@@ -84,7 +104,12 @@
           "id": "de-wis-2-s3",
           "type": "mc",
           "question": "Welche in Wien geborene Hollywood-Schauspielerin entwickelte 1942 das Frequenzsprungverfahren mit, das als Vorläufer moderner Funktechnik (WLAN/Bluetooth) gilt?",
-          "options": ["Marlene Dietrich", "Romy Schneider", "Hedy Lamarr", "Senta Berger"],
+          "options": [
+            "Marlene Dietrich",
+            "Romy Schneider",
+            "Hedy Lamarr",
+            "Senta Berger"
+          ],
           "answer": 2,
           "explanation": "Zusammen mit dem Komponisten George Antheil entwarf sie das System ursprünglich zur abhörsicheren Funksteuerung von Torpedos."
         },
@@ -93,7 +118,12 @@
           "type": "cloze",
           "prompt": "Der deutsche Ingenieur {{Rudolf Diesel}} patentierte 1892 den nach ihm benannten Selbstzündungsmotor.",
           "answer": "Rudolf Diesel",
-          "choices": ["Rudolf Diesel", "Nicolaus Otto", "Gottlieb Daimler", "Felix Wankel"],
+          "choices": [
+            "Rudolf Diesel",
+            "Nicolaus Otto",
+            "Gottlieb Daimler",
+            "Felix Wankel"
+          ],
           "explanation": "Nicolaus Otto entwickelte den Viertakt-Ottomotor (Benziner), Felix Wankel den Kreiskolbenmotor."
         }
       ]
@@ -121,7 +151,12 @@
           "id": "de-wis-3-s2",
           "type": "mc",
           "question": "Welche berühmte Alltagserfindung inspirierte 1941 den Schweizer Ingenieur George de Mestral, nachdem er Kletten aus dem Fell seines Hundes untersuchte?",
-          "options": ["Der Reißverschluss", "Der Klettverschluss", "Das Schweizer Taschenmesser", "Das Tesafilm"],
+          "options": [
+            "Der Reißverschluss",
+            "Der Klettverschluss",
+            "Das Schweizer Taschenmesser",
+            "Das Tesafilm"
+          ],
           "answer": 1,
           "explanation": "Ein Paradebeispiel für ‚Bionik‘ – das Abschauen genialer Lösungen aus der Natur."
         },
@@ -130,7 +165,12 @@
           "type": "cloze",
           "prompt": "Der Astronom {{Johannes Kepler}} entdeckte Anfang des 17. Jahrhunderts, dass sich Planeten auf elliptischen Bahnen um die Sonne bewegen.",
           "answer": "Johannes Kepler",
-          "choices": ["Johannes Kepler", "Galileo Galilei", "Tycho Brahe", "Isaac Newton"],
+          "choices": [
+            "Johannes Kepler",
+            "Galileo Galilei",
+            "Tycho Brahe",
+            "Isaac Newton"
+          ],
           "explanation": "Die drei Keplerschen Gesetze gelten bis heute in der Raumfahrt."
         },
         {

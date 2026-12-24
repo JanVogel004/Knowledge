@@ -7,6 +7,7 @@ import { ALL_STEP_TYPES } from '../app/js/player.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const APP_DIR = path.resolve(__dirname, '..', 'app');
+const MOJIBAKE_RE = /Ã[\x80-\xbf]|â€|Â[\x80-\xbf]/;
 
 test('Katalog und alle Themen-JSONs samt Bildern sind vollständig und valide', async () => {
   const catalogRaw = await fs.readFile(path.join(APP_DIR, 'data', 'catalog.json'), 'utf8');
@@ -38,6 +39,7 @@ test('Katalog und alle Themen-JSONs samt Bildern sind vollständig und valide', 
     assert.ok(imgStat.size > 200, `Bilddatei zu klein oder leer: ${imgPath}`);
 
     const topicRaw = await fs.readFile(path.join(APP_DIR, 'data', 'topics', `${meta.slug}.json`), 'utf8');
+    assert.ok(!MOJIBAKE_RE.test(topicRaw), `UTF-8 Mojibake gefunden in ${meta.slug}.json`);
     const topic = JSON.parse(topicRaw);
 
     assert.equal(topic.slug, meta.slug);

@@ -171,27 +171,27 @@
     },
     {
       "id": "kn-4",
-      "title": "4. Weltweite Naturrekorde & PhÃ¤nomene",
-      "subtitle": "Grand Canyon, Salto Ãngel, El NiÃ±o & Geysire",
+      "title": "4. Weltweite Naturrekorde & Phänomene",
+      "subtitle": "Grand Canyon, Salto Ángel, El Niño & Geysire",
       "durationMinutes": 4,
       "takeaways": [
-        "Der hÃ¶chste ununterbrochene Wasserfall der Erde ist der Salto Ãngel (Angel Falls) in Venezuela (979 m).",
-        "Das Tote Meer (zwischen Israel, PalÃ¤stina und Jordanien) ist der tiefste Landpunkt der Erde (~430 m unter Meeresspiegel).",
-        "El NiÃ±o ist eine wiederkehrende ErwÃ¤rmung des tropischen Ostpazifiks mit weltweiten Wetterfolgen."
+        "Der höchste ununterbrochene Wasserfall der Erde ist der Salto Ángel (Angel Falls) in Venezuela (979 m).",
+        "Das Tote Meer (zwischen Israel, Palästina und Jordanien) ist der tiefste Landpunkt der Erde (~430 m unter Meeresspiegel).",
+        "El Niño ist eine wiederkehrende Erwärmung des tropischen Ostpazifiks mit weltweiten Wetterfolgen."
       ],
       "steps": [
         {
           "id": "kn-4-s1",
           "type": "fact",
-          "eyebrow": "SpektakulÃ¤re Erde",
-          "title": "Vom hÃ¶chsten Wasserfall bis zum salzigsten See",
-          "body": "In Venezuela stÃ¼rzt der **Salto Ãngel** fast einen Kilometer frei in die Tiefe (979 m) â€“ so hoch, dass ein Teil des Wassers unterwegs zu Nebel zerstÃ¤ubt. Am anderen Extrem liegt das **Tote Meer** Ã¼ber 430 Meter unter dem Meeresspiegel; sein Salzgehalt (~30 %) ist fast zehnmal so hoch wie im Ozean, sodass man mÃ¼helos an der OberflÃ¤che treibt.",
-          "callout": "Auf Island stammen fast 100 % von Strom und HeizwÃ¤rme aus Wasserkraft und ErdwÃ¤rme (Geothermie) â€“ das Wort â€šGeysirâ€˜ stammt direkt von der islÃ¤ndischen Quelle â€šGeysirâ€˜!"
+          "eyebrow": "Spektakuläre Erde",
+          "title": "Vom höchsten Wasserfall bis zum salzigsten See",
+          "body": "In Venezuela stürzt der **Salto Ángel** fast einen Kilometer frei in die Tiefe (979 m) – so hoch, dass ein Teil des Wassers unterwegs zu Nebel zerstäubt. Am anderen Extrem liegt das **Tote Meer** über 430 Meter unter dem Meeresspiegel; sein Salzgehalt (~30 %) ist fast zehnmal so hoch wie im Ozean, sodass man mühelos an der Oberfläche treibt.",
+          "callout": "Auf Island stammen fast 100 % von Strom und Heizwärme aus Wasserkraft und Erdwärme (Geothermie) – das Wort ‚Geysir‘ stammt direkt von der isländischen Quelle ‚Geysir‘!"
         },
         {
           "id": "kn-4-s2",
           "type": "mc",
-          "question": "In welchem sÃ¼damerikanischen Land befindet sich der hÃ¶chste freifallende Wasserfall der Erde (Salto Ãngel, 979 m)?",
+          "question": "In welchem südamerikanischen Land befindet sich der höchste freifallende Wasserfall der Erde (Salto Ángel, 979 m)?",
           "options": [
             "Brasilien",
             "Venezuela",
@@ -199,12 +199,12 @@
             "Kolumbien"
           ],
           "answer": 1,
-          "explanation": "Er stÃ¼rzt vom Tafelberg AuyÃ¡n-Tepui im Nationalpark Canaima in die Tiefe."
+          "explanation": "Er stürzt vom Tafelberg Auyán-Tepui im Nationalpark Canaima in die Tiefe."
         },
         {
           "id": "kn-4-s3",
           "type": "cloze",
-          "prompt": "Der amerikanische Fluss {{Colorado River}} grub Ã¼ber Millionen Jahre den gewaltigen Grand Canyon in Arizona aus.",
+          "prompt": "Der amerikanische Fluss {{Colorado River}} grub über Millionen Jahre den gewaltigen Grand Canyon in Arizona aus.",
           "answer": "Colorado River",
           "choices": [
             "Colorado River",
@@ -217,9 +217,9 @@
         {
           "id": "kn-4-s4",
           "type": "tf",
-          "statement": "Der Baikalsee in Sibirien ist der tiefste SÃ¼ÃŸwassersee der Erde (Ã¼ber 1.640 Meter tief).",
+          "statement": "Der Baikalsee in Sibirien ist der tiefste Süßwassersee der Erde (über 1.640 Meter tief).",
           "answer": true,
-          "explanation": "Richtig! Er enthÃ¤lt allein rund 20 % des gesamten flÃ¼ssigen SÃ¼ÃŸwassers der Erde!"
+          "explanation": "Richtig! Er enthält allein rund 20 % des gesamten flüssigen Süßwassers der Erde!"
         }
       ]
     }

@@ -111,11 +111,11 @@
           "type": "order",
           "question": "Bringe die Meilensteine des Wettlaufs ins All in die richtige Reihenfolge:",
           "items": [
-            "Erster Satellit Sputnik 1 (1957)",
-            "Juri Gagarin als erster Mensch im All (1961)",
-            "Erste Mondlandung mit Apollo 11 (1969)"
+            "Start des ersten Satelliten Sputnik 1",
+            "Juri Gagarin als erster Mensch im All",
+            "Erste Mondlandung mit Apollo 11"
           ],
-          "explanation": "Die Sowjetunion lag anfangs vorn, bevor die USA mit dem Apollo-Programm als Erste auf dem Mond landeten."
+          "explanation": "Chronologie: Sputnik 1 (1957) → Juri Gagarin (1961) → Mondlandung Apollo 11 (1969)."
         },
         {
           "id": "kk-2-s4",
@@ -189,12 +189,12 @@
           "type": "order",
           "question": "Ordne die Ereignisse der deutschen Einheit chronologisch:",
           "items": [
-            "Ungarn öffnet den Eisernen Vorhang für DDR-Bürger (Sept. 1989)",
-            "Fall der Berliner Mauer (9. November 1989)",
-            "Deutsche Wiedervereinigung (3. Oktober 1990)",
-            "Auflösung der Sowjetunion (Dezember 1991)"
+            "Ungarn öffnet den Eisernen Vorhang für DDR-Bürger",
+            "Fall der Berliner Mauer",
+            "Deutsche Wiedervereinigung",
+            "Auflösung der Sowjetunion"
           ],
-          "explanation": "Zwischen dem Mauerfall und dem formalen Ende der Sowjetunion lagen kaum mehr als zwei Jahre."
+          "explanation": "Chronologie: Grenzöffnung Ungarn (Sept. 1989) → Mauerfall (9. Nov. 1989) → Wiedervereinigung (3. Okt. 1990) → Ende der UdSSR (Dez. 1991)."
         },
         {
           "id": "kk-3-s5",
@@ -207,40 +207,40 @@
     },
     {
       "id": "kk-4",
-      "title": "4. Entkolonialisierung, BÃ¼rgerrechte & Stellvertreterkriege",
+      "title": "4. Entkolonialisierung, Bürgerrechte & Stellvertreterkriege",
       "subtitle": "Gandhi, Martin Luther King, Mandela, Vietnam & 1968",
       "durationMinutes": 5,
       "takeaways": [
         "1947 endete die britische Kolonialherrschaft in Indien (gewaltfreier Widerstand unter Mahatma Gandhi).",
-        "Martin Luther King Jr. (â€šI Have a Dreamâ€˜ 1963) erkÃ¤mpfte in den USA das Ende der gesetzlichen Rassentrennung.",
-        "Nelson Mandela beendete nach 27 Jahren Haft 1994 friedlich die Apartheid in SÃ¼dafrika."
+        "Martin Luther King Jr. (‚I Have a Dream‘ 1963) erkämpfte in den USA das Ende der gesetzlichen Rassentrennung.",
+        "Nelson Mandela beendete nach 27 Jahren Haft 1994 friedlich die Apartheid in Südafrika."
       ],
       "steps": [
         {
           "id": "kk-4-s1",
           "type": "fact",
           "eyebrow": "Weltgeschichte nach 1945",
-          "title": "Freiheit, BÃ¼rgerrechte und das Ende der Imperien",
-          "body": "Parallel zum Ost-West-Konflikt verÃ¤nderte sich der Globale SÃ¼den grundlegend: 1947 wurden **Indien und Pakistan** unabhÃ¤ngig, 1960 erlangten allein im â€šAfrikanischen Jahrâ€˜ 17 Staaten ihre Freiheit. In den USA hielt **Martin Luther King Jr.** 1963 seine Rede â€š*I Have a Dream*â€˜, und in SÃ¼dafrika wurde **Nelson Mandela** nach 27 Jahren Haft 1994 erster demokratisch gewÃ¤hlter schwarzer PrÃ¤sident.",
-          "callout": "Und der kÃ¼rzeste Krieg der Geschichte? Schon 1896 dauerte der Britisch-Sansibarische Krieg nur rund 38 bis 45 Minuten â€“ ein legendÃ¤rer Trivial-Pursuit-Klassiker!"
+          "title": "Freiheit, Bürgerrechte und das Ende der Imperien",
+          "body": "Parallel zum Ost-West-Konflikt veränderte sich der Globale Süden grundlegend: 1947 wurden **Indien und Pakistan** unabhängig, 1960 erlangten allein im ‚Afrikanischen Jahr‘ 17 Staaten ihre Freiheit. In den USA hielt **Martin Luther King Jr.** 1963 seine Rede ‚*I Have a Dream*‘, und in Südafrika wurde **Nelson Mandela** nach 27 Jahren Haft 1994 erster demokratisch gewählter schwarzer Präsident.",
+          "callout": "Und der kürzeste Krieg der Geschichte? Schon 1896 dauerte der Britisch-Sansibarische Krieg nur rund 38 bis 45 Minuten – ein legendärer Trivial-Pursuit-Klassiker!"
         },
         {
           "id": "kk-4-s2",
           "type": "mc",
-          "question": "In welchem Land beendete Nelson Mandela 1994 als erster frei gewÃ¤hlter PrÃ¤sident offiziell das System der â€šApartheidâ€˜?",
+          "question": "In welchem Land beendete Nelson Mandela 1994 als erster frei gewählter Präsident offiziell das System der ‚Apartheid‘?",
           "options": [
             "Kenia",
-            "SÃ¼dafrika",
+            "Südafrika",
             "Simbabwe",
             "Nigeria"
           ],
           "answer": 1,
-          "explanation": "1993 erhielten Nelson Mandela und der damalige PrÃ¤sident Frederik Willem de Klerk gemeinsam den Friedensnobelpreis."
+          "explanation": "1993 erhielten Nelson Mandela und der damalige Präsident Frederik Willem de Klerk gemeinsam den Friedensnobelpreis."
         },
         {
           "id": "kk-4-s3",
           "type": "cloze",
-          "prompt": "Im August 1963 hielt BÃ¼rgerrechtler {{Martin Luther King}} vor dem Lincoln Memorial in Washington seine weltberÃ¼hmte Rede â€šI Have a Dreamâ€˜.",
+          "prompt": "Im August 1963 hielt Bürgerrechtler {{Martin Luther King}} vor dem Lincoln Memorial in Washington seine weltberühmte Rede ‚I Have a Dream‘.",
           "answer": "Martin Luther King",
           "choices": [
             "Martin Luther King",
@@ -248,12 +248,12 @@
             "John F. Kennedy",
             "Barack Obama"
           ],
-          "explanation": "1964 erhielt er als damals jÃ¼ngster PreistrÃ¤ger den Friedensnobelpreis."
+          "explanation": "1964 erhielt er als damals jüngster Preisträger den Friedensnobelpreis."
         },
         {
           "id": "kk-4-s4",
           "type": "mc",
-          "question": "Welcher US-PrÃ¤sident musste 1974 infolge der â€šWatergate-AffÃ¤reâ€˜ als bislang einziger US-PrÃ¤sident zurÃ¼cktreten?",
+          "question": "Welcher US-Präsident musste 1974 infolge der ‚Watergate-Affäre‘ als bislang einziger US-Präsident zurücktreten?",
           "options": [
             "Lyndon B. Johnson",
             "Richard Nixon",
@@ -261,7 +261,7 @@
             "Ronald Reagan"
           ],
           "answer": 1,
-          "explanation": "Journalisten der Washington Post deckten den Einbruch ins Hauptquartier der Demokraten im Watergate-GebÃ¤ude und dessen Vertuschung auf."
+          "explanation": "Journalisten der Washington Post deckten den Einbruch ins Hauptquartier der Demokraten im Watergate-Gebäude und dessen Vertuschung auf."
         }
       ]
     }

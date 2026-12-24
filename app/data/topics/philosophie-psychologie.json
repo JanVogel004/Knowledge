@@ -175,23 +175,23 @@
       "subtitle": "Freud, Pawlows Hund, Maslows Pyramide & Milgram",
       "durationMinutes": 4,
       "takeaways": [
-        "Iwan Pawlow entdeckte die â€šklassische Konditionierungâ€˜ (Glocke â†’ Speichelfluss beim Hund).",
-        "Sigmund Freud begrÃ¼ndete in Wien die Psychoanalyse (Es, Ich, Ãœber-Ich).",
-        "Abraham Maslow ordnete menschliche BedÃ¼rfnisse in einer Pyramide â€“ von GrundbedÃ¼rfnissen bis Selbstverwirklichung."
+        "Iwan Pawlow entdeckte die ‚klassische Konditionierung‘ (Glocke → Speichelfluss beim Hund).",
+        "Sigmund Freud begründete in Wien die Psychoanalyse (Es, Ich, Über-Ich).",
+        "Abraham Maslow ordnete menschliche Bedürfnisse in einer Pyramide – von Grundbedürfnissen bis Selbstverwirklichung."
       ],
       "steps": [
         {
           "id": "pp-4-s1",
           "type": "fact",
           "eyebrow": "Meilensteine der Psychologie",
-          "title": "Glocken, TrÃ¤ume und AutoritÃ¤t",
-          "body": "Drei Namen fallen in fast jedem Wissensquiz: **Sigmund Freud** (Wien) beschrieb das Unbewusste sowie **Es, Ich und Ãœber-Ich**. Der russische Physiologe **Iwan Pawlow** zeigte, dass Hunde bei einem Klingelzeichen Speichel produzierten, wenn es zuvor mit Futter gekoppelt war. Und das berÃ¼hmte **Milgram-Experiment** (1961) deckte auf, wie erschreckend weit normale Menschen Befehlen einer AutoritÃ¤t folgen.",
-          "callout": "Beim **Placebo-Effekt** lindert sogar eine wirkstofffreie Zuckerpille echte Beschwerden â€“ allein durch die positive Erwartung des Gehirns!"
+          "title": "Glocken, Träume und Autorität",
+          "body": "Drei Namen fallen in fast jedem Wissensquiz: **Sigmund Freud** (Wien) beschrieb das Unbewusste sowie **Es, Ich und Über-Ich**. Der russische Physiologe **Iwan Pawlow** zeigte, dass Hunde bei einem Klingelzeichen Speichel produzierten, wenn es zuvor mit Futter gekoppelt war. Und das berühmte **Milgram-Experiment** (1961) deckte auf, wie erschreckend weit normale Menschen Befehlen einer Autorität folgen.",
+          "callout": "Beim **Placebo-Effekt** lindert sogar eine wirkstofffreie Zuckerpille echte Beschwerden – allein durch die positive Erwartung des Gehirns!"
         },
         {
           "id": "pp-4-s2",
           "type": "mc",
-          "question": "Welcher russische Forscher ist weltberÃ¼hmt fÃ¼r seine Experimente zur â€šklassischen Konditionierungâ€˜ mit Hunden und einer Glocke?",
+          "question": "Welcher russische Forscher ist weltberühmt für seine Experimente zur ‚klassischen Konditionierung‘ mit Hunden und einer Glocke?",
           "options": [
             "Sigmund Freud",
             "Iwan Pawlow",
@@ -199,12 +199,12 @@
             "B. F. Skinner"
           ],
           "answer": 1,
-          "explanation": "1904 erhielt Iwan Pawlow den Medizin-Nobelpreis fÃ¼r seine Forschung zur Verdauung."
+          "explanation": "1904 erhielt Iwan Pawlow den Medizin-Nobelpreis für seine Forschung zur Verdauung."
         },
         {
           "id": "pp-4-s3",
           "type": "cloze",
-          "prompt": "In Sigmund Freuds Strukturmodell der Psyche vermittelt das â€šIchâ€˜ zwischen den Trieben des â€šEsâ€˜ und dem moralischen Gewissen, dem {{Ãœber-Ich}}.",
+          "prompt": "In Sigmund Freuds Strukturmodell der Psyche vermittelt das ‚Ich‘ zwischen den Trieben des ‚Es‘ und dem moralischen Gewissen, dem {{Über-Ich}}.",
           "answer": "Ãœber-Ich",
           "choices": [
             "Ãœber-Ich",
@@ -212,14 +212,14 @@
             "Archetyp",
             "Ego-Ideal"
           ],
-          "explanation": "Freuds Hauptwerk â€šDie Traumdeutungâ€˜ erschien im Jahr 1899/1900 in Wien."
+          "explanation": "Freuds Hauptwerk ‚Die Traumdeutung‘ erschien im Jahr 1899/1900 in Wien."
         },
         {
           "id": "pp-4-s4",
           "type": "tf",
-          "statement": "An der Basis von Abraham Maslows BedÃ¼rfnispyramide stehen die grundlegenden kÃ¶rperlichen BedÃ¼rfnisse wie Luft, Wasser, Nahrung und Schlaf.",
+          "statement": "An der Basis von Abraham Maslows Bedürfnispyramide stehen die grundlegenden körperlichen Bedürfnisse wie Luft, Wasser, Nahrung und Schlaf.",
           "answer": true,
-          "explanation": "Richtig! DarÃ¼ber folgen Sicherheit, soziale ZugehÃ¶rigkeit, Anerkennung und an der Spitze die Selbstverwirklichung."
+          "explanation": "Richtig! Darüber folgen Sicherheit, soziale Zugehörigkeit, Anerkennung und an der Spitze die Selbstverwirklichung."
         }
       ]
     }

@@ -85,11 +85,11 @@
           "type": "order",
           "question": "Ordne diese Komponisten grob ihren Epochen nach in der richtigen zeitlichen Reihenfolge:",
           "items": [
-            "Johann Sebastian Bach (Barock)",
-            "Wolfgang Amadeus Mozart (Wiener Klassik)",
-            "Frédéric Chopin (Romantik)"
+            "Johann Sebastian Bach",
+            "Wolfgang Amadeus Mozart",
+            "Frédéric Chopin"
           ],
-          "explanation": "Bach starb 1750, Mozart lebte 1756–1791, Chopin prägte ab den 1830ern die Klavier-Romantik."
+          "explanation": "Epochen & Lebensdaten: Bach (Barock, gest. 1750) → Mozart (Wiener Klassik, 1756–1791) → Chopin (Romantik, 1810–1849)."
         },
         {
           "id": "kl-2-s3",
@@ -170,12 +170,12 @@
     {
       "id": "kl-4",
       "title": "4. Architektur, Theater & Trivial-Pursuit-Literatur",
-      "subtitle": "Gotik vs. Barock, Pseudonyme, NobelpreistrÃ¤ger & Opern",
+      "subtitle": "Gotik vs. Barock, Pseudonyme, Nobelpreisträger & Opern",
       "durationMinutes": 5,
       "takeaways": [
-        "Gotik erkennt man an SpitzbÃ¶gen, hohen Fenstern und Strebewerk; Romanik an runden BÃ¶gen und dicken Mauern.",
-        "Viele Autorinnen des 19. Jh. nutzten mÃ¤nnliche Pseudonyme (z. B. Mary Ann Evans als â€šGeorge Eliotâ€˜, Charlotte BrontÃ« als â€šCurrer Bellâ€˜).",
-        "Ã‰douard Manets â€šFrÃ¼hstÃ¼ck im GrÃ¼nenâ€˜ (1863) lÃ¶ste einen berÃ¼hmten Kunstskandal in Paris aus."
+        "Gotik erkennt man an Spitzbögen, hohen Fenstern und Strebewerk; Romanik an runden Bögen und dicken Mauern.",
+        "Viele Autorinnen des 19. Jh. nutzten männliche Pseudonyme (z. B. Mary Ann Evans als ‚George Eliot‘, Charlotte Brontë als ‚Currer Bell‘).",
+        "Édouard Manets ‚Frühstück im Grünen‘ (1863) löste einen berühmten Kunstskandal in Paris aus."
       ],
       "steps": [
         {
@@ -183,26 +183,26 @@
           "type": "fact",
           "eyebrow": "Braune Wissensecke: Profi-Tipps",
           "title": "Spitzbogen, Pseudonyme und Kunstskandale",
-          "body": "Kirchen-Stile in 10 Sekunden unterscheiden: **Romanik** = gedrungene RundbÃ¶gen, wuchtige Festungsmauern; **Gotik** = himmelstrebende **SpitzbÃ¶gen** und bunte Glasrosen (z. B. Notre-Dame, KÃ¶lner Dom); **Barock** = prunkvolles Gold, Schwung und Dramatik. In der Literatur schrieben geniale Autorinnen wie **Mary Ann Evans** (*Middlemarch*) unter dem Namen **George Eliot**, um ernst genommen zu werden.",
-          "callout": "Auf der OpernbÃ¼hne sind **Giuseppe Verdi** (*Aida*, *La Traviata*), **Giacomo Puccini** (*La BohÃ¨me*, *Turandot*) und **Richard Wagner** (*Der Ring des Nibelungen*) die beliebtesten Quiz-Komponisten!"
+          "body": "Kirchen-Stile in 10 Sekunden unterscheiden: **Romanik** = gedrungene Rundbögen, wuchtige Festungsmauern; **Gotik** = himmelstrebende **Spitzbögen** und bunte Glasrosen (z. B. Notre-Dame, Kölner Dom); **Barock** = prunkvolles Gold, Schwung und Dramatik. In der Literatur schrieben geniale Autorinnen wie **Mary Ann Evans** (*Middlemarch*) unter dem Namen **George Eliot**, um ernst genommen zu werden.",
+          "callout": "Auf der Opernbühne sind **Giuseppe Verdi** (*Aida*, *La Traviata*), **Giacomo Puccini** (*La Bohème*, *Turandot*) und **Richard Wagner** (*Der Ring des Nibelungen*) die beliebtesten Quiz-Komponisten!"
         },
         {
           "id": "kl-4-s2",
           "type": "mc",
-          "question": "Woran erkennt man gotische Architektur (z. B. KÃ¶lner Dom oder Notre-Dame) am sichersten im Unterschied zur Romanik?",
+          "question": "Woran erkennt man gotische Architektur (z. B. Kölner Dom oder Notre-Dame) am sichersten im Unterschied zur Romanik?",
           "options": [
-            "An flachen HolzdÃ¤chern ohne TÃ¼rme",
-            "An SpitzbÃ¶gen, hohen Lichtfenstern und Ã¤uÃŸerem Strebewerk",
+            "An flachen Holzdächern ohne Türme",
+            "An Spitzbögen, hohen Lichtfenstern und äußerem Strebewerk",
             "An runden Kuppelbauten aus Glas",
-            "An dorischen TempelsÃ¤ulen"
+            "An dorischen Tempelsäulen"
           ],
           "answer": 1,
-          "explanation": "SpitzbÃ¶gen und StrebebÃ¶gen leiteten das Gewicht nach auÃŸen ab â€“ so konnten Mauern durch riesige Buntglasfenster ersetzt werden."
+          "explanation": "Spitzbögen und Strebebögen leiteten das Gewicht nach außen ab – so konnten Mauern durch riesige Buntglasfenster ersetzt werden."
         },
         {
           "id": "kl-4-s3",
           "type": "mc",
-          "question": "Unter welchem mÃ¤nnlichen Pseudonym verÃ¶ffentlichte die englische Schriftstellerin Mary Ann Evans ihren Klassiker â€šMiddlemarchâ€˜?",
+          "question": "Unter welchem männlichen Pseudonym veröffentlichte die englische Schriftstellerin Mary Ann Evans ihren Klassiker ‚Middlemarch‘?",
           "options": [
             "George Orwell",
             "George Eliot",
@@ -215,28 +215,28 @@
         {
           "id": "kl-4-s4",
           "type": "cloze",
-          "prompt": "Der berÃ¼hmte katalanische Architekt {{Antoni GaudÃ­}} entwarf in Barcelona die noch immer im Bau befindliche Basilika Sagrada FamÃ­lia.",
-          "answer": "Antoni GaudÃ­",
+          "prompt": "Der berühmte katalanische Architekt {{Antoni Gaudí}} entwarf in Barcelona die noch immer im Bau befindliche Basilika Sagrada Família.",
+          "answer": "Antoni Gaudí",
           "choices": [
-            "Antoni GaudÃ­",
+            "Antoni Gaudí",
             "Le Corbusier",
             "Frank Lloyd Wright",
             "Norman Foster"
           ],
-          "explanation": "GaudÃ­s verspielter Stil gehÃ¶rt zum katalanischen Modernisme (Jugendstil)."
+          "explanation": "Gaudís verspielter Stil gehört zum katalanischen Modernisme (Jugendstil)."
         },
         {
           "id": "kl-4-s5",
           "type": "mc",
-          "question": "Wer schrieb den Weltbestseller â€šDer kleine Prinzâ€˜ (1943)?",
+          "question": "Wer schrieb den Weltbestseller ‚Der kleine Prinz‘ (1943)?",
           "options": [
             "Jules Verne",
-            "Antoine de Saint-ExupÃ©ry",
+            "Antoine de Saint-Exupéry",
             "Victor Hugo",
             "Albert Camus"
           ],
           "answer": 1,
-          "explanation": "Der franzÃ¶sische Pilot und Schriftsteller illustrierte das Buch auch selbst mit seinen berÃ¼hmten Aquarellen."
+          "explanation": "Der französische Pilot und Schriftsteller illustrierte das Buch auch selbst mit seinen berühmten Aquarellen."
         }
       ]
     }

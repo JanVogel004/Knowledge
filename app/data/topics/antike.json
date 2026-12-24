@@ -186,12 +186,12 @@
           "type": "order",
           "question": "Ordne diese Stationen der römischen Geschichte zeitlich:",
           "items": [
-            "Hannibals Zug über die Alpen (218 v. Chr.)",
-            "Ermordung Julius Caesars an den Iden des März (44 v. Chr.)",
-            "Beginn des Kaisertums unter Augustus (27 v. Chr.)",
-            "Größte Ausdehnung des Imperiums unter Kaiser Trajan (117 n. Chr.)"
+            "Hannibals Zug über die Alpen",
+            "Ermordung Julius Caesars an den Iden des März",
+            "Beginn des Kaisertums unter Augustus",
+            "Größte Ausdehnung des Imperiums unter Kaiser Trajan"
           ],
-          "explanation": "Vom Aufstieg gegen Karthago bis zur maximalen Größe unter Trajan vergingen über 300 Jahre."
+          "explanation": "Chronologie: Hannibal (218 v. Chr.) → Ermordung Caesars (44 v. Chr.) → Augustus (27 v. Chr.) → größte Ausdehnung unter Trajan (117 n. Chr.)."
         },
         {
           "id": "ant-3-s5",
@@ -288,9 +288,9 @@
       "subtitle": "Pharaonen, Keilschrift, Stein von Rosette & Kleopatra",
       "durationMinutes": 5,
       "takeaways": [
-        "In Mesopotamien (Zweistromland) entstanden um 3200 v. Chr. die Keilschrift und spÃ¤ter der Kodex Hammurapi.",
-        "Der Stein von Rosette (1799 entdeckt) ermÃ¶glichte Jean-FranÃ§ois Champollion 1822 die Entzifferung der Hieroglyphen.",
-        "Kleopatra VII. lebte zeitlich nÃ¤her an der Mondlandung 1969 als am Bau der Cheops-Pyramide!"
+        "In Mesopotamien (Zweistromland) entstanden um 3200 v. Chr. die Keilschrift und später der Kodex Hammurapi.",
+        "Der Stein von Rosette (1799 entdeckt) ermöglichte Jean-François Champollion 1822 die Entzifferung der Hieroglyphen.",
+        "Kleopatra VII. lebte zeitlich näher an der Mondlandung 1969 als am Bau der Cheops-Pyramide!"
       ],
       "steps": [
         {
@@ -298,13 +298,13 @@
           "type": "fact",
           "eyebrow": "Vor Griechenland & Rom",
           "title": "Wie alt das Alte Ã„gypten wirklich war",
-          "body": "Zwischen dem Bau der **Cheops-Pyramide** (~2580 v. Chr.) und **Kleopatra VII.** (starb 30 v. Chr.) liegen rund **2.550 Jahre** â€“ mehr als zwischen Kleopatra und unserer Gegenwart! Noch Ã¤lter waren die Stadtstaaten **Mesopotamiens** zwischen Euphrat und Tigris, wo Sumerer das Rad, das 60er-Zeitsystem (60 Minuten/Sekunden) und die **Keilschrift** entwickelten.",
-          "callout": "Auf dem dreisprachigen **Stein von Rosette** stand derselbe Erlass in Hieroglyphen, Demotisch und Altgriechisch â€“ der SchlÃ¼ssel zur Entzifferung durch Champollion (1822)."
+          "body": "Zwischen dem Bau der **Cheops-Pyramide** (~2580 v. Chr.) und **Kleopatra VII.** (starb 30 v. Chr.) liegen rund **2.550 Jahre** – mehr als zwischen Kleopatra und unserer Gegenwart! Noch älter waren die Stadtstaaten **Mesopotamiens** zwischen Euphrat und Tigris, wo Sumerer das Rad, das 60er-Zeitsystem (60 Minuten/Sekunden) und die **Keilschrift** entwickelten.",
+          "callout": "Auf dem dreisprachigen **Stein von Rosette** stand derselbe Erlass in Hieroglyphen, Demotisch und Altgriechisch – der Schlüssel zur Entzifferung durch Champollion (1822)."
         },
         {
           "id": "ant-5-s2",
           "type": "mc",
-          "question": "Welcher berÃ¼hmte Fund ermÃ¶glichte 1822 die Entzifferung der Ã¤gyptischen Hieroglyphen?",
+          "question": "Welcher berühmte Fund ermöglichte 1822 die Entzifferung der ägyptischen Hieroglyphen?",
           "options": [
             "Die Himmelsscheibe von Nebra",
             "Der Stein von Rosette",
@@ -317,7 +317,7 @@
         {
           "id": "ant-5-s3",
           "type": "cloze",
-          "prompt": "Das antike â€šZweistromlandâ€˜ Mesopotamien lag zwischen den beiden FlÃ¼ssen {{Euphrat und Tigris}}.",
+          "prompt": "Das antike ‚Zweistromland‘ Mesopotamien lag zwischen den beiden Flüssen {{Euphrat und Tigris}}.",
           "answer": "Euphrat und Tigris",
           "choices": [
             "Euphrat und Tigris",
@@ -325,12 +325,12 @@
             "Indus und Ganges",
             "Donau und Rhein"
           ],
-          "explanation": "Das Gebiet entspricht im Wesentlichen dem heutigen Irak sowie Teilen Syriens und der TÃ¼rkei."
+          "explanation": "Das Gebiet entspricht im Wesentlichen dem heutigen Irak sowie Teilen Syriens und der Türkei."
         },
         {
           "id": "ant-5-s4",
           "type": "mc",
-          "question": "Welcher britische ArchÃ¤ologe entdeckte 1922 im Tal der KÃ¶nige das nahezu unversehrte Grab des Pharaos Tutanchamun?",
+          "question": "Welcher britische Archäologe entdeckte 1922 im Tal der Könige das nahezu unversehrte Grab des Pharaos Tutanchamun?",
           "options": [
             "Heinrich Schliemann",
             "Howard Carter",
@@ -338,7 +338,7 @@
             "Arthur Evans"
           ],
           "answer": 1,
-          "explanation": "Heinrich Schliemann grub Troja aus, Hiram Bingham machte Machu Picchu bekannt â€“ und Howard Carter fand Tutanchamuns Goldmaske."
+          "explanation": "Heinrich Schliemann grub Troja aus, Hiram Bingham machte Machu Picchu bekannt – und Howard Carter fand Tutanchamuns Goldmaske."
         }
       ]
     }

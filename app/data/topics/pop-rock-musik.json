@@ -45,7 +45,12 @@
           "type": "cloze",
           "prompt": "Das berühmte Musikfestival von 1969 unter dem Motto ‚3 Days of Peace & Music‘ hieß {{Woodstock}}.",
           "answer": "Woodstock",
-          "choices": ["Woodstock", "Live Aid", "Glastonbury", "Coachella"],
+          "choices": [
+            "Woodstock",
+            "Live Aid",
+            "Glastonbury",
+            "Coachella"
+          ],
           "explanation": "Eigentlich fand es gar nicht direkt im Ort Woodstock, sondern im rund 65 km entfernten Bethel (New York) statt."
         },
         {
@@ -107,7 +112,12 @@
           "type": "cloze",
           "prompt": "Der charismatische Sänger der britischen Rockband Queen hieß mit Künstlernamen {{Freddie Mercury}}.",
           "answer": "Freddie Mercury",
-          "choices": ["Freddie Mercury", "David Bowie", "Mick Jagger", "Elton John"],
+          "choices": [
+            "Freddie Mercury",
+            "David Bowie",
+            "Mick Jagger",
+            "Elton John"
+          ],
           "explanation": "Geboren wurde er 1946 als Farrokh Bulsara auf der Insel Sansibar."
         },
         {
@@ -156,7 +166,12 @@
           "type": "cloze",
           "prompt": "Das 1991 erschienene Durchbruchsalbum von Nirvana mit dem schwimmenden Baby auf dem Cover heißt {{Nevermind}}.",
           "answer": "Nevermind",
-          "choices": ["Nevermind", "Ten", "OK Computer", "Appetite for Destruction"],
+          "choices": [
+            "Nevermind",
+            "Ten",
+            "OK Computer",
+            "Appetite for Destruction"
+          ],
           "explanation": "‚Nevermind‘ verdrängte Anfang 1992 sogar Michael Jackson von Platz 1 der US-Charts."
         },
         {

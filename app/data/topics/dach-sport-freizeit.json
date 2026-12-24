@@ -31,7 +31,12 @@
           "id": "de-sp-1-s2",
           "type": "mc",
           "question": "Welcher Verein gewann 1964 die allererste Saison der neu gegründeten deutschen Fußball-Bundesliga?",
-          "options": ["FC Bayern München", "1. FC Köln", "Hamburger SV", "Borussia Dortmund"],
+          "options": [
+            "FC Bayern München",
+            "1. FC Köln",
+            "Hamburger SV",
+            "Borussia Dortmund"
+          ],
           "answer": 1,
           "explanation": "Der 1. FC Köln wurde mit sechs Punkten Vorsprung erster Bundesliga-Meister; der FC Bayern stieg erst 1965 auf."
         },
@@ -40,14 +45,24 @@
           "type": "cloze",
           "prompt": "Beim legendären 3:2-Sieg Österreichs über Deutschland bei der WM 1978 (‚Wunder von {{Cordoba}}‘) erzielte Hans Krankl den Siegtreffer.",
           "answer": "Cordoba",
-          "choices": ["Cordoba", "Bern", "Wien", "Basel"],
+          "choices": [
+            "Cordoba",
+            "Bern",
+            "Wien",
+            "Basel"
+          ],
           "explanation": "Es war der erste Pflichtspielsieg Österreichs gegen Deutschland seit 47 Jahren."
         },
         {
           "id": "de-sp-1-s4",
           "type": "mc",
           "question": "Welcher deutsche Basketballer führte 2011 die Dallas Mavericks zur NBA-Meisterschaft und wurde Finals-MVP?",
-          "options": ["Detlef Schrempf", "Dirk Nowitzki", "Dennis Schröder", "Franz Wagner"],
+          "options": [
+            "Detlef Schrempf",
+            "Dirk Nowitzki",
+            "Dennis Schröder",
+            "Franz Wagner"
+          ],
           "answer": 1,
           "explanation": "2023 führte dann Dennis Schröder Deutschland als Kapitän zum ersten Basketball-Weltmeistertitel!"
         }
@@ -77,18 +92,23 @@
           "type": "order",
           "question": "Bringe die vier Austragungsorte der Vierschanzentournee in die traditionelle Reihenfolge:",
           "items": [
-            "Oberstdorf (Auftakt)",
-            "Garmisch-Partenkirchen (Neujahrsspringen)",
-            "Innsbruck / Bergisel",
-            "Bischofshofen (Dreikönigsfinale)"
+            "Oberstdorf",
+            "Garmisch-Partenkirchen",
+            "Innsbruck (Bergisel)",
+            "Bischofshofen"
           ],
-          "explanation": "Zwei Stationen in Bayern, zwei in Österreich (Tirol und Salzburg)."
+          "explanation": "Traditionelle Reihenfolge: Oberstdorf (Auftakt) → Garmisch-Partenkirchen (Neujahrsspringen) → Innsbruck → Bischofshofen (Dreikönigsfinale)."
         },
         {
           "id": "de-sp-2-s3",
           "type": "mc",
           "question": "Wie heißt die weltberühmte, extrem steile Skiabfahrt am Hahnenkamm in Kitzbühel?",
-          "options": ["Lauberhorn", "Streif", "Kandahar", "Saslong"],
+          "options": [
+            "Lauberhorn",
+            "Streif",
+            "Kandahar",
+            "Saslong"
+          ],
           "answer": 1,
           "explanation": "Das Lauberhorn liegt in Wengen (Schweiz), die Kandahar in Garmisch-Partenkirchen und die Saslong in Gröden (Südtirol)."
         },
@@ -137,7 +157,12 @@
           "id": "de-sp-3-s3",
           "type": "mc",
           "question": "Mit welcher Marmelade wird die echte Wiener Sachertorte traditionell bestrichen?",
-          "options": ["Erdbeermarmelade", "Marillenmarmelade (Aprikose)", "Himbeermarmelade", "Kirschmarmelade"],
+          "options": [
+            "Erdbeermarmelade",
+            "Marillenmarmelade (Aprikose)",
+            "Himbeermarmelade",
+            "Kirschmarmelade"
+          ],
           "answer": 1,
           "explanation": "Franz Sacher kreierte die Torte 1832 für Fürst Metternich, als der Chefkoch krank war."
         },
@@ -146,7 +171,12 @@
           "type": "cloze",
           "prompt": "Das klassische deutsche Kartenspiel {{Skat}} entstand um 1820 im thüringischen Altenburg und wird zu dritt mit 32 Karten gespielt.",
           "answer": "Skat",
-          "choices": ["Skat", "Bridge", "Rommé", "Canasta"],
+          "choices": [
+            "Skat",
+            "Bridge",
+            "Rommé",
+            "Canasta"
+          ],
           "explanation": "Die zwei verdeckten Karten in der Mitte heißen ‚der Skat‘ – nach ihnen ist das ganze Spiel benannt."
         }
       ]

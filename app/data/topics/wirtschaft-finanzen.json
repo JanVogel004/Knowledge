@@ -158,12 +158,12 @@
     },
     {
       "id": "wf-4",
-      "title": "4. Wirtschaftsgeschichte: WÃ¤hrungen, Krisen & Firmen-Fakten",
-      "subtitle": "Bretton Woods, Goldstandard, Euro-EinfÃ¼hrung & Indizes",
+      "title": "4. Wirtschaftsgeschichte: Währungen, Krisen & Firmen-Fakten",
+      "subtitle": "Bretton Woods, Goldstandard, Euro-Einführung & Indizes",
       "durationMinutes": 4,
       "takeaways": [
-        "Der Euro wurde 1999 als Buchgeld und am 1. Januar 2002 als Bargeld eingefÃ¼hrt.",
-        "Der DAX (Deutscher Aktienindex) umfasst seit 2021 die 40 grÃ¶ÃŸten bÃ¶rsennotierten deutschen Unternehmen.",
+        "Der Euro wurde 1999 als Buchgeld und am 1. Januar 2002 als Bargeld eingeführt.",
+        "Der DAX (Deutscher Aktienindex) umfasst seit 2021 die 40 größten börsennotierten deutschen Unternehmen.",
         "Die Finanzkrise 2008 eskalierte mit der Insolvenz der US-Investmentbank Lehman Brothers."
       ],
       "steps": [
@@ -172,13 +172,13 @@
           "type": "fact",
           "eyebrow": "Geldgeschichte im Quiz",
           "title": "Vom Goldstandard zum Euro und DAX 40",
-          "body": "Bis 1971 war der US-Dollar Ã¼ber das **Bretton-Woods-System** an Gold gekoppelt. Heute nutzen fast alle Staaten sogenanntes **Fiat-Geld**, dessen Wert auf Vertrauen und Wirtschaftskraft beruht. In Europa ersetzte der **Euro** 2002 zwÃ¶lf nationale WÃ¤hrungen wie D-Mark, Schilling und Franc â€“ und der wichtigste deutsche BÃ¶rsenbarometer ist der **DAX 40**.",
-          "callout": "Wie heiÃŸt der weltweit Ã¤lteste noch aktive US-Aktienindex? Der **Dow Jones Industrial Average** (1896 gegrÃ¼ndet)!"
+          "body": "Bis 1971 war der US-Dollar über das **Bretton-Woods-System** an Gold gekoppelt. Heute nutzen fast alle Staaten sogenanntes **Fiat-Geld**, dessen Wert auf Vertrauen und Wirtschaftskraft beruht. In Europa ersetzte der **Euro** 2002 zwölf nationale Währungen wie D-Mark, Schilling und Franc – und der wichtigste deutsche Börsenbarometer ist der **DAX 40**.",
+          "callout": "Wie heißt der weltweit älteste noch aktive US-Aktienindex? Der **Dow Jones Industrial Average** (1896 gegründet)!"
         },
         {
           "id": "wf-4-s2",
           "type": "mc",
-          "question": "In welchem Jahr wurden Euro-Banknoten und -MÃ¼nzen erstmals als Bargeld eingefÃ¼hrt?",
+          "question": "In welchem Jahr wurden Euro-Banknoten und -Münzen erstmals als Bargeld eingeführt?",
           "options": [
             "1995",
             "1999",
@@ -186,7 +186,7 @@
             "2005"
           ],
           "answer": 2,
-          "explanation": "1999 startete der Euro als Buchgeld an den FinanzmÃ¤rkten, am 1. Januar 2002 kam das echte Bargeld in die GeldbÃ¶rsen."
+          "explanation": "1999 startete der Euro als Buchgeld an den Finanzmärkten, am 1. Januar 2002 kam das echte Bargeld in die Geldbörsen."
         },
         {
           "id": "wf-4-s3",
@@ -204,7 +204,7 @@
         {
           "id": "wf-4-s4",
           "type": "cloze",
-          "prompt": "Die Pleite der US-Investmentbank {{Lehman Brothers}} im September 2008 markierte den HÃ¶hepunkt der globalen Finanzkrise.",
+          "prompt": "Die Pleite der US-Investmentbank {{Lehman Brothers}} im September 2008 markierte den Höhepunkt der globalen Finanzkrise.",
           "answer": "Lehman Brothers",
           "choices": [
             "Lehman Brothers",
@@ -212,7 +212,7 @@
             "JP Morgan",
             "Deutsche Bank"
           ],
-          "explanation": "AuslÃ¶ser war das Platzen der US-Immobilienblase (Subprime-Kredite)."
+          "explanation": "Auslöser war das Platzen der US-Immobilienblase (Subprime-Kredite)."
         }
       ]
     }

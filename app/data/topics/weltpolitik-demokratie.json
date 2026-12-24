@@ -171,22 +171,22 @@
     },
     {
       "id": "wp-4",
-      "title": "4. Internationale Organisationen & AbkÃ¼rzungen",
+      "title": "4. Internationale Organisationen & Abkürzungen",
       "subtitle": "NATO, WHO, UNESCO, IWF, Den Haag & Genfer Konventionen",
       "durationMinutes": 4,
       "takeaways": [
-        "Die UNESCO (Paris) schÃ¼tzt Weltkulturerbe und Weltnaturerbe; die WHO (Genf) koordiniert weltweite Gesundheit.",
+        "Die UNESCO (Paris) schützt Weltkulturerbe und Weltnaturerbe; die WHO (Genf) koordiniert weltweite Gesundheit.",
         "Der Internationale Gerichtshof (IGH) und der Internationale Strafgerichtshof haben ihren Sitz in Den Haag (Niederlande).",
-        "Die Genfer Konventionen legen vÃ¶lkerrechtliche Regeln zum Schutz von Zivilisten und Verwundeten im Krieg fest."
+        "Die Genfer Konventionen legen völkerrechtliche Regeln zum Schutz von Zivilisten und Verwundeten im Krieg fest."
       ],
       "steps": [
         {
           "id": "wp-4-s1",
           "type": "fact",
           "eyebrow": "Wer sitzt wo?",
-          "title": "Genf, BrÃ¼ssel, New York und Den Haag",
-          "body": "Im Quiz werden oft Sitze internationaler BehÃ¶rden abgefragt: Das **UN-Hauptquartier** steht in **New York**, die **WHO** und das **Rote Kreuz (IKRK)** sitzen in **Genf**, die **UNESCO** in **Paris**, die **NATO** und **EU-Kommission** in **BrÃ¼ssel**, die **EZB** in **Frankfurt** und der **Internationale Gerichtshof** in **Den Haag**.",
-          "callout": "GegrÃ¼ndet wurde das Rote Kreuz 1863 auf Initiative des Schweizers **Henry Dunant** â€“ er erhielt 1901 den allerersten Friedensnobelpreis!"
+          "title": "Genf, Brüssel, New York und Den Haag",
+          "body": "Im Quiz werden oft Sitze internationaler Behörden abgefragt: Das **UN-Hauptquartier** steht in **New York**, die **WHO** und das **Rote Kreuz (IKRK)** sitzen in **Genf**, die **UNESCO** in **Paris**, die **NATO** und **EU-Kommission** in **Brüssel**, die **EZB** in **Frankfurt** und der **Internationale Gerichtshof** in **Den Haag**.",
+          "callout": "Gegründet wurde das Rote Kreuz 1863 auf Initiative des Schweizers **Henry Dunant** – er erhielt 1901 den allerersten Friedensnobelpreis!"
         },
         {
           "id": "wp-4-s2",
@@ -195,7 +195,7 @@
           "options": [
             "Genf",
             "Den Haag",
-            "BrÃ¼ssel",
+            "Brüssel",
             "Wien"
           ],
           "answer": 1,
@@ -204,7 +204,7 @@
         {
           "id": "wp-4-s3",
           "type": "cloze",
-          "prompt": "Die UN-Sonderorganisation {{UNESCO}} mit Sitz in Paris vergibt weltweit den Titel â€šWeltkulturerbeâ€˜.",
+          "prompt": "Die UN-Sonderorganisation {{UNESCO}} mit Sitz in Paris vergibt weltweit den Titel ‚Weltkulturerbe‘.",
           "answer": "UNESCO",
           "choices": [
             "UNESCO",
@@ -217,7 +217,7 @@
         {
           "id": "wp-4-s4",
           "type": "mc",
-          "question": "Wer erhielt 1901 gemeinsam mit FrÃ©dÃ©ric Passy den allerersten Friedensnobelpreis fÃ¼r die GrÃ¼ndung des Roten Kreuzes?",
+          "question": "Wer erhielt 1901 gemeinsam mit Frédéric Passy den allerersten Friedensnobelpreis für die Gründung des Roten Kreuzes?",
           "options": [
             "Alfred Nobel",
             "Henry Dunant",

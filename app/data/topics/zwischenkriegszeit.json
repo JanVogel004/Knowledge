@@ -45,7 +45,12 @@
           "type": "cloze",
           "prompt": "Die weltberühmte deutsche Hochschule für Architektur und Design der 1920er-Jahre, gegründet von Walter Gropius, hieß {{Bauhaus}}.",
           "answer": "Bauhaus",
-          "choices": ["Bauhaus", "Werkbund", "Jugendstil", "Secession"],
+          "choices": [
+            "Bauhaus",
+            "Werkbund",
+            "Jugendstil",
+            "Secession"
+          ],
           "explanation": "Von Weimar über Dessau bis Berlin revolutionierte das Bauhaus modernes Design (‚Form follows function‘)."
         },
         {
@@ -114,7 +119,12 @@
           "type": "cloze",
           "prompt": "In der Sowjetunion setzte Josef Stalin ab 1928 gewaltsam die Zwangskollektivierung der Landwirtschaft und {{Fünfjahrespläne}} zur Schwerindustrialisierung durch.",
           "answer": "Fünfjahrespläne",
-          "choices": ["Fünfjahrespläne", "Freihandelszonen", "Bodenreformen", "Gewerkschaften"],
+          "choices": [
+            "Fünfjahrespläne",
+            "Freihandelszonen",
+            "Bodenreformen",
+            "Gewerkschaften"
+          ],
           "explanation": "Die Zwangskollektivierung löste 1932/33 u. a. in der Ukraine eine verheerende Hungersnot (Holodomor) mit Millionen Toten aus."
         },
         {
@@ -184,19 +194,24 @@
           "type": "order",
           "question": "Ordne diese Eskalationsschritte bis 1941 chronologisch:",
           "items": [
-            "Münchner Abkommen (1938)",
-            "Überfall auf Polen (Sept. 1939)",
-            "Deutscher Angriff auf die Sowjetunion (Juni 1941)",
-            "Japanischer Angriff auf Pearl Harbor (Dez. 1941)"
+            "Münchner Abkommen",
+            "Überfall auf Polen",
+            "Deutscher Angriff auf die Sowjetunion (Barbarossa)",
+            "Japanischer Angriff auf Pearl Harbor"
           ],
-          "explanation": "Zwischen dem Münchner Abkommen und dem globalen Kriegseintritt der USA Ende 1941 lagen gut drei Jahre."
+          "explanation": "Chronologie: Münchner Abkommen (1938) → Polen (Sept. 1939) → Sowjetunion (Juni 1941) → Pearl Harbor (Dez. 1941)."
         },
         {
           "id": "wk-3-s6",
           "type": "cloze",
           "prompt": "Das Bündnis aus Deutschland, Italien und Japan wurde im Zweiten Weltkrieg als die {{Achsenmächte}} bezeichnet.",
           "answer": "Achsenmächte",
-          "choices": ["Achsenmächte", "Entente", "Alliierten", "Mittelmächte"],
+          "choices": [
+            "Achsenmächte",
+            "Entente",
+            "Alliierten",
+            "Mittelmächte"
+          ],
           "explanation": "Ihnen gegenüber stand die Anti-Hitler-Koalition der Alliierten, angeführt von Großbritannien, der Sowjetunion und den USA."
         },
         {

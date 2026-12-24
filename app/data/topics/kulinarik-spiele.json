@@ -45,7 +45,12 @@
           "type": "cloze",
           "prompt": "Die Schärfe von Chilischoten wird international auf der {{Scoville-Skala}} angegeben.",
           "answer": "Scoville-Skala",
-          "choices": ["Scoville-Skala", "Mohs-Skala", "Beaufort-Skala", "Richterskala"],
+          "choices": [
+            "Scoville-Skala",
+            "Mohs-Skala",
+            "Beaufort-Skala",
+            "Richterskala"
+          ],
           "explanation": "Entwickelt 1912 vom amerikanischen Pharmakologen Wilbur Scoville; verantwortlich für die Schärfe ist der Stoff Capsaicin."
         },
         {
@@ -120,7 +125,12 @@
           "type": "cloze",
           "prompt": "Das deutsche Erfolgs-Brettspiel ‚Die Siedler von {{Catan}}‘ (1995 von Klaus Teuber) löste weltweit den Boom moderner Eurogames aus.",
           "answer": "Catan",
-          "choices": ["Catan", "Carcassonne", "Risiko", "Cluedo"],
+          "choices": [
+            "Catan",
+            "Carcassonne",
+            "Risiko",
+            "Cluedo"
+          ],
           "explanation": "1995 gewann es die Auszeichnung ‚Spiel des Jahres‘ und wurde in über 40 Sprachen übersetzt."
         },
         {

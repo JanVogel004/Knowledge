@@ -45,7 +45,12 @@
           "type": "cloze",
           "prompt": "Der britische Regisseur {{Alfred Hitchcock}} war als ‚Master of Suspense‘ berühmt für Thriller wie ‚Psycho‘, ‚Vertigo‘ und ‚Das Fenster zum Hof‘.",
           "answer": "Alfred Hitchcock",
-          "choices": ["Alfred Hitchcock", "Stanley Kubrick", "Billy Wilder", "Charlie Chaplin"],
+          "choices": [
+            "Alfred Hitchcock",
+            "Stanley Kubrick",
+            "Billy Wilder",
+            "Charlie Chaplin"
+          ],
           "explanation": "Obwohl er fünfmal für die beste Regie nominiert war, gewann Hitchcock nie einen regulären Wettbewerbs-Oscar!"
         },
         {
@@ -114,7 +119,12 @@
           "type": "cloze",
           "prompt": "Der legendäre Filmkomponist {{John Williams}} schrieb die weltberühmten Melodien zu Star Wars, Indiana Jones, Jurassic Park und Harry Potter.",
           "answer": "John Williams",
-          "choices": ["John Williams", "Hans Zimmer", "Ennio Morricone", "Howard Shore"],
+          "choices": [
+            "John Williams",
+            "Hans Zimmer",
+            "Ennio Morricone",
+            "Howard Shore"
+          ],
           "explanation": "Mit über 50 Oscar-Nominierungen ist John Williams die meistnominierte lebende Person der Oscar-Geschichte."
         },
         {
@@ -169,7 +179,12 @@
           "type": "cloze",
           "prompt": "Die fiktive Heimatstadt der gelben TV-Familie ‚Die Simpsons‘ heißt {{Springfield}}.",
           "answer": "Springfield",
-          "choices": ["Springfield", "Quahog", "South Park", "Gotham"],
+          "choices": [
+            "Springfield",
+            "Quahog",
+            "South Park",
+            "Gotham"
+          ],
           "explanation": "Erfinder Matt Groening wählte den Namen, weil es in Dutzenden US-Bundesstaaten ein Springfield gibt."
         },
         {

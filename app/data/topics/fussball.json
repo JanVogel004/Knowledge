@@ -111,12 +111,12 @@
           "type": "order",
           "question": "Ordne diese vier deutschen WM-Titel chronologisch:",
           "items": [
-            "Wunder von Bern in der Schweiz (1954)",
-            "Heim-WM gegen die Niederlande in München (1974)",
-            "Triumph unter Teamchef Franz Beckenbauer in Rom (1990)",
-            "7:1-Halbfinale & Finalsieg gegen Argentinien in Rio (2014)"
+            "Wunder von Bern (Schweiz)",
+            "Heim-WM-Titel gegen die Niederlande in München",
+            "Triumph unter Teamchef Franz Beckenbauer in Rom",
+            "Finalsieg gegen Argentinien in Rio de Janeiro"
           ],
-          "explanation": "1954, 1974, 1990 und 2014 – jeweils im Abstand von 16 bis 24 Jahren."
+          "explanation": "Die vier deutschen WM-Titel: 1954 (Bern) → 1974 (München) → 1990 (Rom) → 2014 (Rio de Janeiro)."
         },
         {
           "id": "fb-2-s4",
@@ -197,11 +197,11 @@
     {
       "id": "fb-4",
       "title": "4. Champions League, EM & Trivial-Pursuit-Spezial",
-      "subtitle": "Ballon dâ€™Or, Rekordmeister & kuriose FuÃŸball-Fakten",
+      "subtitle": "Ballon d’Or, Rekordmeister & kuriose Fußball-Fakten",
       "durationMinutes": 4,
       "takeaways": [
         "Real Madrid ist mit deutlichem Abstand Rekordsieger der UEFA Champions League / Europapokal der Landesmeister.",
-        "Lionel Messi hÃ¤lt mit 8 Auszeichnungen den Rekord beim Ballon dâ€™Or.",
+        "Lionel Messi hält mit 8 Auszeichnungen den Rekord beim Ballon d’Or.",
         "Spanien gewann 2024 in Deutschland als erste Nation den 4. Europameistertitel."
       ],
       "steps": [
@@ -209,14 +209,14 @@
           "id": "fb-4-s1",
           "type": "fact",
           "eyebrow": "Vereins- & Europageschichte",
-          "title": "Henkelpott, Ballon dâ€™Or und Rekorde",
-          "body": "Auf Vereinsebene ist **Real Madrid** die unangefochtene Nummer 1 im Europapokal (15 Titel). Bei den Europameisterschaften der MÃ¤nner zog **Spanien** 2024 mit dem 4. Titel an Deutschland (3) vorbei. Und bei den Einzelauszeichnungen prÃ¤gten **Lionel Messi** (8Ã— Ballon dâ€™Or) und **Cristiano Ronaldo** (5Ã—) fast zwei Jahrzehnte.",
-          "callout": "Wie groÃŸ ist ein FuÃŸballtor offiziell? Exakt **7,32 Meter breit** und **2,44 Meter hoch** â€“ das entspricht genau 8 Yards mal 8 FuÃŸ!"
+          "title": "Henkelpott, Ballon d’Or und Rekorde",
+          "body": "Auf Vereinsebene ist **Real Madrid** die unangefochtene Nummer 1 im Europapokal (15 Titel). Bei den Europameisterschaften der Männer zog **Spanien** 2024 mit dem 4. Titel an Deutschland (3) vorbei. Und bei den Einzelauszeichnungen prägten **Lionel Messi** (8× Ballon d’Or) und **Cristiano Ronaldo** (5×) fast zwei Jahrzehnte.",
+          "callout": "Wie groß ist ein Fußballtor offiziell? Exakt **7,32 Meter breit** und **2,44 Meter hoch** – das entspricht genau 8 Yards mal 8 Fuß!"
         },
         {
           "id": "fb-4-s2",
           "type": "mc",
-          "question": "Wie breit ist ein regulÃ¤res FuÃŸballtor laut FIFA-Regeln (8 Yards)?",
+          "question": "Wie breit ist ein reguläres Fußballtor laut FIFA-Regeln (8 Yards)?",
           "options": [
             "6,50 Meter",
             "7,32 Meter",
@@ -224,7 +224,7 @@
             "5,85 Meter"
           ],
           "answer": 1,
-          "explanation": "7,32 m breit und 2,44 m hoch â€“ die krummen Meter-Werte stammen direkt aus den englischen FuÃŸ-/Yard-MaÃŸen von 1863!"
+          "explanation": "7,32 m breit und 2,44 m hoch – die krummen Meter-Werte stammen direkt aus den englischen Fuß-/Yard-Maßen von 1863!"
         },
         {
           "id": "fb-4-s3",
@@ -232,12 +232,12 @@
           "question": "Welcher Verein gewann die meisten Titel in der Geschichte der UEFA Champions League (inkl. Europapokal der Landesmeister)?",
           "options": [
             "AC Mailand",
-            "FC Bayern MÃ¼nchen",
+            "FC Bayern München",
             "Real Madrid",
             "FC Liverpool"
           ],
           "answer": 2,
-          "explanation": "Real Madrid gewann bereits die ersten fÃ¼nf Ausgaben (1956â€“1960) und baute den Rekord bis heute auf 15 Titel aus."
+          "explanation": "Real Madrid gewann bereits die ersten fünf Ausgaben (1956–1960) und baute den Rekord bis heute auf 15 Titel aus."
         },
         {
           "id": "fb-4-s4",
@@ -250,7 +250,7 @@
             "16 Meter",
             "14 Meter"
           ],
-          "explanation": "16,5 Meter (18 Yards) betrÃ¤gt dagegen die Tiefe des gesamten Strafraums."
+          "explanation": "16,5 Meter (18 Yards) beträgt dagegen die Tiefe des gesamten Strafraums."
         }
       ]
     }

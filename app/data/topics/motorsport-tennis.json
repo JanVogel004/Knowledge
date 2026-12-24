@@ -175,8 +175,8 @@
       "subtitle": "Super Bowl, NBA, Baseball, Muhammad Ali & Masters",
       "durationMinutes": 4,
       "takeaways": [
-        "In den USA dominieren die â€šBig Fourâ€˜: NFL (Football/Super Bowl), NBA (Basketball), MLB (Baseball/World Series) und NHL (Eishockey/Stanley Cup).",
-        "Ein â€šBirdieâ€˜ im Golf bedeutet 1 Schlag unter Par, ein â€šEagleâ€˜ 2 unter Par, ein â€šBogeyâ€˜ 1 Ã¼ber Par.",
+        "In den USA dominieren die ‚Big Four‘: NFL (Football/Super Bowl), NBA (Basketball), MLB (Baseball/World Series) und NHL (Eishockey/Stanley Cup).",
+        "Ein ‚Birdie‘ im Golf bedeutet 1 Schlag unter Par, ein ‚Eagle‘ 2 unter Par, ein ‚Bogey‘ 1 über Par.",
         "Muhammad Ali (geb. Cassius Clay) wurde als Erster dreimal Schwergewichts-Weltmeister im Boxen."
       ],
       "steps": [
@@ -184,14 +184,14 @@
           "id": "mt-4-s1",
           "type": "fact",
           "eyebrow": "US-Sport & Golf im Quiz",
-          "title": "Stanley Cup, World Series und das grÃ¼ne Jackett",
-          "body": "Weil Trivial Pursuit aus Nordamerika stammt, kommen US-Sportarten auffÃ¤llig oft vor! Die wichtigsten TrophÃ¤en: **Vince Lombardi Trophy** (NFL Super Bowl), **Stanley Cup** (NHL Eishockey â€“ Ã¤lteste TrophÃ¤e seit 1893), **Commissionerâ€™s Trophy** (MLB Baseball World Series) und **Larry Oâ€™Brien Trophy** (NBA Basketball). Beim Golf-Masters in Augusta erhÃ¤lt der Sieger das berÃ¼hmte **Green Jacket**.",
-          "callout": "Basketball-Ikone **Michael Jordan** gewann mit den Chicago Bulls sechs NBA-Titel â€“ und verlor kein einziges Finale!"
+          "title": "Stanley Cup, World Series und das grüne Jackett",
+          "body": "Weil Trivial Pursuit aus Nordamerika stammt, kommen US-Sportarten auffällig oft vor! Die wichtigsten Trophäen: **Vince Lombardi Trophy** (NFL Super Bowl), **Stanley Cup** (NHL Eishockey – älteste Trophäe seit 1893), **Commissioner’s Trophy** (MLB Baseball World Series) und **Larry O’Brien Trophy** (NBA Basketball). Beim Golf-Masters in Augusta erhält der Sieger das berühmte **Green Jacket**.",
+          "callout": "Basketball-Ikone **Michael Jordan** gewann mit den Chicago Bulls sechs NBA-Titel – und verlor kein einziges Finale!"
         },
         {
           "id": "mt-4-s2",
           "type": "mc",
-          "question": "In welcher Sportart wird der traditionsreiche â€šStanley Cupâ€˜ vergeben?",
+          "question": "In welcher Sportart wird der traditionsreiche ‚Stanley Cup‘ vergeben?",
           "options": [
             "American Football",
             "Eishockey (NHL)",
@@ -204,11 +204,11 @@
         {
           "id": "mt-4-s3",
           "type": "mc",
-          "question": "Was bedeutet im Golf ein â€šBirdieâ€˜?",
+          "question": "Was bedeutet im Golf ein ‚Birdie‘?",
           "options": [
-            "Ein Schlag Ã¼ber Par",
+            "Ein Schlag über Par",
             "Ein Schlag unter Par",
-            "Zwei SchlÃ¤ge unter Par",
+            "Zwei Schläge unter Par",
             "Ein direkt eingelochter Abschlag"
           ],
           "answer": 1,
@@ -225,7 +225,7 @@
             "George Foreman",
             "Mike Tyson"
           ],
-          "explanation": "Sein legendÃ¤rer Satz lautete: â€šFloat like a butterfly, sting like a bee.â€˜"
+          "explanation": "Sein legendärer Satz lautete: ‚Float like a butterfly, sting like a bee.‘"
         }
       ]
     }

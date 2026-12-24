@@ -31,7 +31,12 @@
           "id": "de-kl-1-s2",
           "type": "mc",
           "question": "Wer schrieb die weltberühmte Erzählung ‚Die Verwandlung‘, in der Gregor Samsa als Ungeziefer erwacht?",
-          "options": ["Thomas Mann", "Franz Kafka", "Hermann Hesse", "Stefan Zweig"],
+          "options": [
+            "Thomas Mann",
+            "Franz Kafka",
+            "Hermann Hesse",
+            "Stefan Zweig"
+          ],
           "answer": 1,
           "explanation": "Kafkas Werk prägte sogar das internationale Adjektiv ‚kafkaesk‘ für absurde, undurchschaubare Bürokratie."
         },
@@ -39,7 +44,12 @@
           "id": "de-kl-1-s3",
           "type": "mc",
           "question": "Welcher Schweizer Autor verfasste die berühmten Theaterstücke ‚Die Physiker‘ und ‚Der Besuch der alten Dame‘?",
-          "options": ["Max Frisch", "Friedrich Dürrenmatt", "Gottfried Keller", "Robert Walser"],
+          "options": [
+            "Max Frisch",
+            "Friedrich Dürrenmatt",
+            "Gottfried Keller",
+            "Robert Walser"
+          ],
           "answer": 1,
           "explanation": "Max Frisch schrieb dagegen Klassiker wie ‚Homo faber‘, ‚Andorra‘ und ‚Biedermann und die Brandstifter‘."
         },
@@ -48,7 +58,12 @@
           "type": "cloze",
           "prompt": "Der berühmte Roman ‚Die {{Blechtrommel}}‘ (1959) über den kleinen Oskar Matzerath brachte Günter Grass 1999 den Literaturnobelpreis.",
           "answer": "Blechtrommel",
-          "choices": ["Blechtrommel", "Schachnovelle", "Zauberberg", "Steppenwolf"],
+          "choices": [
+            "Blechtrommel",
+            "Schachnovelle",
+            "Zauberberg",
+            "Steppenwolf"
+          ],
           "explanation": "Die ‚Schachnovelle‘ stammt von Stefan Zweig, ‚Der Zauberberg‘ von Thomas Mann und ‚Der Steppenwolf‘ von Hermann Hesse."
         }
       ]
@@ -76,7 +91,12 @@
           "id": "de-kl-2-s2",
           "type": "mc",
           "question": "Welcher österreichische Jugendstil-Maler schuf das weltberühmte Blattgold-Gemälde ‚Der Kuss‘?",
-          "options": ["Egon Schiele", "Gustav Klimt", "Oskar Kokoschka", "Friedensreich Hundertwasser"],
+          "options": [
+            "Egon Schiele",
+            "Gustav Klimt",
+            "Oskar Kokoschka",
+            "Friedensreich Hundertwasser"
+          ],
           "answer": 1,
           "explanation": "Klimt war Mitbegründer der ‚Wiener Secession‘ und prägte die Kunst um 1900 wie kein Zweiter."
         },
@@ -85,7 +105,12 @@
           "type": "cloze",
           "prompt": "Das berühmteste Gemälde der deutschen Romantik, ‚Der Wanderer über dem Nebelmeer‘, stammt von {{Caspar David Friedrich}}.",
           "answer": "Caspar David Friedrich",
-          "choices": ["Caspar David Friedrich", "Albrecht Dürer", "Franz Marc", "Gerhard Richter"],
+          "choices": [
+            "Caspar David Friedrich",
+            "Albrecht Dürer",
+            "Franz Marc",
+            "Gerhard Richter"
+          ],
           "explanation": "Auch die ‚Kreidefelsen auf Rügen‘ sind eines seiner ikonischen Werke."
         },
         {
@@ -120,7 +145,12 @@
           "id": "de-kl-3-s2",
           "type": "mc",
           "question": "Wer komponierte die Melodie der deutschen Nationalhymne (ursprünglich als ‚Kaiserhymne‘ 1797)?",
-          "options": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Joseph Haydn", "Franz Schubert"],
+          "options": [
+            "Ludwig van Beethoven",
+            "Wolfgang Amadeus Mozart",
+            "Joseph Haydn",
+            "Franz Schubert"
+          ],
           "answer": 2,
           "explanation": "Haydn schrieb sie ursprünglich als Hymne für den habsburgischen Kaiser Franz II."
         },
@@ -128,7 +158,12 @@
           "id": "de-kl-3-s3",
           "type": "mc",
           "question": "In welcher bayerischen Stadt finden jeden Sommer die berühmten Richard-Wagner-Festspiele statt?",
-          "options": ["Salzburg", "Bayreuth", "Bamberg", "Würzburg"],
+          "options": [
+            "Salzburg",
+            "Bayreuth",
+            "Bamberg",
+            "Würzburg"
+          ],
           "answer": 1,
           "explanation": "In Salzburg finden die Salzburger Festspiele (u. a. ‚Jedermann‘) statt, in Bayreuth die Richard-Wagner-Festspiele."
         },
@@ -137,7 +172,12 @@
           "type": "cloze",
           "prompt": "Der weltbekannte Walzer ‚An der schönen blauen {{Donau}}‘ von Johann Strauß (Sohn) gilt als inoffizielle Hymne Österreichs.",
           "answer": "Donau",
-          "choices": ["Donau", "Elbe", "Isar", "Salzach"],
+          "choices": [
+            "Donau",
+            "Elbe",
+            "Isar",
+            "Salzach"
+          ],
           "explanation": "Kurios: Bei der Uraufführung 1867 fiel er beim Publikum zunächst durch – erst in Paris wurde er zum Welthit!"
         }
       ]
